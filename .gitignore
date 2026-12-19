@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local settings (share .env.example instead)
+.env
+
+# Trained model weights: too big for GitHub, shared as model.zip in the group
+extraction/model/
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Datasets downloaded for training
+extraction/training/data/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Outputs generated when running the app
+outputs/
+*.log
+
+# Editors and OS files
+.vscode/
+.idea/
+.cursor/
+.DS_Store
+Thumbs.db
