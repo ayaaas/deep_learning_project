@@ -1,0 +1,16 @@
+file,doc_type,vendor_name,date,invoice_number,total,currency
+invoice_fr_01,invoice,Bureau Plus Maroc SARL,2025-05-24,FA23434,5889.82,MAD
+invoice_fr_02,invoice,Société Nadir Distribution,2025-11-22,FA32431,18339.98,MAD
+invoice_fr_03,invoice,Librairie Les Oliviers,2026-03-07,FA80697,17056.91,MAD
+invoice_fr_04,invoice,Imprimerie Al Amal,2025-09-15,F-2025-0052,15440.38,MAD
+invoice_fr_05,invoice,Café des Arts,2026-01-17,F-2026-0955,3818.58,MAD
+invoice_fr_06,invoice,Imprimerie Al Amal,2026-03-26,2026/92,13290.79,MAD
+invoice_fr_07,invoice,Global Electro SA,2026-11-03,F-2026-0639,4086.36,MAD
+invoice_fr_08,invoice,Restaurant Le Jardin,2025-04-18,FA70901,26235.23,MAD
+invoice_fr_09,invoice,Restaurant Le Jardin,2026-05-02,2026/109,1659.98,MAD
+invoice_fr_10,invoice,Librairie Les Oliviers,2026-01-11,2026/251,8181.55,MAD
+receipt_en_01,receipt,Blue Ocean Cafe,2026-12-09,INV-25543,90.32,
+receipt_en_02,receipt,Metro Office Supplies Inc,2025-01-20,R-099974,142.76,MYR
+receipt_en_03,receipt,Metro Office Supplies Inc,2026-11-14,INV-61705,159.39,
+receipt_en_04,receipt,Sunrise Bakery Co.,2025-04-13,INV-36308,165.68,
+receipt_en_05,receipt,Metro Office Supplies Inc,2026-06-13,R-070913,75.13,MYR
