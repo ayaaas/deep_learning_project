@@ -108,10 +108,12 @@ def _estimate_skew_angle(image: np.ndarray, cv2: Any) -> float:
     min_line_length = max(30, min(image.shape[:2]) // 8)
     lines = cv2.HoughLinesP(edges, 1, np.pi / 180, threshold=50,
                             minLineLength=min_line_length, maxLineGap=12)
-    if lines is None:
+    lines = np.asarray(lines)
+    if lines.size == 0:
         return 0.0
+    lines = lines.reshape(-1, 4)
     angles = []
-    for line in lines[:, 0]:
+    for line in lines:
         x1, y1, x2, y2 = (int(value) for value in line)
         angle = float(np.degrees(np.arctan2(y2 - y1, x2 - x1)))
         if -_MAX_DESKEW_ANGLE <= angle <= _MAX_DESKEW_ANGLE:
@@ -147,23 +149,27 @@ def _deskew(image: np.ndarray, cv2: Any) -> np.ndarray:
 
 
 def _enhance_variants(image: np.ndarray, cv2: Any) -> dict[str, np.ndarray]:
-    """Create denoised contrast and adaptive-threshold OCR candidates."""
-    denoised = cv2.fastNlMeansDenoisingColored(image, None, 5, 5, 7, 21)
+    """Create a sharp contrast candidate and an adaptive-threshold candidate."""
+    # Use a light denoise first: aggressive denoising can erase thin characters
+    # in phone photos. The unsharp mask restores crisp edges after CLAHE.
+    denoised = cv2.fastNlMeansDenoisingColored(image, None, 3, 3, 7, 15)
     lab = cv2.cvtColor(denoised, cv2.COLOR_BGR2LAB)
     luminance, a_channel, b_channel = cv2.split(lab)
     clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
     contrast = cv2.cvtColor(cv2.merge((clahe.apply(luminance), a_channel, b_channel)),
                             cv2.COLOR_LAB2BGR)
+    blurred = cv2.GaussianBlur(contrast, (0, 0), sigmaX=1.0)
+    sharp = cv2.addWeighted(contrast, 1.35, blurred, -0.35, 0)
     gray = cv2.cvtColor(denoised, cv2.COLOR_BGR2GRAY)
     block_size = min(31, min(gray.shape[:2]))
     if block_size % 2 == 0:
         block_size -= 1
     if block_size < 3:
-        threshold = cv2.cvtColor(contrast, cv2.COLOR_BGR2GRAY)
+        threshold = cv2.cvtColor(sharp, cv2.COLOR_BGR2GRAY)
     else:
         threshold = cv2.adaptiveThreshold(gray, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
                                           cv2.THRESH_BINARY, block_size, 11)
-    return {"clahe": contrast, "adaptive_threshold": threshold}
+    return {"clahe": sharp, "adaptive_threshold": threshold}
 
 
 def scan_document(image: np.ndarray) -> dict:
