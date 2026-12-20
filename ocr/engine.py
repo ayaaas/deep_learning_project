@@ -1,44 +1,85 @@
-# ==========================================
-# PARTIE 1 : IMPORTATION DES BIBLIOTHÈQUES
-# ==========================================
+# ============================================================
+# PARTIE 1 — IMPORTATION DES BIBLIOTHÈQUES
+# ============================================================
 
 import easyocr
 import numpy as np
+import cv2
 
 
-# ==========================================
-# PARTIE 2 : INITIALISATION DU MOTEUR OCR
-# ==========================================
+# ============================================================
+# PARTIE 2 — INITIALISATION DES MOTEURS OCR
+# ============================================================
 
-# Langues supportées : anglais, français et arabe
-# Moteur OCR français et anglais
+# Moteur français et anglais
 reader_fr = easyocr.Reader(
     ['en', 'fr'],
     gpu=False
 )
 
-# Moteur OCR arabe et anglais
+# Moteur arabe et anglais
 reader_ar = easyocr.Reader(
     ['ar', 'en'],
     gpu=False
 )
 
 
-# ==========================================
-# PARTIE 3 : FONCTION PRINCIPALE OCR
-# ==========================================
+# ============================================================
+# PARTIE 3 — AMÉLIORATION DES IMAGES
+# ============================================================
 
-def run_ocr(image: np.ndarray, language: str = "fr") -> dict:
+def upscale_image(image: np.ndarray) -> np.ndarray:
+    """Agrandit l'image par un facteur de 2."""
+    return cv2.resize(
+        image,
+        None,
+        fx=2,
+        fy=2,
+        interpolation=cv2.INTER_CUBIC
+    )
+
+
+def improve_contrast(image: np.ndarray) -> np.ndarray:
+    """Améliore le contraste local avec CLAHE."""
+
+    gray = cv2.cvtColor(
+        image,
+        cv2.COLOR_BGR2GRAY
+    )
+
+    clahe = cv2.createCLAHE(
+        clipLimit=2.0,
+        tileGridSize=(8, 8)
+    )
+
+    return clahe.apply(gray)
+
+
+def enhance_image(image: np.ndarray) -> np.ndarray:
+    """Combine l'agrandissement et l'amélioration du contraste."""
+
+    image = upscale_image(image)
+    image = improve_contrast(image)
+
+    return image
+
+
+# ============================================================
+# PARTIE 4 — FONCTION PRINCIPALE OCR
+# ============================================================
+
+def run_ocr(
+    image: np.ndarray,
+    language: str = "fr",
+    enhance: bool = False
+) -> dict:
     """
     Effectue l'OCR sur une image.
 
-    Languages:
-        fr : Français et anglais
-        ar : Arabe et anglais
-
     Args:
         image: Image au format NumPy.
-        language: Langue principale du document.
+        language: Langue principale ('fr' ou 'ar').
+        enhance: Active le prétraitement expérimental pour l'arabe.
 
     Returns:
         Résultat OCR structuré.
@@ -50,13 +91,23 @@ def run_ocr(image: np.ndarray, language: str = "fr") -> dict:
     # Sélection du moteur OCR
     if language == "fr":
         reader = reader_fr
+
     elif language == "ar":
         reader = reader_ar
-    else:
-        raise ValueError("Langue non supportée. Utilisez 'fr' ou 'ar'.")
 
-    # Extraction du texte
-    results = reader.readtext(image)
+    else:
+        raise ValueError(
+            "Langue non supportée. Utilisez 'fr' ou 'ar'."
+        )
+
+    # Prétraitement facultatif pour l'arabe
+    processed_image = image
+
+    if enhance and language == "ar":
+        processed_image = enhance_image(image)
+
+    # Reconnaissance du texte
+    results = reader.readtext(processed_image)
 
     lines = []
 
@@ -67,19 +118,23 @@ def run_ocr(image: np.ndarray, language: str = "fr") -> dict:
             "confidence": float(confidence)
         })
 
-    # Trier les lignes de haut en bas
+    # Tri vertical des lignes
     lines.sort(
-        key=lambda line: min(point[1] for point in line["bbox"])
+        key=lambda line: min(
+            point[1] for point in line["bbox"]
+        )
     )
 
-    # Construire le texte complet
+    # Construction du texte complet
     full_text = "\n".join(
         line["text"] for line in lines
     )
 
-    # Calculer la confiance moyenne
+    # Calcul de la confiance moyenne
     mean_confidence = (
-        float(np.mean([line["confidence"] for line in lines]))
+        float(np.mean([
+            line["confidence"] for line in lines
+        ]))
         if lines else 0.0
     )
 
