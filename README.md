@@ -277,6 +277,6 @@ For field extraction, a regular-expression baseline was built first, so the full
 | Contributor | Part | Work |
 | --- | --- | --- |
 | [Aya](https://github.com/ayaaas) | Image preprocessing | Page detection, perspective correction and image enhancement with OpenCV (`preprocessing/`) |
-| Nadia | OCR and interface | EasyOCR module, OCR evaluation, Streamlit interface (`ocr/`, `ui/`) |
+| [Nadia](https://github.com/Nadya-El-abbassi) | OCR and interface | EasyOCR module, OCR evaluation, Streamlit interface (`ocr/`, `ui/`) |
 | [Fatima Zahra](https://github.com/fzlmn) | Field extraction | Regular-expression rules, fine-tuned transformer model, extraction evaluation (`extraction/`) |
-| Doha | Backend and integration | FastAPI service, PostgreSQL database, processing pipeline, Docker setup (`api/`) |
+| [Doha](https://github.com/dohakhiar) | Backend and integration | FastAPI service, PostgreSQL database, processing pipeline, Docker setup (`api/`) |
