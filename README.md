@@ -156,6 +156,8 @@ Dates use the `YYYY-MM-DD` format, the total is always a number, `confidence` is
 
 The `POST /documents` response includes the images of each step (`original`, `edges`, `warped`, `enhanced`) as base64 PNG, so the interface can display them. Interactive API documentation is available at `http://localhost:8000/docs` while the API is running.
 
+For simulated perspective phone-photo samples with known corners, run `python evaluation/generate_preprocessing_samples.py`, then evaluate them with `python evaluation/evaluate_preprocessing.py --samples samples/preprocessing_phone --annotations samples/preprocessing_phone/annotations.csv --output outputs/preprocessing_phone`. These generated files are synthetic test fixtures, not real phone photographs.
+
 ### Database
 
 ```sql
