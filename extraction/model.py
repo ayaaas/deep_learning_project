@@ -14,7 +14,7 @@ import logging                               # → to warn once when the model c
 import os                                    # → to read the EXTRACTION_MODEL_DIR environment variable
 from pathlib import Path                     # → file paths
 
-from .rules import AMOUNT, dates_in, parse_amount   # → reuse the rules to read dates and amounts
+from .rules import AMOUNT, TITLE_WORDS, clean_name, dates_in, parse_amount   # → reuse the rules to read dates, amounts and names
 
 logger = logging.getLogger(__name__)         # → this module's logger
 
@@ -179,7 +179,9 @@ def fields_from_word_labels(words: list[str], labels: list[str], scores: list[fl
             if span["start"] - group[-1]["end"] <= 4:               # → close to the previous piece: same name
                 group.append(span)
         score = sum(s["score"] for s in group) / len(group)
-        fields["vendor_name"] = {"value": " ".join(s["text"] for s in group), "confidence": round(score, 2), "source": "model"}
+        name = clean_name(TITLE_WORDS.sub(" ", " ".join(s["text"] for s in group)))   # → remove a title on the same line ("FACTURE")
+        if name:
+            fields["vendor_name"] = {"value": name, "confidence": round(score, 2), "source": "model"}
 
     for span in sorted([s for s in spans if s["type"] == "DATE"], key=lambda s: -s["score"]):   # → surest date first
         found = dates_in(span["text"])                              # → the rules check it is a real date
