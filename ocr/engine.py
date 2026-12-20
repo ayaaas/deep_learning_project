@@ -28,10 +28,6 @@ reader_ar = easyocr.Reader(
 # PARTIE 3 : FONCTION PRINCIPALE OCR
 # ==========================================
 
-# ==========================================
-# PARTIE 3 : FONCTION PRINCIPALE OCR
-# ==========================================
-
 def run_ocr(image: np.ndarray, language: str = "fr") -> dict:
     """
     Effectue l'OCR sur une image.
