@@ -83,7 +83,7 @@ deep_learning_project/
 │   └── model/            # trained model (not versioned, see "Extraction model" below)
 ├── api/                  # main.py (FastAPI), db.py (PostgreSQL), pipeline.py → process()
 ├── samples/              # test documents and the expected output of each step
-├── evaluation/           # ground_truth.csv and evaluation scripts
+├── evaluation/           # evaluation scripts; results/ holds the result tables and charts
 ├── docker-compose.yml    # PostgreSQL service
 ├── requirements.txt      # Python dependencies
 ├── .env.example          # environment variables template
@@ -175,6 +175,54 @@ CREATE TABLE documents (
   corrected       BOOLEAN DEFAULT FALSE   -- true once a user edited the fields
 );
 ```
+
+## Field extraction
+
+`extract_fields()` combines two methods, because each one is strong where the other is weak.
+
+**Regex rules** (`extraction/rules.py`). EasyOCR returns separate text boxes, so the boxes are first grouped into visual lines (two boxes belong to the same line when their vertical spans overlap by at least half). The rules then read each field: the date, preferring the one labelled "date" and ignoring due dates; the invoice number written after its label ("Facture N°", "Invoice No", "#"); the total, from the line with the strongest total label ("Net à payer", "Total TTC", "Grand total", "Total"), skipping subtotal, VAT, cash and change lines; the currency; and the vendor name at the top of the page. The rules are precise when a value sits next to a clear label, but they only know the wordings they were written for.
+
+**LayoutLM model** (`extraction/model.py`). [LayoutLM](https://huggingface.co/microsoft/layoutlm-base-uncased) is a transformer that reads each word together with its position on the page. It was fine-tuned for named entity recognition on [SROIE](https://huggingface.co/datasets/trng1305/sroie_dataset), a dataset of scanned receipts in which every word is labelled COMPANY, DATE, ADDRESS, TOTAL or other. Long documents are split into overlapping chunks of 512 tokens so that the bottom of a long receipt is never cut off. Training details are in `extraction/training/train_model.ipynb`: 626 training receipts (10% kept for validation), 10 epochs, learning rate 5e-5, and the epoch with the best validation F1 kept.
+
+**Combination** (`extraction/extractor.py`). A value the rules found next to an explicit label (confidence ≥ 0.9) is kept; otherwise the answer with the higher confidence wins. The invoice number and the currency always come from the rules, since SROIE does not label them.
+
+### Results
+
+On the **SROIE test set**, 347 real receipts never seen during training (field accuracy, from the run saved in the training notebook; the date is evaluated on the 339 receipts whose correct date could be read):
+
+| Field | Regex | Model | Model + regex |
+| --- | --- | --- | --- |
+| vendor_name | 60.2% | 91.4% | **92.2%** |
+| date | 99.1% | 97.3% | **100%** |
+| total | 84.4% | 90.5% | **92.5%** |
+
+At the entity level, on the same test set, the model reaches an F1 score of 0.923 (COMPANY 0.933, DATE 0.975, ADDRESS 0.908, TOTAL 0.878).
+
+On our **synthetic documents** (`samples/synthetic/`): 10 French invoices and 5 English receipts, a layout and a language the model was not trained on:
+
+| Field | Regex | Model | Model + regex |
+| --- | --- | --- | --- |
+| vendor_name | 100% | 73.3% | **100%** |
+| date | 100% | 73.3% | **100%** |
+| invoice_number | 100% | – | **100%** |
+| total | 100% | 60.0% | **100%** |
+
+On real receipts, the model clearly beats the rules, above all on the vendor name (60% → 91%), which the rules can only guess from its position. On French invoices it does not generalise well on its own, and the rules make up for it. The combination is the best or equal best on every field of both test sets. The 100% of the rules on the synthetic documents is optimistic: the rules and these documents were written together and their OCR text is perfect.
+
+![Training loss and validation F1 per epoch](evaluation/results/training_curves.png)
+
+![Field accuracy on the SROIE test set](evaluation/results/sroie_comparison.png)
+
+The full results are in `evaluation/results/`: the comparison tables (`results_sroie.csv`, `results_synthetic.csv`, `extraction_synthetic.csv`) and the per-entity report (`classification_report.txt`).
+
+### Evaluating and retraining
+
+```bash
+python evaluation/evaluate_extraction.py              # regex vs model vs combination on samples/synthetic/
+python evaluation/evaluate_extraction.py --no-model   # the rules only
+```
+
+To retrain the model, open `extraction/training/train_model.ipynb` in Google Colab with a T4 GPU and run all the cells (about 15 minutes). Then unzip the downloaded `model.zip` into `extraction/`.
 
 ## Getting started
 
