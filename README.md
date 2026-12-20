@@ -77,14 +77,16 @@ sequenceDiagram
 deep_learning_project/
 ├── preprocessing/        # scanner.py → scan_document(): page detection, perspective correction, enhancement
 ├── ocr/                  # engine.py → run_ocr(): EasyOCR wrapper
-├── ui/                   # app.py: Streamlit interface
+├── ui/                   # app.py: Streamlit interface, api_client.py: functions to call the API
 ├── extraction/           # extractor.py → extract_fields(), rules.py (regular expressions)
 │   ├── training/         # train_model.ipynb: model training on Google Colab
 │   └── model/            # trained model (not versioned, see "Extraction model" below)
 ├── api/                  # main.py (FastAPI), db.py (PostgreSQL), pipeline.py → process()
 ├── samples/              # test documents and the expected output of each step
 ├── evaluation/           # evaluation scripts; results/ holds the result tables and charts
-├── docker-compose.yml    # PostgreSQL service
+├── tests/                # test_api.py: automated API tests (pytest)
+├── docker-compose.yml    # PostgreSQL service (host port 55432)
+├── pytest.ini            # pytest settings (only look in tests/)
 ├── requirements.txt      # Python dependencies
 ├── .env.example          # environment variables template
 └── README.md
@@ -152,9 +154,10 @@ Dates use the `YYYY-MM-DD` format, the total is always a number, `confidence` is
 | GET | `/documents` | List the saved documents |
 | GET | `/documents/{id}` | Get one document with its fields |
 | PUT | `/documents/{id}` | Save corrected fields |
-| GET | `/export/csv` | Download all documents as a CSV file |
+| GET | `/export/csv` | Download all documents as a CSV file (UTF-8 with BOM, opens correctly in Excel) |
+| GET | `/health` | Check that the API is running |
 
-The `POST /documents` response includes the images of each step (`original`, `edges`, `warped`, `enhanced`) as base64 PNG, so the interface can display them. Interactive API documentation is available at `http://localhost:8000/docs` while the API is running.
+The `POST /documents` response includes the images of each step (`original`, `edges`, `contour`, `warped`, `enhanced`) as base64 PNG, so the interface can display them. The interface calls the API through the functions in `ui/api_client.py` (`send_document`, `list_documents`, `update_document`, `export_csv`, `image_bytes`). Interactive API documentation is available at `http://localhost:8000/docs` while the API is running.
 
 For simulated perspective phone-photo samples with known corners, run `python evaluation/generate_preprocessing_samples.py`, then evaluate them with `python evaluation/evaluate_preprocessing.py --samples samples/preprocessing_phone --annotations samples/preprocessing_phone/annotations.csv --output outputs/preprocessing_phone`. These generated files are synthetic test fixtures, not real phone photographs.
 
@@ -250,7 +253,7 @@ pip install -r requirements.txt
 Copy `.env.example` to `.env`. The default values work for a local setup:
 
 ```
-DATABASE_URL=postgresql://docscanner:docscanner@localhost:5432/docscanner
+DATABASE_URL=postgresql://docscanner:docscanner@127.0.0.1:55432/docscanner
 API_URL=http://localhost:8000
 ```
 
@@ -261,12 +264,30 @@ The trained model is too large for GitHub, so it is not part of the repository. 
 ### Running the application
 
 ```bash
-docker compose up -d                          # start PostgreSQL (port 5432)
+docker compose up -d                          # start PostgreSQL (port 55432)
 uvicorn api.main:app --reload --port 8000     # start the API
 streamlit run ui/app.py                       # start the interface (port 8501)
 ```
 
 Then open `http://localhost:8501`, upload a photo or scan of a receipt or invoice, check the extracted fields, correct them if needed, and export the results to CSV.
+
+### Testing the API
+
+Without the interface, open `http://localhost:8000/docs` to try every endpoint, or run:
+
+```bash
+python -m api.check_db          # save, correct and export a sample document
+python -m api.check_pipeline    # run the pipeline on a sample invoice (fake OCR)
+python -m pytest -v             # 10 automated API tests (needs the database running)
+```
+
+The automated tests replace EasyOCR with a fake OCR that returns the OCR of `samples/synthetic/invoice_fr_01.png`, so they run in about two seconds.
+
+### Troubleshooting
+
+- **The first upload is slow (one to two minutes).** EasyOCR downloads and loads its models on the first document. The next documents take a few seconds.
+- **Database connection fails** (for example `password authentication failed`, or a `UnicodeDecodeError` on Windows). Another PostgreSQL installed on the computer is probably using the same port. Check with `netstat -ano | findstr :55432`. If the port is taken, change it in `docker-compose.yml` and `.env`, then run `docker compose down` and `docker compose up -d`.
+- **`pip install` fails on torch.** Use Python 3.11, as listed in the prerequisites.
 
 ## How we built it
 
