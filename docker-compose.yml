@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: docscanner-db
+    environment:
+      POSTGRES_USER: docscanner
+      POSTGRES_PASSWORD: docscanner
+      POSTGRES_DB: docscanner
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./api/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+volumes:
+  pgdata:
