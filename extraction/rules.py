@@ -72,7 +72,7 @@ MONTHS = {                                   # → month names (French, French a
 
 NUMERIC_DATE = re.compile(r"(?<![\d./-])(\d{1,2})[/.-](\d{1,2})[/.-](\d{4}|\d{2})(?![\d]|[./-]\d)")  # → 03/12/2026, 3-12-26, 03.12.2026
 ISO_DATE = re.compile(r"(?<![\d./-])(\d{4})[/.-](\d{1,2})[/.-](\d{1,2})(?![\d]|[./-]\d)")            # → 2026-12-03
-DAY_MONTH_YEAR = re.compile(r"\b(\d{1,2})(?:er)?\s+([A-Za-zÀ-ÿ]{3,9})\.?\s+(\d{4})\b")                # → 3 décembre 2026, 1er mars 2026, 03 Dec 2026
+DAY_MONTH_YEAR = re.compile(r"\b(\d{1,2})(?:er)?[\s./-]*([A-Za-zÀ-ÿ]{3,9})\.?[\s./-]*(\d{4})\b")      # → 3 décembre 2026, 1er mars 2026, 03 Dec 2026, 15-JAN-2019
 MONTH_DAY_YEAR = re.compile(r"\b([A-Za-z]{3,9})\.?\s+(\d{1,2}),?\s+(\d{4})\b")                       # → December 3, 2026 / Dec 12 2026
 
 DATE_KEYWORDS = ("date", " le ", "émise", "emise", "issued")                                 # → words that announce the document's date
