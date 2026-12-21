@@ -15,6 +15,7 @@ Run from the project root:
     python evaluation/evaluate_extraction.py
     python evaluation/evaluate_extraction.py --truth evaluation/ground_truth.csv --samples samples
     python evaluation/evaluate_extraction.py --jsonl extraction/training/synthetic/heldout.jsonl
+    python evaluation/evaluate_extraction.py --sroie --output evaluation/results/extraction_sroie.csv
     python evaluation/evaluate_extraction.py --no-model
 """
 
@@ -83,8 +84,27 @@ def predicts(method: str, field: str, model=None) -> bool:
     return method != "model" or field in (model.fields if model else [])
 
 
+def sroie_documents() -> list[tuple[dict, dict]]:
+    """The 347 SROIE test receipts, as in the training notebook (needs the datasets library)."""
+    from datasets import load_dataset                               # → imported here: only needed for --sroie
+    from extraction.model import ID2LABEL, fields_from_word_labels
+    docs = []
+    for i, ex in enumerate(load_dataset("trng1305/sroie_dataset")["test"]):
+        boxes = [[min(max(v, 0), 1000) for v in box] for box in ex["bboxes"]]   # → coordinates kept between 0 and 1000
+        lines = [{"text": w, "bbox": [[b[0], b[1]], [b[2], b[1]], [b[2], b[3]], [b[0], b[3]]], "confidence": 1.0}
+                 for w, b in zip(ex["words"], boxes)]               # → one OCR box per word, as in the notebook
+        ocr = {"lines": lines, "full_text": " ".join(ex["words"]), "width": 1000, "height": 1000}   # → boxes already on 0-1000
+        gold = fields_from_word_labels(ex["words"], [ID2LABEL[t] for t in ex["ner_tags"]])   # → correct values from the labels
+        row = {"file": f"sroie_{i:03d}", **{f: gold[f]["value"] for f in ("vendor_name", "date", "total")}}
+        row["compare"] = [f for f in ("vendor_name", "date", "total") if row[f] is not None]   # → SROIE has no invoice numbers
+        docs.append((row, ocr))
+    return docs
+
+
 def load_documents(args) -> list[tuple[dict, dict]]:
-    """(correct values, OCR output) of every document, from a CSV + OCR files or from a .jsonl file."""
+    """(correct values, OCR output) of every document, from a CSV + OCR files, a .jsonl file or SROIE."""
+    if args.sroie:
+        return sroie_documents()
     if args.jsonl:                                                  # → one JSON document per line, OCR and fields inside
         with open(args.jsonl, encoding="utf-8") as f:
             records = [json.loads(line) for line in f if line.strip()]
@@ -105,12 +125,13 @@ def main():
     parser.add_argument("--truth", default="samples/synthetic/ground_truth.csv", help="CSV of correct values")
     parser.add_argument("--samples", default=None, help="folder of the <file>_ocr.json files (default: the CSV's folder)")
     parser.add_argument("--jsonl", default=None, help="read the documents from a .jsonl file instead of a CSV")
+    parser.add_argument("--sroie", action="store_true", help="evaluate on the SROIE test receipts (needs datasets)")
     parser.add_argument("--output", default="evaluation/results/extraction_synthetic.csv", help="where to save every comparison")
     parser.add_argument("--no-model", action="store_true", help="evaluate the regex rules only")
     args = parser.parse_args()
 
     docs = load_documents(args)
-    source = args.jsonl or args.truth
+    source = "SROIE test" if args.sroie else args.jsonl or args.truth
 
     model = None if args.no_model else load_model()                 # → the trained model, if available
     methods = ["regex", "model", "model + regex"] if model else ["regex"]
@@ -119,16 +140,18 @@ def main():
 
     results = []                                                    # → every comparison
     correct = {m: {f: 0 for f in FIELDS} for m in methods}          # → correct values per method and field
+    counted = {m: {f: 0 for f in FIELDS} for m in methods}          # → values compared per method and field
     all_correct = {m: 0 for m in methods}                           # → documents with every field right
     for row, ocr in docs:
         for method in methods:
             predicted = predicted_values(run_method(method, ocr, model))
             document_ok = True
-            for field in FIELDS:
+            for field in row.get("compare", FIELDS):                # → SROIE: only the fields it has labels for
                 if not predicts(method, field, model):              # → nothing to compare
                     continue
-                ok = is_correct(field, row[field], predicted[field])
+                ok = is_correct(field, str(row[field]), predicted[field])
                 correct[method][field] += ok                        # → True counts as 1
+                counted[method][field] += 1
                 document_ok &= ok
                 results.append({"method": method, "file": row["file"], "field": field, "expected": row[field],
                                 "predicted": predicted[field], "correct": ok})
@@ -138,9 +161,9 @@ def main():
     print(f"\nExtraction accuracy on {total_docs} documents ({source})\n")
     print(f"{'Field':<16}" + "".join(f"{m:>16}" for m in methods))
     for field in FIELDS:
-        cells = [f"{correct[m][field] / total_docs:.0%}" if predicts(m, field, model) else "-" for m in methods]
+        cells = [f"{correct[m][field] / counted[m][field]:.1%}" if counted[m][field] else "-" for m in methods]
         print(f"{field:<16}" + "".join(f"{c:>16}" for c in cells))
-    cells = [f"{all_correct[m] / total_docs:.0%}" if m != "model" else "-" for m in methods]
+    cells = [f"{all_correct[m] / total_docs:.1%}" if m != "model" else "-" for m in methods]
     print(f"{'all fields':<16}" + "".join(f"{c:>16}" for c in cells))
 
     shown = methods[-1]                                             # → the mistakes of the method the application uses
