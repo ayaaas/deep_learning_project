@@ -1,0 +1,2801 @@
+method,file,field,expected,predicted,correct
+regex,heldout_0000,vendor_name,Maison Nour Import Export,Maison Nour Import Export,True
+regex,heldout_0000,date,2026-07-11,2026-07-11,True
+regex,heldout_0000,invoice_number,FA33601,,False
+regex,heldout_0000,total,72801.52,72801.52,True
+regex,heldout_0000,currency,MAD,MAD,True
+model,heldout_0000,vendor_name,Maison Nour Import Export,Maison Nour Import Export,True
+model,heldout_0000,date,2026-07-11,2026-07-11,True
+model,heldout_0000,invoice_number,FA33601,FA33601,True
+model,heldout_0000,total,72801.52,72801.52,True
+model + regex,heldout_0000,vendor_name,Maison Nour Import Export,Maison Nour Import Export,True
+model + regex,heldout_0000,date,2026-07-11,2026-07-11,True
+model + regex,heldout_0000,invoice_number,FA33601,FA33601,True
+model + regex,heldout_0000,total,72801.52,72801.52,True
+model + regex,heldout_0000,currency,MAD,MAD,True
+regex,heldout_0001,vendor_name,Menuiserie d'Anfa SARL,Menuiserie d'Anfa SARL,True
+regex,heldout_0001,date,2025-03-15,2025-03-15,True
+regex,heldout_0001,invoice_number,INV5257,,False
+regex,heldout_0001,total,4481.70,4481.7,True
+regex,heldout_0001,currency,,,True
+model,heldout_0001,vendor_name,Menuiserie d'Anfa SARL,Menuiserie d'Anfa SARL,True
+model,heldout_0001,date,2025-03-15,2025-03-15,True
+model,heldout_0001,invoice_number,INV5257,INV5257,True
+model,heldout_0001,total,4481.70,4481.7,True
+model + regex,heldout_0001,vendor_name,Menuiserie d'Anfa SARL,Menuiserie d'Anfa SARL,True
+model + regex,heldout_0001,date,2025-03-15,2025-03-15,True
+model + regex,heldout_0001,invoice_number,INV5257,INV5257,True
+model + regex,heldout_0001,total,4481.70,4481.7,True
+model + regex,heldout_0001,currency,,,True
+regex,heldout_0002,vendor_name,Salon Lamrani,Salon Lamrani,True
+regex,heldout_0002,date,2025-10-10,2025-10-10,True
+regex,heldout_0002,invoice_number,FAC-86921,,False
+regex,heldout_0002,total,8829.90,8829.9,True
+regex,heldout_0002,currency,MAD,MAD,True
+model,heldout_0002,vendor_name,Salon Lamrani,Salon Lamrani,True
+model,heldout_0002,date,2025-10-10,2025-10-10,True
+model,heldout_0002,invoice_number,FAC-86921,FAC-86921,True
+model,heldout_0002,total,8829.90,8829.9,True
+model + regex,heldout_0002,vendor_name,Salon Lamrani,Salon Lamrani,True
+model + regex,heldout_0002,date,2025-10-10,2025-10-10,True
+model + regex,heldout_0002,invoice_number,FAC-86921,FAC-86921,True
+model + regex,heldout_0002,total,8829.90,8829.9,True
+model + regex,heldout_0002,currency,MAD,MAD,True
+regex,heldout_0003,vendor_name,Salon Saadi,Salon Saadi,True
+regex,heldout_0003,date,2026-10-23,2026-10-23,True
+regex,heldout_0003,invoice_number,F-2026-4843,,False
+regex,heldout_0003,total,5995.84,5995.84,True
+regex,heldout_0003,currency,MAD,MAD,True
+model,heldout_0003,vendor_name,Salon Saadi,Salon Saadi,True
+model,heldout_0003,date,2026-10-23,2026-10-23,True
+model,heldout_0003,invoice_number,F-2026-4843,F-2026-4843,True
+model,heldout_0003,total,5995.84,5995.84,True
+model + regex,heldout_0003,vendor_name,Salon Saadi,Salon Saadi,True
+model + regex,heldout_0003,date,2026-10-23,2026-10-23,True
+model + regex,heldout_0003,invoice_number,F-2026-4843,F-2026-4843,True
+model + regex,heldout_0003,total,5995.84,5995.84,True
+model + regex,heldout_0003,currency,MAD,MAD,True
+regex,heldout_0004,vendor_name,Studio Nour,Studio Nour,True
+regex,heldout_0004,date,2025-05-12,2025-05-12,True
+regex,heldout_0004,invoice_number,FAC-44621,,False
+regex,heldout_0004,total,63273.19,63273.19,True
+regex,heldout_0004,currency,EUR,EUR,True
+model,heldout_0004,vendor_name,Studio Nour,Studio Nour,True
+model,heldout_0004,date,2025-05-12,2025-05-12,True
+model,heldout_0004,invoice_number,FAC-44621,FAC-44621,True
+model,heldout_0004,total,63273.19,63273.19,True
+model + regex,heldout_0004,vendor_name,Studio Nour,Studio Nour,True
+model + regex,heldout_0004,date,2025-05-12,2025-05-12,True
+model + regex,heldout_0004,invoice_number,FAC-44621,FAC-44621,True
+model + regex,heldout_0004,total,63273.19,63273.19,True
+model + regex,heldout_0004,currency,EUR,EUR,True
+regex,heldout_0005,vendor_name,Studio du Sud SARL,Studio du Sud SARL,True
+regex,heldout_0005,date,2024-09-20,2024-09-20,True
+regex,heldout_0005,invoice_number,F-2024-7998,,False
+regex,heldout_0005,total,20797.98,20797.98,True
+regex,heldout_0005,currency,EUR,EUR,True
+model,heldout_0005,vendor_name,Studio du Sud SARL,Studio du Sud SARL,True
+model,heldout_0005,date,2024-09-20,2024-09-20,True
+model,heldout_0005,invoice_number,F-2024-7998,F-2024-7998,True
+model,heldout_0005,total,20797.98,20797.98,True
+model + regex,heldout_0005,vendor_name,Studio du Sud SARL,Studio du Sud SARL,True
+model + regex,heldout_0005,date,2024-09-20,2024-09-20,True
+model + regex,heldout_0005,invoice_number,F-2024-7998,F-2024-7998,True
+model + regex,heldout_0005,total,20797.98,20797.98,True
+model + regex,heldout_0005,currency,EUR,EUR,True
+regex,heldout_0006,vendor_name,Comptoir d'Anfa SARL,Comptoir d'Anfa SARL,True
+regex,heldout_0006,date,2024-09-10,2024-09-10,True
+regex,heldout_0006,invoice_number,FA58946,,False
+regex,heldout_0006,total,13861.97,13861.97,True
+regex,heldout_0006,currency,MAD,MAD,True
+model,heldout_0006,vendor_name,Comptoir d'Anfa SARL,Comptoir d'Anfa SARL,True
+model,heldout_0006,date,2024-09-10,2024-09-10,True
+model,heldout_0006,invoice_number,FA58946,FA58946,True
+model,heldout_0006,total,13861.97,13861.97,True
+model + regex,heldout_0006,vendor_name,Comptoir d'Anfa SARL,Comptoir d'Anfa SARL,True
+model + regex,heldout_0006,date,2024-09-10,2024-09-10,True
+model + regex,heldout_0006,invoice_number,FA58946,FA58946,True
+model + regex,heldout_0006,total,13861.97,13861.97,True
+model + regex,heldout_0006,currency,MAD,MAD,True
+regex,heldout_0007,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+regex,heldout_0007,date,2025-08-27,2025-08-27,True
+regex,heldout_0007,invoice_number,2025/295,,False
+regex,heldout_0007,total,56613.51,56613.51,True
+regex,heldout_0007,currency,,,True
+model,heldout_0007,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+model,heldout_0007,date,2025-08-27,2025-08-27,True
+model,heldout_0007,invoice_number,2025/295,2025/295,True
+model,heldout_0007,total,56613.51,56613.51,True
+model + regex,heldout_0007,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+model + regex,heldout_0007,date,2025-08-27,2025-08-27,True
+model + regex,heldout_0007,invoice_number,2025/295,2025/295,True
+model + regex,heldout_0007,total,56613.51,56613.51,True
+model + regex,heldout_0007,currency,,,True
+regex,heldout_0008,vendor_name,Droguerie Ifrane Import Export,Droguerie Ifrane Import Export,True
+regex,heldout_0008,date,2024-03-11,2024-03-11,True
+regex,heldout_0008,invoice_number,39259,,False
+regex,heldout_0008,total,402.65,402.65,True
+regex,heldout_0008,currency,,,True
+model,heldout_0008,vendor_name,Droguerie Ifrane Import Export,Droguerie Ifrane Import Export,True
+model,heldout_0008,date,2024-03-11,2024-03-11,True
+model,heldout_0008,invoice_number,39259,39259,True
+model,heldout_0008,total,402.65,402.65,True
+model + regex,heldout_0008,vendor_name,Droguerie Ifrane Import Export,Droguerie Ifrane Import Export,True
+model + regex,heldout_0008,date,2024-03-11,2024-03-11,True
+model + regex,heldout_0008,invoice_number,39259,39259,True
+model + regex,heldout_0008,total,402.65,402.65,True
+model + regex,heldout_0008,currency,,,True
+regex,heldout_0009,vendor_name,Salon El Kitab SARL,Salon El Kitab SARL,True
+regex,heldout_0009,date,2026-09-18,2026-09-18,True
+regex,heldout_0009,invoice_number,FA87846,,False
+regex,heldout_0009,total,48473.40,48473.4,True
+regex,heldout_0009,currency,EUR,EUR,True
+model,heldout_0009,vendor_name,Salon El Kitab SARL,Salon El Kitab SARL,True
+model,heldout_0009,date,2026-09-18,2026-09-18,True
+model,heldout_0009,invoice_number,FA87846,FA87846,True
+model,heldout_0009,total,48473.40,48473.4,True
+model + regex,heldout_0009,vendor_name,Salon El Kitab SARL,Salon El Kitab SARL,True
+model + regex,heldout_0009,date,2026-09-18,2026-09-18,True
+model + regex,heldout_0009,invoice_number,FA87846,FA87846,True
+model + regex,heldout_0009,total,48473.40,48473.4,True
+model + regex,heldout_0009,currency,EUR,EUR,True
+regex,heldout_0010,vendor_name,Studio du Sud et Cie,Studio du Sud et Cie,True
+regex,heldout_0010,date,2026-09-02,2026-09-17,False
+regex,heldout_0010,invoice_number,278/26,,False
+regex,heldout_0010,total,32663.84,32663.84,True
+regex,heldout_0010,currency,EUR,EUR,True
+model,heldout_0010,vendor_name,Studio du Sud et Cie,Studio du Sud et Cie,True
+model,heldout_0010,date,2026-09-02,2026-09-02,True
+model,heldout_0010,invoice_number,278/26,278/26,True
+model,heldout_0010,total,32663.84,32663.84,True
+model + regex,heldout_0010,vendor_name,Studio du Sud et Cie,Studio du Sud et Cie,True
+model + regex,heldout_0010,date,2026-09-02,2026-09-02,True
+model + regex,heldout_0010,invoice_number,278/26,278/26,True
+model + regex,heldout_0010,total,32663.84,32663.84,True
+model + regex,heldout_0010,currency,EUR,EUR,True
+regex,heldout_0011,vendor_name,Atelier Yasmine,,False
+regex,heldout_0011,date,2026-09-25,2026-09-25,True
+regex,heldout_0011,invoice_number,FAC-19638,,False
+regex,heldout_0011,total,19496.66,20245.76,False
+regex,heldout_0011,currency,MAD,MAD,True
+model,heldout_0011,vendor_name,Atelier Yasmine,Atelier Yasmine,True
+model,heldout_0011,date,2026-09-25,2026-09-25,True
+model,heldout_0011,invoice_number,FAC-19638,FAC-19638,True
+model,heldout_0011,total,19496.66,19496.66,True
+model + regex,heldout_0011,vendor_name,Atelier Yasmine,Atelier Yasmine,True
+model + regex,heldout_0011,date,2026-09-25,2026-09-25,True
+model + regex,heldout_0011,invoice_number,FAC-19638,FAC-19638,True
+model + regex,heldout_0011,total,19496.66,19496.66,True
+model + regex,heldout_0011,currency,MAD,MAD,True
+regex,heldout_0012,vendor_name,Bazar Yasmine Import Export,Bazar Yasmine Import Export,True
+regex,heldout_0012,date,2026-11-24,2026-11-24,True
+regex,heldout_0012,invoice_number,FA34534,,False
+regex,heldout_0012,total,36346.27,36346.27,True
+regex,heldout_0012,currency,,,True
+model,heldout_0012,vendor_name,Bazar Yasmine Import Export,Bazar Yasmine Import Export,True
+model,heldout_0012,date,2026-11-24,2026-11-24,True
+model,heldout_0012,invoice_number,FA34534,FA34534,True
+model,heldout_0012,total,36346.27,36346.27,True
+model + regex,heldout_0012,vendor_name,Bazar Yasmine Import Export,Bazar Yasmine Import Export,True
+model + regex,heldout_0012,date,2026-11-24,2026-11-24,True
+model + regex,heldout_0012,invoice_number,FA34534,FA34534,True
+model + regex,heldout_0012,total,36346.27,36346.27,True
+model + regex,heldout_0012,currency,,,True
+regex,heldout_0013,vendor_name,Droguerie Nour,Droguerie Nour,True
+regex,heldout_0013,date,2025-02-14,2025-02-14,True
+regex,heldout_0013,invoice_number,INV4385,,False
+regex,heldout_0013,total,30901.02,30901.02,True
+regex,heldout_0013,currency,EUR,EUR,True
+model,heldout_0013,vendor_name,Droguerie Nour,Droguerie Nour,True
+model,heldout_0013,date,2025-02-14,2025-02-14,True
+model,heldout_0013,invoice_number,INV4385,INV4385,True
+model,heldout_0013,total,30901.02,30901.02,True
+model + regex,heldout_0013,vendor_name,Droguerie Nour,Droguerie Nour,True
+model + regex,heldout_0013,date,2025-02-14,2025-02-14,True
+model + regex,heldout_0013,invoice_number,INV4385,INV4385,True
+model + regex,heldout_0013,total,30901.02,30901.02,True
+model + regex,heldout_0013,currency,EUR,EUR,True
+regex,heldout_0014,vendor_name,Droguerie Yasmine Import Export,Droguerie Yasmine Import Export,True
+regex,heldout_0014,date,2024-06-21,2024-06-21,True
+regex,heldout_0014,invoice_number,INV1725,,False
+regex,heldout_0014,total,4639.96,7115.51,False
+regex,heldout_0014,currency,EUR,EUR,True
+model,heldout_0014,vendor_name,Droguerie Yasmine Import Export,Droguerie Yasmine Import Export,True
+model,heldout_0014,date,2024-06-21,2024-06-21,True
+model,heldout_0014,invoice_number,INV1725,INV1725,True
+model,heldout_0014,total,4639.96,4639.96,True
+model + regex,heldout_0014,vendor_name,Droguerie Yasmine Import Export,Droguerie Yasmine Import Export,True
+model + regex,heldout_0014,date,2024-06-21,2024-06-21,True
+model + regex,heldout_0014,invoice_number,INV1725,INV1725,True
+model + regex,heldout_0014,total,4639.96,4639.96,True
+model + regex,heldout_0014,currency,EUR,EUR,True
+regex,heldout_0015,vendor_name,Studio du Sud,Studio du Sud,True
+regex,heldout_0015,date,2026-06-28,2026-06-28,True
+regex,heldout_0015,invoice_number,390/26,,False
+regex,heldout_0015,total,21227.33,21227.33,True
+regex,heldout_0015,currency,MAD,MAD,True
+model,heldout_0015,vendor_name,Studio du Sud,Studio du Sud,True
+model,heldout_0015,date,2026-06-28,2026-06-28,True
+model,heldout_0015,invoice_number,390/26,390/26,True
+model,heldout_0015,total,21227.33,21227.33,True
+model + regex,heldout_0015,vendor_name,Studio du Sud,Studio du Sud,True
+model + regex,heldout_0015,date,2026-06-28,2026-06-28,True
+model + regex,heldout_0015,invoice_number,390/26,390/26,True
+model + regex,heldout_0015,total,21227.33,21227.33,True
+model + regex,heldout_0015,currency,MAD,MAD,True
+regex,heldout_0016,vendor_name,Menuiserie d'Anfa,Menuiserie d'Anfa,True
+regex,heldout_0016,date,2024-06-18,2024-06-28,False
+regex,heldout_0016,invoice_number,FA78121,,False
+regex,heldout_0016,total,25032.26,25032.26,True
+regex,heldout_0016,currency,MAD,MAD,True
+model,heldout_0016,vendor_name,Menuiserie d'Anfa,Menuiserie d'Anfa,True
+model,heldout_0016,date,2024-06-18,2024-06-18,True
+model,heldout_0016,invoice_number,FA78121,FA78121,True
+model,heldout_0016,total,25032.26,25032.26,True
+model + regex,heldout_0016,vendor_name,Menuiserie d'Anfa,Menuiserie d'Anfa,True
+model + regex,heldout_0016,date,2024-06-18,2024-06-18,True
+model + regex,heldout_0016,invoice_number,FA78121,FA78121,True
+model + regex,heldout_0016,total,25032.26,25032.26,True
+model + regex,heldout_0016,currency,MAD,MAD,True
+regex,heldout_0017,vendor_name,Maison Kenza et Cie,Maison Kenza et Cie,True
+regex,heldout_0017,date,2025-03-15,2025-03-15,True
+regex,heldout_0017,invoice_number,FAC-76982,,False
+regex,heldout_0017,total,57265.32,57265.32,True
+regex,heldout_0017,currency,EUR,EUR,True
+model,heldout_0017,vendor_name,Maison Kenza et Cie,Maison Kenza et Cie,True
+model,heldout_0017,date,2025-03-15,2025-03-15,True
+model,heldout_0017,invoice_number,FAC-76982,FAC-76982,True
+model,heldout_0017,total,57265.32,57265.32,True
+model + regex,heldout_0017,vendor_name,Maison Kenza et Cie,Maison Kenza et Cie,True
+model + regex,heldout_0017,date,2025-03-15,2025-03-15,True
+model + regex,heldout_0017,invoice_number,FAC-76982,FAC-76982,True
+model + regex,heldout_0017,total,57265.32,57265.32,True
+model + regex,heldout_0017,currency,EUR,EUR,True
+regex,heldout_0018,vendor_name,Entreprise Chraibi SARL,Entreprise Chraibi SARL,True
+regex,heldout_0018,date,2024-11-04,2024-11-04,True
+regex,heldout_0018,invoice_number,924/24,,False
+regex,heldout_0018,total,42783.46,42783.46,True
+regex,heldout_0018,currency,MAD,MAD,True
+model,heldout_0018,vendor_name,Entreprise Chraibi SARL,Entreprise Chraibi SARL,True
+model,heldout_0018,date,2024-11-04,2024-11-04,True
+model,heldout_0018,invoice_number,924/24,924/24,True
+model,heldout_0018,total,42783.46,42783.46,True
+model + regex,heldout_0018,vendor_name,Entreprise Chraibi SARL,Entreprise Chraibi SARL,True
+model + regex,heldout_0018,date,2024-11-04,2024-11-04,True
+model + regex,heldout_0018,invoice_number,924/24,924/24,True
+model + regex,heldout_0018,total,42783.46,42783.46,True
+model + regex,heldout_0018,currency,MAD,MAD,True
+regex,heldout_0019,vendor_name,Bazar El Kitab Import Export,Bazar El Kitab Import Export,True
+regex,heldout_0019,date,2024-03-23,2024-03-23,True
+regex,heldout_0019,invoice_number,F-2024-4777,,False
+regex,heldout_0019,total,50976.86,50976.86,True
+regex,heldout_0019,currency,EUR,EUR,True
+model,heldout_0019,vendor_name,Bazar El Kitab Import Export,Bazar El Kitab Import Export,True
+model,heldout_0019,date,2024-03-23,2024-03-23,True
+model,heldout_0019,invoice_number,F-2024-4777,F-2024-4777,True
+model,heldout_0019,total,50976.86,50976.86,True
+model + regex,heldout_0019,vendor_name,Bazar El Kitab Import Export,Bazar El Kitab Import Export,True
+model + regex,heldout_0019,date,2024-03-23,2024-03-23,True
+model + regex,heldout_0019,invoice_number,F-2024-4777,F-2024-4777,True
+model + regex,heldout_0019,total,50976.86,50976.86,True
+model + regex,heldout_0019,currency,EUR,EUR,True
+regex,heldout_0020,vendor_name,Maison Saadi,Maison Saadi,True
+regex,heldout_0020,date,2026-09-04,2026-09-04,True
+regex,heldout_0020,invoice_number,FA73449,,False
+regex,heldout_0020,total,55334.69,55334.69,True
+regex,heldout_0020,currency,MAD,MAD,True
+model,heldout_0020,vendor_name,Maison Saadi,Maison Saadi,True
+model,heldout_0020,date,2026-09-04,2026-09-04,True
+model,heldout_0020,invoice_number,FA73449,FA73449,True
+model,heldout_0020,total,55334.69,55334.69,True
+model + regex,heldout_0020,vendor_name,Maison Saadi,Maison Saadi,True
+model + regex,heldout_0020,date,2026-09-04,2026-09-04,True
+model + regex,heldout_0020,invoice_number,FA73449,FA73449,True
+model + regex,heldout_0020,total,55334.69,55334.69,True
+model + regex,heldout_0020,currency,MAD,MAD,True
+regex,heldout_0021,vendor_name,Épicerie Chraibi Import Export,Épicerie Chraibi Import Export,True
+regex,heldout_0021,date,2026-01-02,2026-01-02,True
+regex,heldout_0021,invoice_number,08657,,False
+regex,heldout_0021,total,470.28,520.0,False
+regex,heldout_0021,currency,,,True
+model,heldout_0021,vendor_name,Épicerie Chraibi Import Export,Épicerie Chraibi Import Export,True
+model,heldout_0021,date,2026-01-02,2026-01-02,True
+model,heldout_0021,invoice_number,08657,08657,True
+model,heldout_0021,total,470.28,470.28,True
+model + regex,heldout_0021,vendor_name,Épicerie Chraibi Import Export,Épicerie Chraibi Import Export,True
+model + regex,heldout_0021,date,2026-01-02,2026-01-02,True
+model + regex,heldout_0021,invoice_number,08657,08657,True
+model + regex,heldout_0021,total,470.28,470.28,True
+model + regex,heldout_0021,currency,,,True
+regex,heldout_0022,vendor_name,Maison Nour SARL,Maison Nour SARL,True
+regex,heldout_0022,date,2025-02-22,2025-02-22,True
+regex,heldout_0022,invoice_number,FAC-25761,,False
+regex,heldout_0022,total,78017.22,78017.22,True
+regex,heldout_0022,currency,EUR,EUR,True
+model,heldout_0022,vendor_name,Maison Nour SARL,Maison Nour SARL,True
+model,heldout_0022,date,2025-02-22,2025-02-22,True
+model,heldout_0022,invoice_number,FAC-25761,FAC-25761,True
+model,heldout_0022,total,78017.22,78017.22,True
+model + regex,heldout_0022,vendor_name,Maison Nour SARL,Maison Nour SARL,True
+model + regex,heldout_0022,date,2025-02-22,2025-02-22,True
+model + regex,heldout_0022,invoice_number,FAC-25761,FAC-25761,True
+model + regex,heldout_0022,total,78017.22,78017.22,True
+model + regex,heldout_0022,currency,EUR,EUR,True
+regex,heldout_0023,vendor_name,Maison Yasmine et Cie,Maison Yasmine et Cie,True
+regex,heldout_0023,date,2025-06-05,2025-06-05,True
+regex,heldout_0023,invoice_number,F-2025-2108,,False
+regex,heldout_0023,total,36902.37,36902.37,True
+regex,heldout_0023,currency,MAD,MAD,True
+model,heldout_0023,vendor_name,Maison Yasmine et Cie,Maison Yasmine et Cie,True
+model,heldout_0023,date,2025-06-05,2025-06-05,True
+model,heldout_0023,invoice_number,F-2025-2108,F-2025-2108,True
+model,heldout_0023,total,36902.37,36902.37,True
+model + regex,heldout_0023,vendor_name,Maison Yasmine et Cie,Maison Yasmine et Cie,True
+model + regex,heldout_0023,date,2025-06-05,2025-06-05,True
+model + regex,heldout_0023,invoice_number,F-2025-2108,F-2025-2108,True
+model + regex,heldout_0023,total,36902.37,36902.37,True
+model + regex,heldout_0023,currency,MAD,MAD,True
+regex,heldout_0024,vendor_name,Dar Kenza,Dar Kenza,True
+regex,heldout_0024,date,2026-09-04,2026-09-04,True
+regex,heldout_0024,invoice_number,41716,,False
+regex,heldout_0024,total,278.91,278.91,True
+regex,heldout_0024,currency,,,True
+model,heldout_0024,vendor_name,Dar Kenza,Dar Kenza,True
+model,heldout_0024,date,2026-09-04,2026-09-04,True
+model,heldout_0024,invoice_number,41716,41716,True
+model,heldout_0024,total,278.91,278.91,True
+model + regex,heldout_0024,vendor_name,Dar Kenza,Dar Kenza,True
+model + regex,heldout_0024,date,2026-09-04,2026-09-04,True
+model + regex,heldout_0024,invoice_number,41716,41716,True
+model + regex,heldout_0024,total,278.91,278.91,True
+model + regex,heldout_0024,currency,,,True
+regex,heldout_0025,vendor_name,Salon Ifrane,Salon Ifrane,True
+regex,heldout_0025,date,2025-07-21,2025-07-21,True
+regex,heldout_0025,invoice_number,FA54194,,False
+regex,heldout_0025,total,59002.74,59002.74,True
+regex,heldout_0025,currency,EUR,EUR,True
+model,heldout_0025,vendor_name,Salon Ifrane,Salon Ifrane,True
+model,heldout_0025,date,2025-07-21,2025-07-21,True
+model,heldout_0025,invoice_number,FA54194,FA54194,True
+model,heldout_0025,total,59002.74,59002.74,True
+model + regex,heldout_0025,vendor_name,Salon Ifrane,Salon Ifrane,True
+model + regex,heldout_0025,date,2025-07-21,2025-07-21,True
+model + regex,heldout_0025,invoice_number,FA54194,FA54194,True
+model + regex,heldout_0025,total,59002.74,59002.74,True
+model + regex,heldout_0025,currency,EUR,EUR,True
+regex,heldout_0026,vendor_name,Studio Lamrani Import Export,Studio Lamrani Import Export,True
+regex,heldout_0026,date,2025-11-07,2025-11-07,True
+regex,heldout_0026,invoice_number,FAC-70735,,False
+regex,heldout_0026,total,17446.38,17446.38,True
+regex,heldout_0026,currency,EUR,EUR,True
+model,heldout_0026,vendor_name,Studio Lamrani Import Export,Studio Lamrani Import Export,True
+model,heldout_0026,date,2025-11-07,2025-11-07,True
+model,heldout_0026,invoice_number,FAC-70735,FAC-70735,True
+model,heldout_0026,total,17446.38,17446.38,True
+model + regex,heldout_0026,vendor_name,Studio Lamrani Import Export,Studio Lamrani Import Export,True
+model + regex,heldout_0026,date,2025-11-07,2025-11-07,True
+model + regex,heldout_0026,invoice_number,FAC-70735,FAC-70735,True
+model + regex,heldout_0026,total,17446.38,17446.38,True
+model + regex,heldout_0026,currency,EUR,EUR,True
+regex,heldout_0027,vendor_name,Maison Yasmine Import Export,Maison Yasmine Import Export,True
+regex,heldout_0027,date,2024-09-21,2024-09-28,False
+regex,heldout_0027,invoice_number,FAC-14266,,False
+regex,heldout_0027,total,57356.38,57356.38,True
+regex,heldout_0027,currency,EUR,EUR,True
+model,heldout_0027,vendor_name,Maison Yasmine Import Export,Maison Yasmine Import Export,True
+model,heldout_0027,date,2024-09-21,2024-09-21,True
+model,heldout_0027,invoice_number,FAC-14266,FAC-14266,True
+model,heldout_0027,total,57356.38,57356.38,True
+model + regex,heldout_0027,vendor_name,Maison Yasmine Import Export,Maison Yasmine Import Export,True
+model + regex,heldout_0027,date,2024-09-21,2024-09-21,True
+model + regex,heldout_0027,invoice_number,FAC-14266,FAC-14266,True
+model + regex,heldout_0027,total,57356.38,57356.38,True
+model + regex,heldout_0027,currency,EUR,EUR,True
+regex,heldout_0028,vendor_name,Entreprise Lamrani,Entreprise Lamrani,True
+regex,heldout_0028,date,2026-09-23,2026-09-23,True
+regex,heldout_0028,invoice_number,F-2026-5316,,False
+regex,heldout_0028,total,73572.60,73572.6,True
+regex,heldout_0028,currency,EUR,EUR,True
+model,heldout_0028,vendor_name,Entreprise Lamrani,Entreprise Lamrani,True
+model,heldout_0028,date,2026-09-23,2026-09-23,True
+model,heldout_0028,invoice_number,F-2026-5316,F-2026-5316,True
+model,heldout_0028,total,73572.60,73572.6,True
+model + regex,heldout_0028,vendor_name,Entreprise Lamrani,Entreprise Lamrani,True
+model + regex,heldout_0028,date,2026-09-23,2026-09-23,True
+model + regex,heldout_0028,invoice_number,F-2026-5316,F-2026-5316,True
+model + regex,heldout_0028,total,73572.60,73572.6,True
+model + regex,heldout_0028,currency,EUR,EUR,True
+regex,heldout_0029,vendor_name,Les Délices d'Anfa,Les Délices d'Anfa,True
+regex,heldout_0029,date,2026-12-22,2026-12-22,True
+regex,heldout_0029,invoice_number,FA80029,,False
+regex,heldout_0029,total,14311.38,14311.38,True
+regex,heldout_0029,currency,EUR,EUR,True
+model,heldout_0029,vendor_name,Les Délices d'Anfa,Les Délices d'Anfa,True
+model,heldout_0029,date,2026-12-22,2026-12-22,True
+model,heldout_0029,invoice_number,FA80029,FA80029,True
+model,heldout_0029,total,14311.38,14311.38,True
+model + regex,heldout_0029,vendor_name,Les Délices d'Anfa,Les Délices d'Anfa,True
+model + regex,heldout_0029,date,2026-12-22,2026-12-22,True
+model + regex,heldout_0029,invoice_number,FA80029,FA80029,True
+model + regex,heldout_0029,total,14311.38,14311.38,True
+model + regex,heldout_0029,currency,EUR,EUR,True
+regex,heldout_0030,vendor_name,Entreprise du Sud et Cie,Entreprise du Sud et Cie,True
+regex,heldout_0030,date,2024-07-21,2024-07-21,True
+regex,heldout_0030,invoice_number,FAC-65162,,False
+regex,heldout_0030,total,13789.80,13789.8,True
+regex,heldout_0030,currency,MAD,MAD,True
+model,heldout_0030,vendor_name,Entreprise du Sud et Cie,Entreprise du Sud et Cie,True
+model,heldout_0030,date,2024-07-21,2024-07-21,True
+model,heldout_0030,invoice_number,FAC-65162,FAC-65162,True
+model,heldout_0030,total,13789.80,13789.8,True
+model + regex,heldout_0030,vendor_name,Entreprise du Sud et Cie,Entreprise du Sud et Cie,True
+model + regex,heldout_0030,date,2024-07-21,2024-07-21,True
+model + regex,heldout_0030,invoice_number,FAC-65162,FAC-65162,True
+model + regex,heldout_0030,total,13789.80,13789.8,True
+model + regex,heldout_0030,currency,MAD,MAD,True
+regex,heldout_0031,vendor_name,Bazar Kenza Import Export,Bazar Kenza Import Export,True
+regex,heldout_0031,date,2025-01-18,2025-01-18,True
+regex,heldout_0031,invoice_number,INV7715,,False
+regex,heldout_0031,total,20545.45,20545.45,True
+regex,heldout_0031,currency,EUR,EUR,True
+model,heldout_0031,vendor_name,Bazar Kenza Import Export,Bazar Kenza Import Export,True
+model,heldout_0031,date,2025-01-18,2025-01-18,True
+model,heldout_0031,invoice_number,INV7715,INV7715,True
+model,heldout_0031,total,20545.45,20545.45,True
+model + regex,heldout_0031,vendor_name,Bazar Kenza Import Export,Bazar Kenza Import Export,True
+model + regex,heldout_0031,date,2025-01-18,2025-01-18,True
+model + regex,heldout_0031,invoice_number,INV7715,INV7715,True
+model + regex,heldout_0031,total,20545.45,20545.45,True
+model + regex,heldout_0031,currency,EUR,EUR,True
+regex,heldout_0032,vendor_name,Bazar d'Anfa,Bazar d'Anfa,True
+regex,heldout_0032,date,2025-11-16,2025-11-16,True
+regex,heldout_0032,invoice_number,84120,,False
+regex,heldout_0032,total,177.74,197.0,False
+regex,heldout_0032,currency,,,True
+model,heldout_0032,vendor_name,Bazar d'Anfa,Bazar d'Anfa,True
+model,heldout_0032,date,2025-11-16,2025-11-16,True
+model,heldout_0032,invoice_number,84120,84120,True
+model,heldout_0032,total,177.74,177.74,True
+model + regex,heldout_0032,vendor_name,Bazar d'Anfa,Bazar d'Anfa,True
+model + regex,heldout_0032,date,2025-11-16,2025-11-16,True
+model + regex,heldout_0032,invoice_number,84120,84120,True
+model + regex,heldout_0032,total,177.74,177.74,True
+model + regex,heldout_0032,currency,,,True
+regex,heldout_0033,vendor_name,Atelier d'Anfa,,False
+regex,heldout_0033,date,2024-03-21,2024-03-21,True
+regex,heldout_0033,invoice_number,F-2024-9734,,False
+regex,heldout_0033,total,67230.36,67230.36,True
+regex,heldout_0033,currency,EUR,EUR,True
+model,heldout_0033,vendor_name,Atelier d'Anfa,Atelier d'Anfa,True
+model,heldout_0033,date,2024-03-21,2024-03-21,True
+model,heldout_0033,invoice_number,F-2024-9734,F-2024-9734,True
+model,heldout_0033,total,67230.36,67230.36,True
+model + regex,heldout_0033,vendor_name,Atelier d'Anfa,Atelier d'Anfa,True
+model + regex,heldout_0033,date,2024-03-21,2024-03-21,True
+model + regex,heldout_0033,invoice_number,F-2024-9734,F-2024-9734,True
+model + regex,heldout_0033,total,67230.36,67230.36,True
+model + regex,heldout_0033,currency,EUR,EUR,True
+regex,heldout_0034,vendor_name,Menuiserie Ouarzazate Import Export,Menuiserie Ouarzazate Import Export,True
+regex,heldout_0034,date,2024-05-02,2024-05-02,True
+regex,heldout_0034,invoice_number,2024/161,,False
+regex,heldout_0034,total,70616.27,70616.27,True
+regex,heldout_0034,currency,EUR,EUR,True
+model,heldout_0034,vendor_name,Menuiserie Ouarzazate Import Export,Menuiserie Ouarzazate Import Export,True
+model,heldout_0034,date,2024-05-02,2024-05-02,True
+model,heldout_0034,invoice_number,2024/161,2024/161,True
+model,heldout_0034,total,70616.27,70616.27,True
+model + regex,heldout_0034,vendor_name,Menuiserie Ouarzazate Import Export,Menuiserie Ouarzazate Import Export,True
+model + regex,heldout_0034,date,2024-05-02,2024-05-02,True
+model + regex,heldout_0034,invoice_number,2024/161,2024/161,True
+model + regex,heldout_0034,total,70616.27,70616.27,True
+model + regex,heldout_0034,currency,EUR,EUR,True
+regex,heldout_0035,vendor_name,Droguerie Ifrane SARL,Droguerie Ifrane SARL,True
+regex,heldout_0035,date,2024-05-25,2024-05-28,False
+regex,heldout_0035,invoice_number,FA40401,,False
+regex,heldout_0035,total,71627.33,71627.33,True
+regex,heldout_0035,currency,,,True
+model,heldout_0035,vendor_name,Droguerie Ifrane SARL,Droguerie Ifrane SARL,True
+model,heldout_0035,date,2024-05-25,2024-05-25,True
+model,heldout_0035,invoice_number,FA40401,FA40401,True
+model,heldout_0035,total,71627.33,71627.33,True
+model + regex,heldout_0035,vendor_name,Droguerie Ifrane SARL,Droguerie Ifrane SARL,True
+model + regex,heldout_0035,date,2024-05-25,2024-05-25,True
+model + regex,heldout_0035,invoice_number,FA40401,FA40401,True
+model + regex,heldout_0035,total,71627.33,71627.33,True
+model + regex,heldout_0035,currency,,,True
+regex,heldout_0036,vendor_name,Maison Lamrani et Cie,Maison Lamrani et Cie,True
+regex,heldout_0036,date,2025-03-11,2025-03-11,True
+regex,heldout_0036,invoice_number,FAC-59138,,False
+regex,heldout_0036,total,105799.31,105799.31,True
+regex,heldout_0036,currency,,,True
+model,heldout_0036,vendor_name,Maison Lamrani et Cie,Maison Lamrani et Cie,True
+model,heldout_0036,date,2025-03-11,2025-03-11,True
+model,heldout_0036,invoice_number,FAC-59138,FAC-59138,True
+model,heldout_0036,total,105799.31,105799.31,True
+model + regex,heldout_0036,vendor_name,Maison Lamrani et Cie,Maison Lamrani et Cie,True
+model + regex,heldout_0036,date,2025-03-11,2025-03-11,True
+model + regex,heldout_0036,invoice_number,FAC-59138,FAC-59138,True
+model + regex,heldout_0036,total,105799.31,105799.31,True
+model + regex,heldout_0036,currency,,,True
+regex,heldout_0037,vendor_name,Maison Kenza,Maison Kenza,True
+regex,heldout_0037,date,2026-09-07,2026-09-07,True
+regex,heldout_0037,invoice_number,37662,,False
+regex,heldout_0037,total,118.74,123.0,False
+regex,heldout_0037,currency,,,True
+model,heldout_0037,vendor_name,Maison Kenza,Maison Kenza,True
+model,heldout_0037,date,2026-09-07,2026-09-07,True
+model,heldout_0037,invoice_number,37662,37662,True
+model,heldout_0037,total,118.74,118.74,True
+model + regex,heldout_0037,vendor_name,Maison Kenza,Maison Kenza,True
+model + regex,heldout_0037,date,2026-09-07,2026-09-07,True
+model + regex,heldout_0037,invoice_number,37662,37662,True
+model + regex,heldout_0037,total,118.74,118.74,True
+model + regex,heldout_0037,currency,,,True
+regex,heldout_0038,vendor_name,Menuiserie Ifrane et Cie,Menuiserie Ifrane et Cie,True
+regex,heldout_0038,date,2024-09-15,2024-09-15,True
+regex,heldout_0038,invoice_number,99966,,False
+regex,heldout_0038,total,738.78,738.78,True
+regex,heldout_0038,currency,,,True
+model,heldout_0038,vendor_name,Menuiserie Ifrane et Cie,Menuiserie Ifrane et Cie,True
+model,heldout_0038,date,2024-09-15,2024-09-15,True
+model,heldout_0038,invoice_number,99966,99966,True
+model,heldout_0038,total,738.78,738.78,True
+model + regex,heldout_0038,vendor_name,Menuiserie Ifrane et Cie,Menuiserie Ifrane et Cie,True
+model + regex,heldout_0038,date,2024-09-15,2024-09-15,True
+model + regex,heldout_0038,invoice_number,99966,99966,True
+model + regex,heldout_0038,total,738.78,738.78,True
+model + regex,heldout_0038,currency,,,True
+regex,heldout_0039,vendor_name,Les Délices Chraibi,Les Délices Chraibi,True
+regex,heldout_0039,date,2025-01-05,2025-01-20,False
+regex,heldout_0039,invoice_number,611/25,,False
+regex,heldout_0039,total,59382.41,59382.41,True
+regex,heldout_0039,currency,,,True
+model,heldout_0039,vendor_name,Les Délices Chraibi,Les Délices Chraibi,True
+model,heldout_0039,date,2025-01-05,2025-01-05,True
+model,heldout_0039,invoice_number,611/25,611/25,True
+model,heldout_0039,total,59382.41,59382.41,True
+model + regex,heldout_0039,vendor_name,Les Délices Chraibi,Les Délices Chraibi,True
+model + regex,heldout_0039,date,2025-01-05,2025-01-05,True
+model + regex,heldout_0039,invoice_number,611/25,611/25,True
+model + regex,heldout_0039,total,59382.41,59382.41,True
+model + regex,heldout_0039,currency,,,True
+regex,heldout_0040,vendor_name,Épicerie El Kitab,Ste Ouarzazate Services F-2025-6627 16 juin 2025,False
+regex,heldout_0040,date,2025-06-16,2025-06-16,True
+regex,heldout_0040,invoice_number,F-2025-6627,,False
+regex,heldout_0040,total,84995.16,84995.16,True
+regex,heldout_0040,currency,MAD,MAD,True
+model,heldout_0040,vendor_name,Épicerie El Kitab,Épicerie El Kitab,True
+model,heldout_0040,date,2025-06-16,2025-06-16,True
+model,heldout_0040,invoice_number,F-2025-6627,F-2025-6627,True
+model,heldout_0040,total,84995.16,84995.16,True
+model + regex,heldout_0040,vendor_name,Épicerie El Kitab,Épicerie El Kitab,True
+model + regex,heldout_0040,date,2025-06-16,2025-06-16,True
+model + regex,heldout_0040,invoice_number,F-2025-6627,F-2025-6627,True
+model + regex,heldout_0040,total,84995.16,84995.16,True
+model + regex,heldout_0040,currency,MAD,MAD,True
+regex,heldout_0041,vendor_name,Droguerie Andalous Import Export,Droguerie Andalous Import Export,True
+regex,heldout_0041,date,2025-09-11,2025-09-11,True
+regex,heldout_0041,invoice_number,97122,,False
+regex,heldout_0041,total,283.65,283.65,True
+regex,heldout_0041,currency,,,True
+model,heldout_0041,vendor_name,Droguerie Andalous Import Export,Droguerie Andalous Import Export,True
+model,heldout_0041,date,2025-09-11,2025-09-11,True
+model,heldout_0041,invoice_number,97122,97122,True
+model,heldout_0041,total,283.65,283.65,True
+model + regex,heldout_0041,vendor_name,Droguerie Andalous Import Export,Droguerie Andalous Import Export,True
+model + regex,heldout_0041,date,2025-09-11,2025-09-11,True
+model + regex,heldout_0041,invoice_number,97122,97122,True
+model + regex,heldout_0041,total,283.65,283.65,True
+model + regex,heldout_0041,currency,,,True
+regex,heldout_0042,vendor_name,Bazar du Sud et Cie,Bazar du Sud et Cie,True
+regex,heldout_0042,date,2024-09-03,2024-09-03,True
+regex,heldout_0042,invoice_number,19967,,False
+regex,heldout_0042,total,852.10,852.1,True
+regex,heldout_0042,currency,,,True
+model,heldout_0042,vendor_name,Bazar du Sud et Cie,Bazar du Sud et Cie,True
+model,heldout_0042,date,2024-09-03,2024-09-03,True
+model,heldout_0042,invoice_number,19967,19967,True
+model,heldout_0042,total,852.10,852.1,True
+model + regex,heldout_0042,vendor_name,Bazar du Sud et Cie,Bazar du Sud et Cie,True
+model + regex,heldout_0042,date,2024-09-03,2024-09-03,True
+model + regex,heldout_0042,invoice_number,19967,19967,True
+model + regex,heldout_0042,total,852.10,852.1,True
+model + regex,heldout_0042,currency,,,True
+regex,heldout_0043,vendor_name,Studio Yasmine,Studio Yasmine,True
+regex,heldout_0043,date,2025-11-06,2025-11-21,False
+regex,heldout_0043,invoice_number,333/25,,False
+regex,heldout_0043,total,25949.88,25949.88,True
+regex,heldout_0043,currency,EUR,EUR,True
+model,heldout_0043,vendor_name,Studio Yasmine,Studio Yasmine,True
+model,heldout_0043,date,2025-11-06,2025-11-06,True
+model,heldout_0043,invoice_number,333/25,333/25,True
+model,heldout_0043,total,25949.88,25949.88,True
+model + regex,heldout_0043,vendor_name,Studio Yasmine,Studio Yasmine,True
+model + regex,heldout_0043,date,2025-11-06,2025-11-06,True
+model + regex,heldout_0043,invoice_number,333/25,333/25,True
+model + regex,heldout_0043,total,25949.88,25949.88,True
+model + regex,heldout_0043,currency,EUR,EUR,True
+regex,heldout_0044,vendor_name,Atelier du Sud,,False
+regex,heldout_0044,date,2024-07-08,2024-07-08,True
+regex,heldout_0044,invoice_number,735/24,,False
+regex,heldout_0044,total,39525.25,39525.25,True
+regex,heldout_0044,currency,EUR,EUR,True
+model,heldout_0044,vendor_name,Atelier du Sud,Atelier du Sud,True
+model,heldout_0044,date,2024-07-08,2024-07-08,True
+model,heldout_0044,invoice_number,735/24,735/24,True
+model,heldout_0044,total,39525.25,39525.25,True
+model + regex,heldout_0044,vendor_name,Atelier du Sud,Atelier du Sud,True
+model + regex,heldout_0044,date,2024-07-08,2024-07-08,True
+model + regex,heldout_0044,invoice_number,735/24,735/24,True
+model + regex,heldout_0044,total,39525.25,39525.25,True
+model + regex,heldout_0044,currency,EUR,EUR,True
+regex,heldout_0045,vendor_name,Droguerie El Kitab Import Export,Droguerie El Kitab Import Export,True
+regex,heldout_0045,date,2025-04-06,2025-04-06,True
+regex,heldout_0045,invoice_number,FA28359,,False
+regex,heldout_0045,total,32256.30,32256.3,True
+regex,heldout_0045,currency,MAD,MAD,True
+model,heldout_0045,vendor_name,Droguerie El Kitab Import Export,Droguerie El Kitab Import Export,True
+model,heldout_0045,date,2025-04-06,2025-04-06,True
+model,heldout_0045,invoice_number,FA28359,FA28359,True
+model,heldout_0045,total,32256.30,32256.3,True
+model + regex,heldout_0045,vendor_name,Droguerie El Kitab Import Export,Droguerie El Kitab Import Export,True
+model + regex,heldout_0045,date,2025-04-06,2025-04-06,True
+model + regex,heldout_0045,invoice_number,FA28359,FA28359,True
+model + regex,heldout_0045,total,32256.30,32256.3,True
+model + regex,heldout_0045,currency,MAD,MAD,True
+regex,heldout_0046,vendor_name,Comptoir Lamrani et Cie,Comptoir Lamrani et Cie,True
+regex,heldout_0046,date,2025-07-19,2025-07-19,True
+regex,heldout_0046,invoice_number,F-2025-8076,,False
+regex,heldout_0046,total,13332.54,13332.54,True
+regex,heldout_0046,currency,EUR,EUR,True
+model,heldout_0046,vendor_name,Comptoir Lamrani et Cie,Comptoir Lamrani et Cie,True
+model,heldout_0046,date,2025-07-19,2025-07-19,True
+model,heldout_0046,invoice_number,F-2025-8076,F-2025-8076,True
+model,heldout_0046,total,13332.54,13332.54,True
+model + regex,heldout_0046,vendor_name,Comptoir Lamrani et Cie,Comptoir Lamrani et Cie,True
+model + regex,heldout_0046,date,2025-07-19,2025-07-19,True
+model + regex,heldout_0046,invoice_number,F-2025-8076,F-2025-8076,True
+model + regex,heldout_0046,total,13332.54,13332.54,True
+model + regex,heldout_0046,currency,EUR,EUR,True
+regex,heldout_0047,vendor_name,Les Délices Lamrani Import Export,Les Délices Lamrani Import Export,True
+regex,heldout_0047,date,2025-03-08,2025-03-08,True
+regex,heldout_0047,invoice_number,FAC-57923,,False
+regex,heldout_0047,total,49329.73,49329.73,True
+regex,heldout_0047,currency,MAD,MAD,True
+model,heldout_0047,vendor_name,Les Délices Lamrani Import Export,Les Délices Lamrani Import Export,True
+model,heldout_0047,date,2025-03-08,2025-03-08,True
+model,heldout_0047,invoice_number,FAC-57923,FAC-57923,True
+model,heldout_0047,total,49329.73,49329.73,True
+model + regex,heldout_0047,vendor_name,Les Délices Lamrani Import Export,Les Délices Lamrani Import Export,True
+model + regex,heldout_0047,date,2025-03-08,2025-03-08,True
+model + regex,heldout_0047,invoice_number,FAC-57923,FAC-57923,True
+model + regex,heldout_0047,total,49329.73,49329.73,True
+model + regex,heldout_0047,currency,MAD,MAD,True
+regex,heldout_0048,vendor_name,Atelier Chraibi,Tanger,False
+regex,heldout_0048,date,2025-06-01,2025-06-01,True
+regex,heldout_0048,invoice_number,83307,,False
+regex,heldout_0048,total,343.68,4171.79,False
+regex,heldout_0048,currency,,,True
+model,heldout_0048,vendor_name,Atelier Chraibi,Atelier Chraibi,True
+model,heldout_0048,date,2025-06-01,2025-06-01,True
+model,heldout_0048,invoice_number,83307,83307,True
+model,heldout_0048,total,343.68,343.68,True
+model + regex,heldout_0048,vendor_name,Atelier Chraibi,Atelier Chraibi,True
+model + regex,heldout_0048,date,2025-06-01,2025-06-01,True
+model + regex,heldout_0048,invoice_number,83307,83307,True
+model + regex,heldout_0048,total,343.68,343.68,True
+model + regex,heldout_0048,currency,,,True
+regex,heldout_0049,vendor_name,Bazar du Sud,Bazar du Sud,True
+regex,heldout_0049,date,2026-03-22,2026-03-22,True
+regex,heldout_0049,invoice_number,73790,,False
+regex,heldout_0049,total,155.27,155.27,True
+regex,heldout_0049,currency,,,True
+model,heldout_0049,vendor_name,Bazar du Sud,Bazar du Sud,True
+model,heldout_0049,date,2026-03-22,2026-03-22,True
+model,heldout_0049,invoice_number,73790,73790,True
+model,heldout_0049,total,155.27,155.27,True
+model + regex,heldout_0049,vendor_name,Bazar du Sud,Bazar du Sud,True
+model + regex,heldout_0049,date,2026-03-22,2026-03-22,True
+model + regex,heldout_0049,invoice_number,73790,73790,True
+model + regex,heldout_0049,total,155.27,155.27,True
+model + regex,heldout_0049,currency,,,True
+regex,heldout_0050,vendor_name,Épicerie Andalous et Cie,Épicerie Andalous et Cie,True
+regex,heldout_0050,date,2026-06-08,2026-06-08,True
+regex,heldout_0050,invoice_number,2026/491,,False
+regex,heldout_0050,total,38081.58,38081.58,True
+regex,heldout_0050,currency,MAD,MAD,True
+model,heldout_0050,vendor_name,Épicerie Andalous et Cie,Épicerie Andalous et Cie,True
+model,heldout_0050,date,2026-06-08,2026-06-08,True
+model,heldout_0050,invoice_number,2026/491,2026/491,True
+model,heldout_0050,total,38081.58,38081.58,True
+model + regex,heldout_0050,vendor_name,Épicerie Andalous et Cie,Épicerie Andalous et Cie,True
+model + regex,heldout_0050,date,2026-06-08,2026-06-08,True
+model + regex,heldout_0050,invoice_number,2026/491,2026/491,True
+model + regex,heldout_0050,total,38081.58,38081.58,True
+model + regex,heldout_0050,currency,MAD,MAD,True
+regex,heldout_0051,vendor_name,Droguerie d'Anfa SARL,Droguerie d'Anfa SARL,True
+regex,heldout_0051,date,2025-12-04,2025-12-04,True
+regex,heldout_0051,invoice_number,FA72504,,False
+regex,heldout_0051,total,54955.07,54955.07,True
+regex,heldout_0051,currency,MAD,MAD,True
+model,heldout_0051,vendor_name,Droguerie d'Anfa SARL,Droguerie d'Anfa SARL,True
+model,heldout_0051,date,2025-12-04,2025-12-04,True
+model,heldout_0051,invoice_number,FA72504,FA72504,True
+model,heldout_0051,total,54955.07,54955.07,True
+model + regex,heldout_0051,vendor_name,Droguerie d'Anfa SARL,Droguerie d'Anfa SARL,True
+model + regex,heldout_0051,date,2025-12-04,2025-12-04,True
+model + regex,heldout_0051,invoice_number,FA72504,FA72504,True
+model + regex,heldout_0051,total,54955.07,54955.07,True
+model + regex,heldout_0051,currency,MAD,MAD,True
+regex,heldout_0052,vendor_name,Dar Kenza,Dar Kenza,True
+regex,heldout_0052,date,2025-09-16,2025-09-16,True
+regex,heldout_0052,invoice_number,2025/204,,False
+regex,heldout_0052,total,42212.03,42212.03,True
+regex,heldout_0052,currency,EUR,EUR,True
+model,heldout_0052,vendor_name,Dar Kenza,Dar Kenza,True
+model,heldout_0052,date,2025-09-16,2025-09-16,True
+model,heldout_0052,invoice_number,2025/204,2025/204,True
+model,heldout_0052,total,42212.03,42212.03,True
+model + regex,heldout_0052,vendor_name,Dar Kenza,Dar Kenza,True
+model + regex,heldout_0052,date,2025-09-16,2025-09-16,True
+model + regex,heldout_0052,invoice_number,2025/204,2025/204,True
+model + regex,heldout_0052,total,42212.03,42212.03,True
+model + regex,heldout_0052,currency,EUR,EUR,True
+regex,heldout_0053,vendor_name,Entreprise Chraibi SARL,Entreprise Chraibi SARL,True
+regex,heldout_0053,date,2026-03-11,2026-03-11,True
+regex,heldout_0053,invoice_number,INV3411,,False
+regex,heldout_0053,total,42185.87,42185.87,True
+regex,heldout_0053,currency,MAD,MAD,True
+model,heldout_0053,vendor_name,Entreprise Chraibi SARL,Entreprise Chraibi SARL,True
+model,heldout_0053,date,2026-03-11,2026-03-11,True
+model,heldout_0053,invoice_number,INV3411,INV3411,True
+model,heldout_0053,total,42185.87,42185.87,True
+model + regex,heldout_0053,vendor_name,Entreprise Chraibi SARL,Entreprise Chraibi SARL,True
+model + regex,heldout_0053,date,2026-03-11,2026-03-11,True
+model + regex,heldout_0053,invoice_number,INV3411,INV3411,True
+model + regex,heldout_0053,total,42185.87,42185.87,True
+model + regex,heldout_0053,currency,MAD,MAD,True
+regex,heldout_0054,vendor_name,Maison Nour,Maison Nour,True
+regex,heldout_0054,date,2024-06-20,2024-06-28,False
+regex,heldout_0054,invoice_number,FAC-46557,,False
+regex,heldout_0054,total,42256.59,42256.59,True
+regex,heldout_0054,currency,MAD,MAD,True
+model,heldout_0054,vendor_name,Maison Nour,Maison Nour,True
+model,heldout_0054,date,2024-06-20,2024-06-20,True
+model,heldout_0054,invoice_number,FAC-46557,FAC-46557,True
+model,heldout_0054,total,42256.59,42256.59,True
+model + regex,heldout_0054,vendor_name,Maison Nour,Maison Nour,True
+model + regex,heldout_0054,date,2024-06-20,2024-06-20,True
+model + regex,heldout_0054,invoice_number,FAC-46557,FAC-46557,True
+model + regex,heldout_0054,total,42256.59,42256.59,True
+model + regex,heldout_0054,currency,MAD,MAD,True
+regex,heldout_0055,vendor_name,Maison Nour SARL,Maison Nour SARL,True
+regex,heldout_0055,date,2026-03-05,2026-03-05,True
+regex,heldout_0055,invoice_number,FAC-85979,,False
+regex,heldout_0055,total,1277.75,1277.75,True
+regex,heldout_0055,currency,MAD,MAD,True
+model,heldout_0055,vendor_name,Maison Nour SARL,Maison Nour SARL,True
+model,heldout_0055,date,2026-03-05,2026-03-05,True
+model,heldout_0055,invoice_number,FAC-85979,FAC-85979,True
+model,heldout_0055,total,1277.75,1277.75,True
+model + regex,heldout_0055,vendor_name,Maison Nour SARL,Maison Nour SARL,True
+model + regex,heldout_0055,date,2026-03-05,2026-03-05,True
+model + regex,heldout_0055,invoice_number,FAC-85979,FAC-85979,True
+model + regex,heldout_0055,total,1277.75,1277.75,True
+model + regex,heldout_0055,currency,MAD,MAD,True
+regex,heldout_0056,vendor_name,Bazar Nour Import Export,Bazar Nour Import Export,True
+regex,heldout_0056,date,2024-12-25,2024-12-28,False
+regex,heldout_0056,invoice_number,2024/899,,False
+regex,heldout_0056,total,53907.91,53907.91,True
+regex,heldout_0056,currency,MAD,MAD,True
+model,heldout_0056,vendor_name,Bazar Nour Import Export,Bazar Nour Import Export,True
+model,heldout_0056,date,2024-12-25,2024-12-25,True
+model,heldout_0056,invoice_number,2024/899,2024/899,True
+model,heldout_0056,total,53907.91,53907.91,True
+model + regex,heldout_0056,vendor_name,Bazar Nour Import Export,Bazar Nour Import Export,True
+model + regex,heldout_0056,date,2024-12-25,2024-12-25,True
+model + regex,heldout_0056,invoice_number,2024/899,2024/899,True
+model + regex,heldout_0056,total,53907.91,53907.91,True
+model + regex,heldout_0056,currency,MAD,MAD,True
+regex,heldout_0057,vendor_name,Entreprise Chraibi,Entreprise Chraibi,True
+regex,heldout_0057,date,2024-03-09,2024-03-09,True
+regex,heldout_0057,invoice_number,FAC-50972,,False
+regex,heldout_0057,total,39628.26,39628.26,True
+regex,heldout_0057,currency,MAD,MAD,True
+model,heldout_0057,vendor_name,Entreprise Chraibi,Entreprise Chraibi,True
+model,heldout_0057,date,2024-03-09,2024-03-09,True
+model,heldout_0057,invoice_number,FAC-50972,FAC-50972,True
+model,heldout_0057,total,39628.26,39628.26,True
+model + regex,heldout_0057,vendor_name,Entreprise Chraibi,Entreprise Chraibi,True
+model + regex,heldout_0057,date,2024-03-09,2024-03-09,True
+model + regex,heldout_0057,invoice_number,FAC-50972,FAC-50972,True
+model + regex,heldout_0057,total,39628.26,39628.26,True
+model + regex,heldout_0057,currency,MAD,MAD,True
+regex,heldout_0058,vendor_name,Bazar Andalous et Cie,Bazar Andalous et Cie,True
+regex,heldout_0058,date,2025-05-28,2025-05-28,True
+regex,heldout_0058,invoice_number,53040,,False
+regex,heldout_0058,total,317.20,322.0,False
+regex,heldout_0058,currency,,,True
+model,heldout_0058,vendor_name,Bazar Andalous et Cie,Bazar Andalous et Cie,True
+model,heldout_0058,date,2025-05-28,2025-05-28,True
+model,heldout_0058,invoice_number,53040,53040,True
+model,heldout_0058,total,317.20,317.2,True
+model + regex,heldout_0058,vendor_name,Bazar Andalous et Cie,Bazar Andalous et Cie,True
+model + regex,heldout_0058,date,2025-05-28,2025-05-28,True
+model + regex,heldout_0058,invoice_number,53040,53040,True
+model + regex,heldout_0058,total,317.20,317.2,True
+model + regex,heldout_0058,currency,,,True
+regex,heldout_0059,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+regex,heldout_0059,date,2026-12-02,2026-12-17,False
+regex,heldout_0059,invoice_number,F-2026-2285,,False
+regex,heldout_0059,total,736.39,736.39,True
+regex,heldout_0059,currency,MAD,MAD,True
+model,heldout_0059,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+model,heldout_0059,date,2026-12-02,2026-12-02,True
+model,heldout_0059,invoice_number,F-2026-2285,F-2026-2285,True
+model,heldout_0059,total,736.39,736.39,True
+model + regex,heldout_0059,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+model + regex,heldout_0059,date,2026-12-02,2026-12-02,True
+model + regex,heldout_0059,invoice_number,F-2026-2285,F-2026-2285,True
+model + regex,heldout_0059,total,736.39,736.39,True
+model + regex,heldout_0059,currency,MAD,MAD,True
+regex,heldout_0060,vendor_name,Dar du Sud,Dar du Sud,True
+regex,heldout_0060,date,2026-02-19,2026-02-19,True
+regex,heldout_0060,invoice_number,27626,,False
+regex,heldout_0060,total,684.07,684.07,True
+regex,heldout_0060,currency,,,True
+model,heldout_0060,vendor_name,Dar du Sud,Dar du Sud,True
+model,heldout_0060,date,2026-02-19,2026-02-19,True
+model,heldout_0060,invoice_number,27626,27626,True
+model,heldout_0060,total,684.07,684.07,True
+model + regex,heldout_0060,vendor_name,Dar du Sud,Dar du Sud,True
+model + regex,heldout_0060,date,2026-02-19,2026-02-19,True
+model + regex,heldout_0060,invoice_number,27626,27626,True
+model + regex,heldout_0060,total,684.07,684.07,True
+model + regex,heldout_0060,currency,,,True
+regex,heldout_0061,vendor_name,Studio Kenza SARL,Studio Kenza SARL,True
+regex,heldout_0061,date,2024-05-14,2024-05-14,True
+regex,heldout_0061,invoice_number,2024/76,,False
+regex,heldout_0061,total,2507.23,2507.23,True
+regex,heldout_0061,currency,MAD,MAD,True
+model,heldout_0061,vendor_name,Studio Kenza SARL,Studio Kenza SARL,True
+model,heldout_0061,date,2024-05-14,2024-05-14,True
+model,heldout_0061,invoice_number,2024/76,2024/76,True
+model,heldout_0061,total,2507.23,2507.23,True
+model + regex,heldout_0061,vendor_name,Studio Kenza SARL,Studio Kenza SARL,True
+model + regex,heldout_0061,date,2024-05-14,2024-05-14,True
+model + regex,heldout_0061,invoice_number,2024/76,2024/76,True
+model + regex,heldout_0061,total,2507.23,2507.23,True
+model + regex,heldout_0061,currency,MAD,MAD,True
+regex,heldout_0062,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+regex,heldout_0062,date,2026-03-06,2026-03-06,True
+regex,heldout_0062,invoice_number,63670,,False
+regex,heldout_0062,total,339.56,339.56,True
+regex,heldout_0062,currency,,,True
+model,heldout_0062,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+model,heldout_0062,date,2026-03-06,2026-03-06,True
+model,heldout_0062,invoice_number,63670,63670,True
+model,heldout_0062,total,339.56,339.56,True
+model + regex,heldout_0062,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+model + regex,heldout_0062,date,2026-03-06,2026-03-06,True
+model + regex,heldout_0062,invoice_number,63670,63670,True
+model + regex,heldout_0062,total,339.56,339.56,True
+model + regex,heldout_0062,currency,,,True
+regex,heldout_0063,vendor_name,Studio Ifrane et Cie,Studio Ifrane et Cie,True
+regex,heldout_0063,date,2025-07-08,2025-07-08,True
+regex,heldout_0063,invoice_number,08894,,False
+regex,heldout_0063,total,31.79,32.0,False
+regex,heldout_0063,currency,,,True
+model,heldout_0063,vendor_name,Studio Ifrane et Cie,Studio Ifrane et Cie,True
+model,heldout_0063,date,2025-07-08,2025-07-08,True
+model,heldout_0063,invoice_number,08894,08894,True
+model,heldout_0063,total,31.79,31.79,True
+model + regex,heldout_0063,vendor_name,Studio Ifrane et Cie,Studio Ifrane et Cie,True
+model + regex,heldout_0063,date,2025-07-08,2025-07-08,True
+model + regex,heldout_0063,invoice_number,08894,08894,True
+model + regex,heldout_0063,total,31.79,31.79,True
+model + regex,heldout_0063,currency,,,True
+regex,heldout_0064,vendor_name,Salon Andalous,Salon Andalous,True
+regex,heldout_0064,date,2024-05-25,2024-05-25,True
+regex,heldout_0064,invoice_number,FAC-14746,,False
+regex,heldout_0064,total,54593.11,54593.11,True
+regex,heldout_0064,currency,MAD,MAD,True
+model,heldout_0064,vendor_name,Salon Andalous,Salon Andalous,True
+model,heldout_0064,date,2024-05-25,2024-05-25,True
+model,heldout_0064,invoice_number,FAC-14746,FAC-14746,True
+model,heldout_0064,total,54593.11,54593.11,True
+model + regex,heldout_0064,vendor_name,Salon Andalous,Salon Andalous,True
+model + regex,heldout_0064,date,2024-05-25,2024-05-25,True
+model + regex,heldout_0064,invoice_number,FAC-14746,FAC-14746,True
+model + regex,heldout_0064,total,54593.11,54593.11,True
+model + regex,heldout_0064,currency,MAD,MAD,True
+regex,heldout_0065,vendor_name,Entreprise Yasmine,Entreprise Yasmine,True
+regex,heldout_0065,date,2025-02-20,2025-02-20,True
+regex,heldout_0065,invoice_number,565/25,,False
+regex,heldout_0065,total,80024.57,80024.57,True
+regex,heldout_0065,currency,MAD,MAD,True
+model,heldout_0065,vendor_name,Entreprise Yasmine,Entreprise Yasmine,True
+model,heldout_0065,date,2025-02-20,2025-02-20,True
+model,heldout_0065,invoice_number,565/25,565/25,True
+model,heldout_0065,total,80024.57,80024.57,True
+model + regex,heldout_0065,vendor_name,Entreprise Yasmine,Entreprise Yasmine,True
+model + regex,heldout_0065,date,2025-02-20,2025-02-20,True
+model + regex,heldout_0065,invoice_number,565/25,565/25,True
+model + regex,heldout_0065,total,80024.57,80024.57,True
+model + regex,heldout_0065,currency,MAD,MAD,True
+regex,heldout_0066,vendor_name,Dar d'Anfa,Dar d'Anfa,True
+regex,heldout_0066,date,2024-09-28,2024-09-28,True
+regex,heldout_0066,invoice_number,50887,,False
+regex,heldout_0066,total,571.13,581.0,False
+regex,heldout_0066,currency,,,True
+model,heldout_0066,vendor_name,Dar d'Anfa,Dar d'Anfa,True
+model,heldout_0066,date,2024-09-28,2024-09-28,True
+model,heldout_0066,invoice_number,50887,50887,True
+model,heldout_0066,total,571.13,571.13,True
+model + regex,heldout_0066,vendor_name,Dar d'Anfa,Dar d'Anfa,True
+model + regex,heldout_0066,date,2024-09-28,2024-09-28,True
+model + regex,heldout_0066,invoice_number,50887,50887,True
+model + regex,heldout_0066,total,571.13,571.13,True
+model + regex,heldout_0066,currency,,,True
+regex,heldout_0067,vendor_name,Salon Andalous,Salon Andalous,True
+regex,heldout_0067,date,2025-09-17,2025-09-17,True
+regex,heldout_0067,invoice_number,F-2025-9458,,False
+regex,heldout_0067,total,31499.74,31499.74,True
+regex,heldout_0067,currency,,,True
+model,heldout_0067,vendor_name,Salon Andalous,Salon Andalous,True
+model,heldout_0067,date,2025-09-17,2025-09-17,True
+model,heldout_0067,invoice_number,F-2025-9458,F-2025-9458,True
+model,heldout_0067,total,31499.74,31499.74,True
+model + regex,heldout_0067,vendor_name,Salon Andalous,Salon Andalous,True
+model + regex,heldout_0067,date,2025-09-17,2025-09-17,True
+model + regex,heldout_0067,invoice_number,F-2025-9458,F-2025-9458,True
+model + regex,heldout_0067,total,31499.74,31499.74,True
+model + regex,heldout_0067,currency,,,True
+regex,heldout_0068,vendor_name,Épicerie Andalous,Épicerie Andalous,True
+regex,heldout_0068,date,2026-11-20,2026-11-20,True
+regex,heldout_0068,invoice_number,FA97641,,False
+regex,heldout_0068,total,45750.97,45750.97,True
+regex,heldout_0068,currency,MAD,MAD,True
+model,heldout_0068,vendor_name,Épicerie Andalous,Épicerie Andalous,True
+model,heldout_0068,date,2026-11-20,2026-11-20,True
+model,heldout_0068,invoice_number,FA97641,FA97641,True
+model,heldout_0068,total,45750.97,45750.97,True
+model + regex,heldout_0068,vendor_name,Épicerie Andalous,Épicerie Andalous,True
+model + regex,heldout_0068,date,2026-11-20,2026-11-20,True
+model + regex,heldout_0068,invoice_number,FA97641,FA97641,True
+model + regex,heldout_0068,total,45750.97,45750.97,True
+model + regex,heldout_0068,currency,MAD,MAD,True
+regex,heldout_0069,vendor_name,Bazar du Sud,Bazar du Sud,True
+regex,heldout_0069,date,2024-07-02,2024-07-02,True
+regex,heldout_0069,invoice_number,F-2024-6155,,False
+regex,heldout_0069,total,92619.88,92619.88,True
+regex,heldout_0069,currency,EUR,EUR,True
+model,heldout_0069,vendor_name,Bazar du Sud,Bazar du Sud,True
+model,heldout_0069,date,2024-07-02,2024-07-02,True
+model,heldout_0069,invoice_number,F-2024-6155,F-2024-6155,True
+model,heldout_0069,total,92619.88,92619.88,True
+model + regex,heldout_0069,vendor_name,Bazar du Sud,Bazar du Sud,True
+model + regex,heldout_0069,date,2024-07-02,2024-07-02,True
+model + regex,heldout_0069,invoice_number,F-2024-6155,F-2024-6155,True
+model + regex,heldout_0069,total,92619.88,92619.88,True
+model + regex,heldout_0069,currency,EUR,EUR,True
+regex,heldout_0070,vendor_name,Atelier Kenza,,False
+regex,heldout_0070,date,2026-10-23,2026-10-23,True
+regex,heldout_0070,invoice_number,F-2026-7625,,False
+regex,heldout_0070,total,15149.42,15149.42,True
+regex,heldout_0070,currency,EUR,EUR,True
+model,heldout_0070,vendor_name,Atelier Kenza,Atelier Kenza,True
+model,heldout_0070,date,2026-10-23,2026-10-23,True
+model,heldout_0070,invoice_number,F-2026-7625,F-2026-7625,True
+model,heldout_0070,total,15149.42,15149.42,True
+model + regex,heldout_0070,vendor_name,Atelier Kenza,Atelier Kenza,True
+model + regex,heldout_0070,date,2026-10-23,2026-10-23,True
+model + regex,heldout_0070,invoice_number,F-2026-7625,F-2026-7625,True
+model + regex,heldout_0070,total,15149.42,15149.42,True
+model + regex,heldout_0070,currency,EUR,EUR,True
+regex,heldout_0071,vendor_name,Dar d'Anfa et Cie,Dar d'Anfa et Cie,True
+regex,heldout_0071,date,2026-11-01,2026-11-01,True
+regex,heldout_0071,invoice_number,FAC-8205,,False
+regex,heldout_0071,total,34010.51,34010.51,True
+regex,heldout_0071,currency,EUR,EUR,True
+model,heldout_0071,vendor_name,Dar d'Anfa et Cie,Dar d'Anfa et Cie,True
+model,heldout_0071,date,2026-11-01,2026-11-01,True
+model,heldout_0071,invoice_number,FAC-8205,FAC-8205,True
+model,heldout_0071,total,34010.51,34010.51,True
+model + regex,heldout_0071,vendor_name,Dar d'Anfa et Cie,Dar d'Anfa et Cie,True
+model + regex,heldout_0071,date,2026-11-01,2026-11-01,True
+model + regex,heldout_0071,invoice_number,FAC-8205,FAC-8205,True
+model + regex,heldout_0071,total,34010.51,34010.51,True
+model + regex,heldout_0071,currency,EUR,EUR,True
+regex,heldout_0072,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+regex,heldout_0072,date,2026-04-09,2026-04-09,True
+regex,heldout_0072,invoice_number,FA67731,,False
+regex,heldout_0072,total,69364.65,69364.65,True
+regex,heldout_0072,currency,EUR,EUR,True
+model,heldout_0072,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+model,heldout_0072,date,2026-04-09,2026-04-09,True
+model,heldout_0072,invoice_number,FA67731,FA67731,True
+model,heldout_0072,total,69364.65,69364.65,True
+model + regex,heldout_0072,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+model + regex,heldout_0072,date,2026-04-09,2026-04-09,True
+model + regex,heldout_0072,invoice_number,FA67731,FA67731,True
+model + regex,heldout_0072,total,69364.65,69364.65,True
+model + regex,heldout_0072,currency,EUR,EUR,True
+regex,heldout_0073,vendor_name,Épicerie Ouarzazate et Cie,Épicerie Ouarzazate et Cie,True
+regex,heldout_0073,date,2026-07-26,2026-07-26,True
+regex,heldout_0073,invoice_number,33389,,False
+regex,heldout_0073,total,699.83,749.0,False
+regex,heldout_0073,currency,,,True
+model,heldout_0073,vendor_name,Épicerie Ouarzazate et Cie,Épicerie Ouarzazate et Cie,True
+model,heldout_0073,date,2026-07-26,2026-07-26,True
+model,heldout_0073,invoice_number,33389,33389,True
+model,heldout_0073,total,699.83,699.83,True
+model + regex,heldout_0073,vendor_name,Épicerie Ouarzazate et Cie,Épicerie Ouarzazate et Cie,True
+model + regex,heldout_0073,date,2026-07-26,2026-07-26,True
+model + regex,heldout_0073,invoice_number,33389,33389,True
+model + regex,heldout_0073,total,699.83,699.83,True
+model + regex,heldout_0073,currency,,,True
+regex,heldout_0074,vendor_name,Menuiserie Ouarzazate,Menuiserie Ouarzazate,True
+regex,heldout_0074,date,2026-12-10,2026-12-10,True
+regex,heldout_0074,invoice_number,FA64400,,False
+regex,heldout_0074,total,58032.69,58032.69,True
+regex,heldout_0074,currency,MAD,MAD,True
+model,heldout_0074,vendor_name,Menuiserie Ouarzazate,Menuiserie Ouarzazate,True
+model,heldout_0074,date,2026-12-10,2026-12-10,True
+model,heldout_0074,invoice_number,FA64400,FA64400,True
+model,heldout_0074,total,58032.69,58032.69,True
+model + regex,heldout_0074,vendor_name,Menuiserie Ouarzazate,Menuiserie Ouarzazate,True
+model + regex,heldout_0074,date,2026-12-10,2026-12-10,True
+model + regex,heldout_0074,invoice_number,FA64400,FA64400,True
+model + regex,heldout_0074,total,58032.69,58032.69,True
+model + regex,heldout_0074,currency,MAD,MAD,True
+regex,heldout_0075,vendor_name,Menuiserie El Kitab,Menuiserie El Kitab,True
+regex,heldout_0075,date,2024-10-24,2024-10-24,True
+regex,heldout_0075,invoice_number,475/24,,False
+regex,heldout_0075,total,53256.86,53256.86,True
+regex,heldout_0075,currency,MAD,MAD,True
+model,heldout_0075,vendor_name,Menuiserie El Kitab,Menuiserie El Kitab,True
+model,heldout_0075,date,2024-10-24,2024-10-24,True
+model,heldout_0075,invoice_number,475/24,475/24,True
+model,heldout_0075,total,53256.86,53256.86,True
+model + regex,heldout_0075,vendor_name,Menuiserie El Kitab,Menuiserie El Kitab,True
+model + regex,heldout_0075,date,2024-10-24,2024-10-24,True
+model + regex,heldout_0075,invoice_number,475/24,475/24,True
+model + regex,heldout_0075,total,53256.86,53256.86,True
+model + regex,heldout_0075,currency,MAD,MAD,True
+regex,heldout_0076,vendor_name,Studio du Sud,Studio du Sud,True
+regex,heldout_0076,date,2026-11-07,2026-11-07,True
+regex,heldout_0076,invoice_number,FA66666,,False
+regex,heldout_0076,total,27319.50,27319.5,True
+regex,heldout_0076,currency,EUR,EUR,True
+model,heldout_0076,vendor_name,Studio du Sud,Studio du Sud,True
+model,heldout_0076,date,2026-11-07,2026-11-07,True
+model,heldout_0076,invoice_number,FA66666,FA66666,True
+model,heldout_0076,total,27319.50,27319.5,True
+model + regex,heldout_0076,vendor_name,Studio du Sud,Studio du Sud,True
+model + regex,heldout_0076,date,2026-11-07,2026-11-07,True
+model + regex,heldout_0076,invoice_number,FA66666,FA66666,True
+model + regex,heldout_0076,total,27319.50,27319.5,True
+model + regex,heldout_0076,currency,EUR,EUR,True
+regex,heldout_0077,vendor_name,Droguerie El Kitab SARL,Droguerie El Kitab SARL,True
+regex,heldout_0077,date,2026-06-21,2026-06-21,True
+regex,heldout_0077,invoice_number,INV3401,,False
+regex,heldout_0077,total,16923.33,16923.33,True
+regex,heldout_0077,currency,EUR,EUR,True
+model,heldout_0077,vendor_name,Droguerie El Kitab SARL,Droguerie El Kitab SARL,True
+model,heldout_0077,date,2026-06-21,2026-06-21,True
+model,heldout_0077,invoice_number,INV3401,INV3401,True
+model,heldout_0077,total,16923.33,16923.33,True
+model + regex,heldout_0077,vendor_name,Droguerie El Kitab SARL,Droguerie El Kitab SARL,True
+model + regex,heldout_0077,date,2026-06-21,2026-06-21,True
+model + regex,heldout_0077,invoice_number,INV3401,INV3401,True
+model + regex,heldout_0077,total,16923.33,16923.33,True
+model + regex,heldout_0077,currency,EUR,EUR,True
+regex,heldout_0078,vendor_name,Dar du Sud Import Export,Dar du Sud Import Export,True
+regex,heldout_0078,date,2025-09-20,2025-09-20,True
+regex,heldout_0078,invoice_number,F-2025-3423,,False
+regex,heldout_0078,total,24173.45,25102.23,False
+regex,heldout_0078,currency,EUR,EUR,True
+model,heldout_0078,vendor_name,Dar du Sud Import Export,Dar du Sud Import Export,True
+model,heldout_0078,date,2025-09-20,2025-09-20,True
+model,heldout_0078,invoice_number,F-2025-3423,F-2025-3423,True
+model,heldout_0078,total,24173.45,24173.45,True
+model + regex,heldout_0078,vendor_name,Dar du Sud Import Export,Dar du Sud Import Export,True
+model + regex,heldout_0078,date,2025-09-20,2025-09-20,True
+model + regex,heldout_0078,invoice_number,F-2025-3423,F-2025-3423,True
+model + regex,heldout_0078,total,24173.45,24173.45,True
+model + regex,heldout_0078,currency,EUR,EUR,True
+regex,heldout_0079,vendor_name,Menuiserie d'Anfa,Menuiserie d'Anfa,True
+regex,heldout_0079,date,2026-12-07,2026-12-07,True
+regex,heldout_0079,invoice_number,76707,,False
+regex,heldout_0079,total,600.78,600.78,True
+regex,heldout_0079,currency,,,True
+model,heldout_0079,vendor_name,Menuiserie d'Anfa,Menuiserie d'Anfa,True
+model,heldout_0079,date,2026-12-07,2026-12-07,True
+model,heldout_0079,invoice_number,76707,76707,True
+model,heldout_0079,total,600.78,600.78,True
+model + regex,heldout_0079,vendor_name,Menuiserie d'Anfa,Menuiserie d'Anfa,True
+model + regex,heldout_0079,date,2026-12-07,2026-12-07,True
+model + regex,heldout_0079,invoice_number,76707,76707,True
+model + regex,heldout_0079,total,600.78,600.78,True
+model + regex,heldout_0079,currency,,,True
+regex,heldout_0080,vendor_name,Salon Chraibi,Salon Chraibi,True
+regex,heldout_0080,date,2026-10-12,2026-10-12,True
+regex,heldout_0080,invoice_number,FAC-98167,,False
+regex,heldout_0080,total,44225.66,44225.66,True
+regex,heldout_0080,currency,MAD,MAD,True
+model,heldout_0080,vendor_name,Salon Chraibi,Salon Chraibi,True
+model,heldout_0080,date,2026-10-12,2026-10-12,True
+model,heldout_0080,invoice_number,FAC-98167,FAC-98167,True
+model,heldout_0080,total,44225.66,44225.66,True
+model + regex,heldout_0080,vendor_name,Salon Chraibi,Salon Chraibi,True
+model + regex,heldout_0080,date,2026-10-12,2026-10-12,True
+model + regex,heldout_0080,invoice_number,FAC-98167,FAC-98167,True
+model + regex,heldout_0080,total,44225.66,44225.66,True
+model + regex,heldout_0080,currency,MAD,MAD,True
+regex,heldout_0081,vendor_name,Salon d'Anfa Import Export,Salon d'Anfa Import Export,True
+regex,heldout_0081,date,2026-08-19,2026-08-19,True
+regex,heldout_0081,invoice_number,34166,,False
+regex,heldout_0081,total,236.54,236.54,True
+regex,heldout_0081,currency,,,True
+model,heldout_0081,vendor_name,Salon d'Anfa Import Export,Salon d'Anfa Import Export,True
+model,heldout_0081,date,2026-08-19,2026-08-19,True
+model,heldout_0081,invoice_number,34166,34166,True
+model,heldout_0081,total,236.54,236.54,True
+model + regex,heldout_0081,vendor_name,Salon d'Anfa Import Export,Salon d'Anfa Import Export,True
+model + regex,heldout_0081,date,2026-08-19,2026-08-19,True
+model + regex,heldout_0081,invoice_number,34166,34166,True
+model + regex,heldout_0081,total,236.54,236.54,True
+model + regex,heldout_0081,currency,,,True
+regex,heldout_0082,vendor_name,Studio du Sud,Studio du Sud,True
+regex,heldout_0082,date,2025-04-09,2025-04-09,True
+regex,heldout_0082,invoice_number,18098,,False
+regex,heldout_0082,total,586.81,55102.09,False
+regex,heldout_0082,currency,,,True
+model,heldout_0082,vendor_name,Studio du Sud,Studio du Sud,True
+model,heldout_0082,date,2025-04-09,2025-04-09,True
+model,heldout_0082,invoice_number,18098,18098,True
+model,heldout_0082,total,586.81,586.81,True
+model + regex,heldout_0082,vendor_name,Studio du Sud,Studio du Sud,True
+model + regex,heldout_0082,date,2025-04-09,2025-04-09,True
+model + regex,heldout_0082,invoice_number,18098,18098,True
+model + regex,heldout_0082,total,586.81,586.81,True
+model + regex,heldout_0082,currency,,,True
+regex,heldout_0083,vendor_name,Droguerie d'Anfa,Droguerie d'Anfa,True
+regex,heldout_0083,date,2025-08-17,2025-08-28,False
+regex,heldout_0083,invoice_number,FAC-82376,,False
+regex,heldout_0083,total,36151.38,36151.38,True
+regex,heldout_0083,currency,,,True
+model,heldout_0083,vendor_name,Droguerie d'Anfa,Droguerie d'Anfa,True
+model,heldout_0083,date,2025-08-17,2025-08-17,True
+model,heldout_0083,invoice_number,FAC-82376,FAC-82376,True
+model,heldout_0083,total,36151.38,36151.38,True
+model + regex,heldout_0083,vendor_name,Droguerie d'Anfa,Droguerie d'Anfa,True
+model + regex,heldout_0083,date,2025-08-17,2025-08-17,True
+model + regex,heldout_0083,invoice_number,FAC-82376,FAC-82376,True
+model + regex,heldout_0083,total,36151.38,36151.38,True
+model + regex,heldout_0083,currency,,,True
+regex,heldout_0084,vendor_name,Comptoir Chraibi et Cie,Comptoir Chraibi et Cie,True
+regex,heldout_0084,date,2026-11-14,2026-11-14,True
+regex,heldout_0084,invoice_number,2026/761,,False
+regex,heldout_0084,total,15769.61,15769.61,True
+regex,heldout_0084,currency,EUR,EUR,True
+model,heldout_0084,vendor_name,Comptoir Chraibi et Cie,Comptoir Chraibi et Cie,True
+model,heldout_0084,date,2026-11-14,2026-11-14,True
+model,heldout_0084,invoice_number,2026/761,2026/761,True
+model,heldout_0084,total,15769.61,15769.61,True
+model + regex,heldout_0084,vendor_name,Comptoir Chraibi et Cie,Comptoir Chraibi et Cie,True
+model + regex,heldout_0084,date,2026-11-14,2026-11-14,True
+model + regex,heldout_0084,invoice_number,2026/761,2026/761,True
+model + regex,heldout_0084,total,15769.61,15769.61,True
+model + regex,heldout_0084,currency,EUR,EUR,True
+regex,heldout_0085,vendor_name,Menuiserie Ifrane,Menuiserie Ifrane,True
+regex,heldout_0085,date,2025-08-22,2025-08-22,True
+regex,heldout_0085,invoice_number,38977,,False
+regex,heldout_0085,total,361.41,371.0,False
+regex,heldout_0085,currency,,,True
+model,heldout_0085,vendor_name,Menuiserie Ifrane,Menuiserie Ifrane,True
+model,heldout_0085,date,2025-08-22,2025-08-22,True
+model,heldout_0085,invoice_number,38977,38977,True
+model,heldout_0085,total,361.41,361.41,True
+model + regex,heldout_0085,vendor_name,Menuiserie Ifrane,Menuiserie Ifrane,True
+model + regex,heldout_0085,date,2025-08-22,2025-08-22,True
+model + regex,heldout_0085,invoice_number,38977,38977,True
+model + regex,heldout_0085,total,361.41,361.41,True
+model + regex,heldout_0085,currency,,,True
+regex,heldout_0086,vendor_name,Comptoir Andalous SARL,Comptoir Andalous SARL,True
+regex,heldout_0086,date,2026-06-08,2026-06-23,False
+regex,heldout_0086,invoice_number,F-2026-1254,,False
+regex,heldout_0086,total,29771.13,29771.13,True
+regex,heldout_0086,currency,MAD,MAD,True
+model,heldout_0086,vendor_name,Comptoir Andalous SARL,Comptoir Andalous SARL,True
+model,heldout_0086,date,2026-06-08,2026-06-08,True
+model,heldout_0086,invoice_number,F-2026-1254,F-2026-1254,True
+model,heldout_0086,total,29771.13,29771.13,True
+model + regex,heldout_0086,vendor_name,Comptoir Andalous SARL,Comptoir Andalous SARL,True
+model + regex,heldout_0086,date,2026-06-08,2026-06-08,True
+model + regex,heldout_0086,invoice_number,F-2026-1254,F-2026-1254,True
+model + regex,heldout_0086,total,29771.13,29771.13,True
+model + regex,heldout_0086,currency,MAD,MAD,True
+regex,heldout_0087,vendor_name,Atelier Chraibi SARL,,False
+regex,heldout_0087,date,2026-04-18,2026-04-18,True
+regex,heldout_0087,invoice_number,338/26,,False
+regex,heldout_0087,total,31511.74,31511.74,True
+regex,heldout_0087,currency,MAD,MAD,True
+model,heldout_0087,vendor_name,Atelier Chraibi SARL,Atelier Chraibi SARL,True
+model,heldout_0087,date,2026-04-18,2026-04-18,True
+model,heldout_0087,invoice_number,338/26,338/26,True
+model,heldout_0087,total,31511.74,31511.74,True
+model + regex,heldout_0087,vendor_name,Atelier Chraibi SARL,Atelier Chraibi SARL,True
+model + regex,heldout_0087,date,2026-04-18,2026-04-18,True
+model + regex,heldout_0087,invoice_number,338/26,338/26,True
+model + regex,heldout_0087,total,31511.74,31511.74,True
+model + regex,heldout_0087,currency,MAD,MAD,True
+regex,heldout_0088,vendor_name,Bazar El Kitab,Bazar El Kitab,True
+regex,heldout_0088,date,2024-07-15,2024-07-15,True
+regex,heldout_0088,invoice_number,FAC-90723,,False
+regex,heldout_0088,total,24217.73,24217.73,True
+regex,heldout_0088,currency,MAD,MAD,True
+model,heldout_0088,vendor_name,Bazar El Kitab,Bazar El Kitab,True
+model,heldout_0088,date,2024-07-15,2024-07-15,True
+model,heldout_0088,invoice_number,FAC-90723,FAC-90723,True
+model,heldout_0088,total,24217.73,24217.73,True
+model + regex,heldout_0088,vendor_name,Bazar El Kitab,Bazar El Kitab,True
+model + regex,heldout_0088,date,2024-07-15,2024-07-15,True
+model + regex,heldout_0088,invoice_number,FAC-90723,FAC-90723,True
+model + regex,heldout_0088,total,24217.73,24217.73,True
+model + regex,heldout_0088,currency,MAD,MAD,True
+regex,heldout_0089,vendor_name,Entreprise Yasmine Import Export,Entreprise Yasmine Import Export,True
+regex,heldout_0089,date,2025-09-20,2025-09-20,True
+regex,heldout_0089,invoice_number,F-2025-6666,,False
+regex,heldout_0089,total,32735.78,32735.78,True
+regex,heldout_0089,currency,MAD,MAD,True
+model,heldout_0089,vendor_name,Entreprise Yasmine Import Export,Entreprise Yasmine Import Export,True
+model,heldout_0089,date,2025-09-20,2025-09-20,True
+model,heldout_0089,invoice_number,F-2025-6666,F-2025-6666,True
+model,heldout_0089,total,32735.78,32735.78,True
+model + regex,heldout_0089,vendor_name,Entreprise Yasmine Import Export,Entreprise Yasmine Import Export,True
+model + regex,heldout_0089,date,2025-09-20,2025-09-20,True
+model + regex,heldout_0089,invoice_number,F-2025-6666,F-2025-6666,True
+model + regex,heldout_0089,total,32735.78,32735.78,True
+model + regex,heldout_0089,currency,MAD,MAD,True
+regex,heldout_0090,vendor_name,Entreprise Chraibi Import Export,Entreprise Chraibi Import Export,True
+regex,heldout_0090,date,2024-10-26,2024-10-26,True
+regex,heldout_0090,invoice_number,FAC-19917,,False
+regex,heldout_0090,total,4221.26,7374.73,False
+regex,heldout_0090,currency,MAD,MAD,True
+model,heldout_0090,vendor_name,Entreprise Chraibi Import Export,Entreprise Chraibi Import Export,True
+model,heldout_0090,date,2024-10-26,2024-10-26,True
+model,heldout_0090,invoice_number,FAC-19917,FAC-19917,True
+model,heldout_0090,total,4221.26,4221.26,True
+model + regex,heldout_0090,vendor_name,Entreprise Chraibi Import Export,Entreprise Chraibi Import Export,True
+model + regex,heldout_0090,date,2024-10-26,2024-10-26,True
+model + regex,heldout_0090,invoice_number,FAC-19917,FAC-19917,True
+model + regex,heldout_0090,total,4221.26,4221.26,True
+model + regex,heldout_0090,currency,MAD,MAD,True
+regex,heldout_0091,vendor_name,Entreprise Chraibi et Cie,Entreprise Chraibi et Cie,True
+regex,heldout_0091,date,2026-02-05,2026-02-05,True
+regex,heldout_0091,invoice_number,FAC-10868,,False
+regex,heldout_0091,total,4784.04,4784.04,True
+regex,heldout_0091,currency,EUR,EUR,True
+model,heldout_0091,vendor_name,Entreprise Chraibi et Cie,Entreprise Chraibi et Cie,True
+model,heldout_0091,date,2026-02-05,2026-02-05,True
+model,heldout_0091,invoice_number,FAC-10868,FAC-10868,True
+model,heldout_0091,total,4784.04,4784.04,True
+model + regex,heldout_0091,vendor_name,Entreprise Chraibi et Cie,Entreprise Chraibi et Cie,True
+model + regex,heldout_0091,date,2026-02-05,2026-02-05,True
+model + regex,heldout_0091,invoice_number,FAC-10868,FAC-10868,True
+model + regex,heldout_0091,total,4784.04,4784.04,True
+model + regex,heldout_0091,currency,EUR,EUR,True
+regex,heldout_0092,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+regex,heldout_0092,date,2024-07-11,2024-07-11,True
+regex,heldout_0092,invoice_number,2024/71,,False
+regex,heldout_0092,total,65515.23,65515.23,True
+regex,heldout_0092,currency,EUR,EUR,True
+model,heldout_0092,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+model,heldout_0092,date,2024-07-11,2024-07-11,True
+model,heldout_0092,invoice_number,2024/71,2024/71,True
+model,heldout_0092,total,65515.23,65515.23,True
+model + regex,heldout_0092,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+model + regex,heldout_0092,date,2024-07-11,2024-07-11,True
+model + regex,heldout_0092,invoice_number,2024/71,2024/71,True
+model + regex,heldout_0092,total,65515.23,65515.23,True
+model + regex,heldout_0092,currency,EUR,EUR,True
+regex,heldout_0093,vendor_name,Épicerie Chraibi Import Export,Épicerie Chraibi Import Export,True
+regex,heldout_0093,date,2026-12-09,2026-12-09,True
+regex,heldout_0093,invoice_number,712/26,,False
+regex,heldout_0093,total,65250.08,65250.08,True
+regex,heldout_0093,currency,MAD,MAD,True
+model,heldout_0093,vendor_name,Épicerie Chraibi Import Export,Épicerie Chraibi Import Export,True
+model,heldout_0093,date,2026-12-09,2026-12-09,True
+model,heldout_0093,invoice_number,712/26,712/26,True
+model,heldout_0093,total,65250.08,65250.08,True
+model + regex,heldout_0093,vendor_name,Épicerie Chraibi Import Export,Épicerie Chraibi Import Export,True
+model + regex,heldout_0093,date,2026-12-09,2026-12-09,True
+model + regex,heldout_0093,invoice_number,712/26,712/26,True
+model + regex,heldout_0093,total,65250.08,65250.08,True
+model + regex,heldout_0093,currency,MAD,MAD,True
+regex,heldout_0094,vendor_name,Bazar Nour,Bazar Nour,True
+regex,heldout_0094,date,2026-04-14,2026-04-14,True
+regex,heldout_0094,invoice_number,42232,,False
+regex,heldout_0094,total,352.34,352.34,True
+regex,heldout_0094,currency,,,True
+model,heldout_0094,vendor_name,Bazar Nour,Bazar Nour,True
+model,heldout_0094,date,2026-04-14,2026-04-14,True
+model,heldout_0094,invoice_number,42232,42232,True
+model,heldout_0094,total,352.34,352.34,True
+model + regex,heldout_0094,vendor_name,Bazar Nour,Bazar Nour,True
+model + regex,heldout_0094,date,2026-04-14,2026-04-14,True
+model + regex,heldout_0094,invoice_number,42232,42232,True
+model + regex,heldout_0094,total,352.34,352.34,True
+model + regex,heldout_0094,currency,,,True
+regex,heldout_0095,vendor_name,Atelier Kenza et Cie,Meknès,False
+regex,heldout_0095,date,2025-12-13,2025-12-13,True
+regex,heldout_0095,invoice_number,97379,,False
+regex,heldout_0095,total,432.10,452.0,False
+regex,heldout_0095,currency,,,True
+model,heldout_0095,vendor_name,Atelier Kenza et Cie,Atelier Kenza et Cie,True
+model,heldout_0095,date,2025-12-13,2025-12-13,True
+model,heldout_0095,invoice_number,97379,97379,True
+model,heldout_0095,total,432.10,432.1,True
+model + regex,heldout_0095,vendor_name,Atelier Kenza et Cie,Atelier Kenza et Cie,True
+model + regex,heldout_0095,date,2025-12-13,2025-12-13,True
+model + regex,heldout_0095,invoice_number,97379,97379,True
+model + regex,heldout_0095,total,432.10,432.1,True
+model + regex,heldout_0095,currency,,,True
+regex,heldout_0096,vendor_name,Salon Chraibi,Salon Chraibi,True
+regex,heldout_0096,date,2024-08-11,2024-08-11,True
+regex,heldout_0096,invoice_number,FAC-82967,,False
+regex,heldout_0096,total,54640.74,54640.74,True
+regex,heldout_0096,currency,EUR,EUR,True
+model,heldout_0096,vendor_name,Salon Chraibi,Salon Chraibi,True
+model,heldout_0096,date,2024-08-11,2024-08-11,True
+model,heldout_0096,invoice_number,FAC-82967,FAC-82967,True
+model,heldout_0096,total,54640.74,54640.74,True
+model + regex,heldout_0096,vendor_name,Salon Chraibi,Salon Chraibi,True
+model + regex,heldout_0096,date,2024-08-11,2024-08-11,True
+model + regex,heldout_0096,invoice_number,FAC-82967,FAC-82967,True
+model + regex,heldout_0096,total,54640.74,54640.74,True
+model + regex,heldout_0096,currency,EUR,EUR,True
+regex,heldout_0097,vendor_name,Studio Chraibi et Cie,Studio Chraibi et Cie,True
+regex,heldout_0097,date,2026-07-11,2026-07-11,True
+regex,heldout_0097,invoice_number,491/26,,False
+regex,heldout_0097,total,24840.93,24840.93,True
+regex,heldout_0097,currency,EUR,EUR,True
+model,heldout_0097,vendor_name,Studio Chraibi et Cie,Studio Chraibi et Cie,True
+model,heldout_0097,date,2026-07-11,2026-07-11,True
+model,heldout_0097,invoice_number,491/26,491/26,True
+model,heldout_0097,total,24840.93,24840.93,True
+model + regex,heldout_0097,vendor_name,Studio Chraibi et Cie,Studio Chraibi et Cie,True
+model + regex,heldout_0097,date,2026-07-11,2026-07-11,True
+model + regex,heldout_0097,invoice_number,491/26,491/26,True
+model + regex,heldout_0097,total,24840.93,24840.93,True
+model + regex,heldout_0097,currency,EUR,EUR,True
+regex,heldout_0098,vendor_name,Bazar Andalous et Cie,Bazar Andalous et Cie,True
+regex,heldout_0098,date,2025-02-26,2025-02-26,True
+regex,heldout_0098,invoice_number,2025/359,,False
+regex,heldout_0098,total,628.46,628.46,True
+regex,heldout_0098,currency,EUR,EUR,True
+model,heldout_0098,vendor_name,Bazar Andalous et Cie,Bazar Andalous et Cie,True
+model,heldout_0098,date,2025-02-26,2025-02-26,True
+model,heldout_0098,invoice_number,2025/359,2025/359,True
+model,heldout_0098,total,628.46,628.46,True
+model + regex,heldout_0098,vendor_name,Bazar Andalous et Cie,Bazar Andalous et Cie,True
+model + regex,heldout_0098,date,2025-02-26,2025-02-26,True
+model + regex,heldout_0098,invoice_number,2025/359,2025/359,True
+model + regex,heldout_0098,total,628.46,628.46,True
+model + regex,heldout_0098,currency,EUR,EUR,True
+regex,heldout_0099,vendor_name,Maison Andalous,Maison Andalous,True
+regex,heldout_0099,date,2025-12-04,2025-12-04,True
+regex,heldout_0099,invoice_number,29749,,False
+regex,heldout_0099,total,475.08,4150.88,False
+regex,heldout_0099,currency,,,True
+model,heldout_0099,vendor_name,Maison Andalous,Maison Andalous,True
+model,heldout_0099,date,2025-12-04,2025-12-04,True
+model,heldout_0099,invoice_number,29749,29749,True
+model,heldout_0099,total,475.08,475.08,True
+model + regex,heldout_0099,vendor_name,Maison Andalous,Maison Andalous,True
+model + regex,heldout_0099,date,2025-12-04,2025-12-04,True
+model + regex,heldout_0099,invoice_number,29749,29749,True
+model + regex,heldout_0099,total,475.08,475.08,True
+model + regex,heldout_0099,currency,,,True
+regex,heldout_0100,vendor_name,Épicerie Ifrane Import Export,Épicerie Ifrane Import Export,True
+regex,heldout_0100,date,2024-08-21,2024-08-21,True
+regex,heldout_0100,invoice_number,FA96535,,False
+regex,heldout_0100,total,45270.40,45270.4,True
+regex,heldout_0100,currency,MAD,MAD,True
+model,heldout_0100,vendor_name,Épicerie Ifrane Import Export,Épicerie Ifrane Import Export,True
+model,heldout_0100,date,2024-08-21,2024-08-21,True
+model,heldout_0100,invoice_number,FA96535,FA96535,True
+model,heldout_0100,total,45270.40,45270.4,True
+model + regex,heldout_0100,vendor_name,Épicerie Ifrane Import Export,Épicerie Ifrane Import Export,True
+model + regex,heldout_0100,date,2024-08-21,2024-08-21,True
+model + regex,heldout_0100,invoice_number,FA96535,FA96535,True
+model + regex,heldout_0100,total,45270.40,45270.4,True
+model + regex,heldout_0100,currency,MAD,MAD,True
+regex,heldout_0101,vendor_name,Bazar Lamrani,Bazar Lamrani,True
+regex,heldout_0101,date,2026-07-15,2026-07-15,True
+regex,heldout_0101,invoice_number,FAC-66935,,False
+regex,heldout_0101,total,19065.98,19065.98,True
+regex,heldout_0101,currency,MAD,MAD,True
+model,heldout_0101,vendor_name,Bazar Lamrani,Bazar Lamrani,True
+model,heldout_0101,date,2026-07-15,2026-07-15,True
+model,heldout_0101,invoice_number,FAC-66935,FAC-66935,True
+model,heldout_0101,total,19065.98,19065.98,True
+model + regex,heldout_0101,vendor_name,Bazar Lamrani,Bazar Lamrani,True
+model + regex,heldout_0101,date,2026-07-15,2026-07-15,True
+model + regex,heldout_0101,invoice_number,FAC-66935,FAC-66935,True
+model + regex,heldout_0101,total,19065.98,19065.98,True
+model + regex,heldout_0101,currency,MAD,MAD,True
+regex,heldout_0102,vendor_name,Salon El Kitab SARL,Salon El Kitab SARL,True
+regex,heldout_0102,date,2024-12-22,2024-12-28,False
+regex,heldout_0102,invoice_number,2024/446,,False
+regex,heldout_0102,total,46992.78,46992.78,True
+regex,heldout_0102,currency,MAD,MAD,True
+model,heldout_0102,vendor_name,Salon El Kitab SARL,Salon El Kitab SARL,True
+model,heldout_0102,date,2024-12-22,2024-12-22,True
+model,heldout_0102,invoice_number,2024/446,2024/446,True
+model,heldout_0102,total,46992.78,46992.78,True
+model + regex,heldout_0102,vendor_name,Salon El Kitab SARL,Salon El Kitab SARL,True
+model + regex,heldout_0102,date,2024-12-22,2024-12-22,True
+model + regex,heldout_0102,invoice_number,2024/446,2024/446,True
+model + regex,heldout_0102,total,46992.78,46992.78,True
+model + regex,heldout_0102,currency,MAD,MAD,True
+regex,heldout_0103,vendor_name,Atelier d'Anfa,,False
+regex,heldout_0103,date,2025-12-05,2025-12-05,True
+regex,heldout_0103,invoice_number,855/25,,False
+regex,heldout_0103,total,12910.06,12910.06,True
+regex,heldout_0103,currency,MAD,MAD,True
+model,heldout_0103,vendor_name,Atelier d'Anfa,Atelier d'Anfa,True
+model,heldout_0103,date,2025-12-05,2025-12-05,True
+model,heldout_0103,invoice_number,855/25,855/25,True
+model,heldout_0103,total,12910.06,12910.06,True
+model + regex,heldout_0103,vendor_name,Atelier d'Anfa,Atelier d'Anfa,True
+model + regex,heldout_0103,date,2025-12-05,2025-12-05,True
+model + regex,heldout_0103,invoice_number,855/25,855/25,True
+model + regex,heldout_0103,total,12910.06,12910.06,True
+model + regex,heldout_0103,currency,MAD,MAD,True
+regex,heldout_0104,vendor_name,Comptoir Yasmine Import Export,Comptoir Yasmine Import Export,True
+regex,heldout_0104,date,2026-07-14,2026-07-14,True
+regex,heldout_0104,invoice_number,2026/103,,False
+regex,heldout_0104,total,70936.53,70936.53,True
+regex,heldout_0104,currency,MAD,MAD,True
+model,heldout_0104,vendor_name,Comptoir Yasmine Import Export,Comptoir Yasmine Import Export,True
+model,heldout_0104,date,2026-07-14,2026-07-14,True
+model,heldout_0104,invoice_number,2026/103,2026/103,True
+model,heldout_0104,total,70936.53,70936.53,True
+model + regex,heldout_0104,vendor_name,Comptoir Yasmine Import Export,Comptoir Yasmine Import Export,True
+model + regex,heldout_0104,date,2026-07-14,2026-07-14,True
+model + regex,heldout_0104,invoice_number,2026/103,2026/103,True
+model + regex,heldout_0104,total,70936.53,70936.53,True
+model + regex,heldout_0104,currency,MAD,MAD,True
+regex,heldout_0105,vendor_name,Studio Kenza,Studio Kenza,True
+regex,heldout_0105,date,2026-08-06,2026-08-21,False
+regex,heldout_0105,invoice_number,969/26,,False
+regex,heldout_0105,total,49077.17,49077.17,True
+regex,heldout_0105,currency,MAD,MAD,True
+model,heldout_0105,vendor_name,Studio Kenza,Studio Kenza,True
+model,heldout_0105,date,2026-08-06,2026-08-06,True
+model,heldout_0105,invoice_number,969/26,969/26,True
+model,heldout_0105,total,49077.17,49077.17,True
+model + regex,heldout_0105,vendor_name,Studio Kenza,Studio Kenza,True
+model + regex,heldout_0105,date,2026-08-06,2026-08-06,True
+model + regex,heldout_0105,invoice_number,969/26,969/26,True
+model + regex,heldout_0105,total,49077.17,49077.17,True
+model + regex,heldout_0105,currency,MAD,MAD,True
+regex,heldout_0106,vendor_name,Entreprise Yasmine SARL,Entreprise Yasmine SARL,True
+regex,heldout_0106,date,2026-04-13,2026-04-13,True
+regex,heldout_0106,invoice_number,383/26,,False
+regex,heldout_0106,total,39034.68,39034.68,True
+regex,heldout_0106,currency,,,True
+model,heldout_0106,vendor_name,Entreprise Yasmine SARL,Entreprise Yasmine SARL,True
+model,heldout_0106,date,2026-04-13,2026-04-13,True
+model,heldout_0106,invoice_number,383/26,383/26,True
+model,heldout_0106,total,39034.68,39034.68,True
+model + regex,heldout_0106,vendor_name,Entreprise Yasmine SARL,Entreprise Yasmine SARL,True
+model + regex,heldout_0106,date,2026-04-13,2026-04-13,True
+model + regex,heldout_0106,invoice_number,383/26,383/26,True
+model + regex,heldout_0106,total,39034.68,39034.68,True
+model + regex,heldout_0106,currency,,,True
+regex,heldout_0107,vendor_name,Menuiserie Ifrane SARL,Menuiserie Ifrane SARL,True
+regex,heldout_0107,date,2026-02-06,2026-02-21,False
+regex,heldout_0107,invoice_number,FAC-64346,,False
+regex,heldout_0107,total,2339.42,2339.42,True
+regex,heldout_0107,currency,,,True
+model,heldout_0107,vendor_name,Menuiserie Ifrane SARL,Menuiserie Ifrane SARL,True
+model,heldout_0107,date,2026-02-06,2026-02-06,True
+model,heldout_0107,invoice_number,FAC-64346,FAC-64346,True
+model,heldout_0107,total,2339.42,2339.42,True
+model + regex,heldout_0107,vendor_name,Menuiserie Ifrane SARL,Menuiserie Ifrane SARL,True
+model + regex,heldout_0107,date,2026-02-06,2026-02-06,True
+model + regex,heldout_0107,invoice_number,FAC-64346,FAC-64346,True
+model + regex,heldout_0107,total,2339.42,2339.42,True
+model + regex,heldout_0107,currency,,,True
+regex,heldout_0108,vendor_name,Studio Chraibi,Studio Chraibi,True
+regex,heldout_0108,date,2026-08-06,2026-08-06,True
+regex,heldout_0108,invoice_number,2026/855,,False
+regex,heldout_0108,total,28602.29,28602.29,True
+regex,heldout_0108,currency,MAD,MAD,True
+model,heldout_0108,vendor_name,Studio Chraibi,Studio Chraibi,True
+model,heldout_0108,date,2026-08-06,2026-08-06,True
+model,heldout_0108,invoice_number,2026/855,2026/855,True
+model,heldout_0108,total,28602.29,28602.29,True
+model + regex,heldout_0108,vendor_name,Studio Chraibi,Studio Chraibi,True
+model + regex,heldout_0108,date,2026-08-06,2026-08-06,True
+model + regex,heldout_0108,invoice_number,2026/855,2026/855,True
+model + regex,heldout_0108,total,28602.29,28602.29,True
+model + regex,heldout_0108,currency,MAD,MAD,True
+regex,heldout_0109,vendor_name,Épicerie du Sud,Épicerie du Sud,True
+regex,heldout_0109,date,2025-10-07,2025-10-22,False
+regex,heldout_0109,invoice_number,F-2025-9392,,False
+regex,heldout_0109,total,29464.09,29464.09,True
+regex,heldout_0109,currency,MAD,MAD,True
+model,heldout_0109,vendor_name,Épicerie du Sud,Épicerie du Sud,True
+model,heldout_0109,date,2025-10-07,2025-10-07,True
+model,heldout_0109,invoice_number,F-2025-9392,F-2025-9392,True
+model,heldout_0109,total,29464.09,29464.09,True
+model + regex,heldout_0109,vendor_name,Épicerie du Sud,Épicerie du Sud,True
+model + regex,heldout_0109,date,2025-10-07,2025-10-07,True
+model + regex,heldout_0109,invoice_number,F-2025-9392,F-2025-9392,True
+model + regex,heldout_0109,total,29464.09,29464.09,True
+model + regex,heldout_0109,currency,MAD,MAD,True
+regex,heldout_0110,vendor_name,Dar Kenza,Dar Kenza,True
+regex,heldout_0110,date,2024-02-28,2024-02-28,True
+regex,heldout_0110,invoice_number,71717,,False
+regex,heldout_0110,total,231.24,231.24,True
+regex,heldout_0110,currency,,,True
+model,heldout_0110,vendor_name,Dar Kenza,Dar Kenza,True
+model,heldout_0110,date,2024-02-28,2024-02-28,True
+model,heldout_0110,invoice_number,71717,71717,True
+model,heldout_0110,total,231.24,231.24,True
+model + regex,heldout_0110,vendor_name,Dar Kenza,Dar Kenza,True
+model + regex,heldout_0110,date,2024-02-28,2024-02-28,True
+model + regex,heldout_0110,invoice_number,71717,71717,True
+model + regex,heldout_0110,total,231.24,231.24,True
+model + regex,heldout_0110,currency,,,True
+regex,heldout_0111,vendor_name,Épicerie Ifrane Import Export,Épicerie Ifrane Import Export,True
+regex,heldout_0111,date,2025-01-26,2025-01-26,True
+regex,heldout_0111,invoice_number,206/25,,False
+regex,heldout_0111,total,24443.44,24443.44,True
+regex,heldout_0111,currency,MAD,MAD,True
+model,heldout_0111,vendor_name,Épicerie Ifrane Import Export,Épicerie Ifrane Import Export,True
+model,heldout_0111,date,2025-01-26,2025-01-26,True
+model,heldout_0111,invoice_number,206/25,206/25,True
+model,heldout_0111,total,24443.44,24443.44,True
+model + regex,heldout_0111,vendor_name,Épicerie Ifrane Import Export,Épicerie Ifrane Import Export,True
+model + regex,heldout_0111,date,2025-01-26,2025-01-26,True
+model + regex,heldout_0111,invoice_number,206/25,206/25,True
+model + regex,heldout_0111,total,24443.44,24443.44,True
+model + regex,heldout_0111,currency,MAD,MAD,True
+regex,heldout_0112,vendor_name,Dar Kenza Import Export,Dar Kenza Import Export,True
+regex,heldout_0112,date,2024-09-24,2024-09-28,False
+regex,heldout_0112,invoice_number,FA34174,,False
+regex,heldout_0112,total,54893.35,54893.35,True
+regex,heldout_0112,currency,MAD,MAD,True
+model,heldout_0112,vendor_name,Dar Kenza Import Export,Dar Kenza Import Export,True
+model,heldout_0112,date,2024-09-24,2024-09-24,True
+model,heldout_0112,invoice_number,FA34174,FA34174,True
+model,heldout_0112,total,54893.35,54893.35,True
+model + regex,heldout_0112,vendor_name,Dar Kenza Import Export,Dar Kenza Import Export,True
+model + regex,heldout_0112,date,2024-09-24,2024-09-24,True
+model + regex,heldout_0112,invoice_number,FA34174,FA34174,True
+model + regex,heldout_0112,total,54893.35,54893.35,True
+model + regex,heldout_0112,currency,MAD,MAD,True
+regex,heldout_0113,vendor_name,Menuiserie El Kitab Import Export,Menuiserie El Kitab Import Export,True
+regex,heldout_0113,date,2025-04-26,2025-04-26,True
+regex,heldout_0113,invoice_number,98555,,False
+regex,heldout_0113,total,816.53,816.53,True
+regex,heldout_0113,currency,,,True
+model,heldout_0113,vendor_name,Menuiserie El Kitab Import Export,Menuiserie El Kitab Import Export,True
+model,heldout_0113,date,2025-04-26,2025-04-26,True
+model,heldout_0113,invoice_number,98555,98555,True
+model,heldout_0113,total,816.53,816.53,True
+model + regex,heldout_0113,vendor_name,Menuiserie El Kitab Import Export,Menuiserie El Kitab Import Export,True
+model + regex,heldout_0113,date,2025-04-26,2025-04-26,True
+model + regex,heldout_0113,invoice_number,98555,98555,True
+model + regex,heldout_0113,total,816.53,816.53,True
+model + regex,heldout_0113,currency,,,True
+regex,heldout_0114,vendor_name,Comptoir Yasmine Import Export,Comptoir Yasmine Import Export,True
+regex,heldout_0114,date,2024-02-04,2024-02-19,False
+regex,heldout_0114,invoice_number,703/24,,False
+regex,heldout_0114,total,52571.96,52571.96,True
+regex,heldout_0114,currency,,,True
+model,heldout_0114,vendor_name,Comptoir Yasmine Import Export,Comptoir Yasmine Import Export,True
+model,heldout_0114,date,2024-02-04,2024-02-04,True
+model,heldout_0114,invoice_number,703/24,703/24,True
+model,heldout_0114,total,52571.96,52571.96,True
+model + regex,heldout_0114,vendor_name,Comptoir Yasmine Import Export,Comptoir Yasmine Import Export,True
+model + regex,heldout_0114,date,2024-02-04,2024-02-04,True
+model + regex,heldout_0114,invoice_number,703/24,703/24,True
+model + regex,heldout_0114,total,52571.96,52571.96,True
+model + regex,heldout_0114,currency,,,True
+regex,heldout_0115,vendor_name,Entreprise Lamrani SARL,Entreprise Lamrani SARL,True
+regex,heldout_0115,date,2025-11-27,2025-11-27,True
+regex,heldout_0115,invoice_number,FA64604,,False
+regex,heldout_0115,total,31103.31,31103.31,True
+regex,heldout_0115,currency,MAD,MAD,True
+model,heldout_0115,vendor_name,Entreprise Lamrani SARL,Entreprise Lamrani SARL,True
+model,heldout_0115,date,2025-11-27,2025-11-27,True
+model,heldout_0115,invoice_number,FA64604,FA64604,True
+model,heldout_0115,total,31103.31,31103.31,True
+model + regex,heldout_0115,vendor_name,Entreprise Lamrani SARL,Entreprise Lamrani SARL,True
+model + regex,heldout_0115,date,2025-11-27,2025-11-27,True
+model + regex,heldout_0115,invoice_number,FA64604,FA64604,True
+model + regex,heldout_0115,total,31103.31,31103.31,True
+model + regex,heldout_0115,currency,MAD,MAD,True
+regex,heldout_0116,vendor_name,Entreprise du Sud,Entreprise du Sud,True
+regex,heldout_0116,date,2026-04-15,2026-04-15,True
+regex,heldout_0116,invoice_number,67180,,False
+regex,heldout_0116,total,485.04,4133.8,False
+regex,heldout_0116,currency,,,True
+model,heldout_0116,vendor_name,Entreprise du Sud,Entreprise du Sud,True
+model,heldout_0116,date,2026-04-15,2026-04-15,True
+model,heldout_0116,invoice_number,67180,67180,True
+model,heldout_0116,total,485.04,485.04,True
+model + regex,heldout_0116,vendor_name,Entreprise du Sud,Entreprise du Sud,True
+model + regex,heldout_0116,date,2026-04-15,2026-04-15,True
+model + regex,heldout_0116,invoice_number,67180,67180,True
+model + regex,heldout_0116,total,485.04,485.04,True
+model + regex,heldout_0116,currency,,,True
+regex,heldout_0117,vendor_name,Studio Ouarzazate,Studio Ouarzazate,True
+regex,heldout_0117,date,2025-04-08,2025-04-08,True
+regex,heldout_0117,invoice_number,71217,,False
+regex,heldout_0117,total,551.20,556.0,False
+regex,heldout_0117,currency,,,True
+model,heldout_0117,vendor_name,Studio Ouarzazate,Studio Ouarzazate,True
+model,heldout_0117,date,2025-04-08,2025-04-08,True
+model,heldout_0117,invoice_number,71217,71217,True
+model,heldout_0117,total,551.20,551.2,True
+model + regex,heldout_0117,vendor_name,Studio Ouarzazate,Studio Ouarzazate,True
+model + regex,heldout_0117,date,2025-04-08,2025-04-08,True
+model + regex,heldout_0117,invoice_number,71217,71217,True
+model + regex,heldout_0117,total,551.20,551.2,True
+model + regex,heldout_0117,currency,,,True
+regex,heldout_0118,vendor_name,Dar Kenza Import Export,Dar Kenza Import Export,True
+regex,heldout_0118,date,2024-12-27,2024-12-27,True
+regex,heldout_0118,invoice_number,INV2807,,False
+regex,heldout_0118,total,24659.32,24659.32,True
+regex,heldout_0118,currency,EUR,EUR,True
+model,heldout_0118,vendor_name,Dar Kenza Import Export,Dar Kenza Import Export,True
+model,heldout_0118,date,2024-12-27,2024-12-27,True
+model,heldout_0118,invoice_number,INV2807,INV2807,True
+model,heldout_0118,total,24659.32,24659.32,True
+model + regex,heldout_0118,vendor_name,Dar Kenza Import Export,Dar Kenza Import Export,True
+model + regex,heldout_0118,date,2024-12-27,2024-12-27,True
+model + regex,heldout_0118,invoice_number,INV2807,INV2807,True
+model + regex,heldout_0118,total,24659.32,24659.32,True
+model + regex,heldout_0118,currency,EUR,EUR,True
+regex,heldout_0119,vendor_name,Dar du Sud SARL,Dar du Sud SARL,True
+regex,heldout_0119,date,2025-08-18,2025-08-18,True
+regex,heldout_0119,invoice_number,64536,,False
+regex,heldout_0119,total,51.27,101.0,False
+regex,heldout_0119,currency,,,True
+model,heldout_0119,vendor_name,Dar du Sud SARL,Dar du Sud SARL,True
+model,heldout_0119,date,2025-08-18,2025-08-18,True
+model,heldout_0119,invoice_number,64536,64536,True
+model,heldout_0119,total,51.27,51.27,True
+model + regex,heldout_0119,vendor_name,Dar du Sud SARL,Dar du Sud SARL,True
+model + regex,heldout_0119,date,2025-08-18,2025-08-18,True
+model + regex,heldout_0119,invoice_number,64536,64536,True
+model + regex,heldout_0119,total,51.27,51.27,True
+model + regex,heldout_0119,currency,,,True
+regex,heldout_0120,vendor_name,Menuiserie Andalous SARL,Menuiserie Andalous SARL,True
+regex,heldout_0120,date,2024-07-17,2024-07-17,True
+regex,heldout_0120,invoice_number,532/24,,False
+regex,heldout_0120,total,55248.76,55248.76,True
+regex,heldout_0120,currency,EUR,EUR,True
+model,heldout_0120,vendor_name,Menuiserie Andalous SARL,Menuiserie Andalous SARL,True
+model,heldout_0120,date,2024-07-17,2024-07-17,True
+model,heldout_0120,invoice_number,532/24,532/24,True
+model,heldout_0120,total,55248.76,55248.76,True
+model + regex,heldout_0120,vendor_name,Menuiserie Andalous SARL,Menuiserie Andalous SARL,True
+model + regex,heldout_0120,date,2024-07-17,2024-07-17,True
+model + regex,heldout_0120,invoice_number,532/24,532/24,True
+model + regex,heldout_0120,total,55248.76,55248.76,True
+model + regex,heldout_0120,currency,EUR,EUR,True
+regex,heldout_0121,vendor_name,Épicerie Chraibi,Épicerie Chraibi,True
+regex,heldout_0121,date,2024-02-20,2024-02-28,False
+regex,heldout_0121,invoice_number,330/24,,False
+regex,heldout_0121,total,62481.50,62481.5,True
+regex,heldout_0121,currency,,,True
+model,heldout_0121,vendor_name,Épicerie Chraibi,Épicerie Chraibi,True
+model,heldout_0121,date,2024-02-20,2024-02-20,True
+model,heldout_0121,invoice_number,330/24,330/24,True
+model,heldout_0121,total,62481.50,62481.5,True
+model + regex,heldout_0121,vendor_name,Épicerie Chraibi,Épicerie Chraibi,True
+model + regex,heldout_0121,date,2024-02-20,2024-02-20,True
+model + regex,heldout_0121,invoice_number,330/24,330/24,True
+model + regex,heldout_0121,total,62481.50,62481.5,True
+model + regex,heldout_0121,currency,,,True
+regex,heldout_0122,vendor_name,Épicerie d'Anfa,Épicerie d'Anfa,True
+regex,heldout_0122,date,2024-01-14,2024-01-28,False
+regex,heldout_0122,invoice_number,F-2024-0834,,False
+regex,heldout_0122,total,46862.12,46862.12,True
+regex,heldout_0122,currency,MAD,MAD,True
+model,heldout_0122,vendor_name,Épicerie d'Anfa,Épicerie d'Anfa,True
+model,heldout_0122,date,2024-01-14,2024-01-14,True
+model,heldout_0122,invoice_number,F-2024-0834,F-2024-0834,True
+model,heldout_0122,total,46862.12,46862.12,True
+model + regex,heldout_0122,vendor_name,Épicerie d'Anfa,Épicerie d'Anfa,True
+model + regex,heldout_0122,date,2024-01-14,2024-01-14,True
+model + regex,heldout_0122,invoice_number,F-2024-0834,F-2024-0834,True
+model + regex,heldout_0122,total,46862.12,46862.12,True
+model + regex,heldout_0122,currency,MAD,MAD,True
+regex,heldout_0123,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+regex,heldout_0123,date,2024-06-05,2024-06-05,True
+regex,heldout_0123,invoice_number,49642,,False
+regex,heldout_0123,total,96.97,96.97,True
+regex,heldout_0123,currency,,,True
+model,heldout_0123,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+model,heldout_0123,date,2024-06-05,2024-06-05,True
+model,heldout_0123,invoice_number,49642,49642,True
+model,heldout_0123,total,96.97,96.97,True
+model + regex,heldout_0123,vendor_name,Droguerie Lamrani,Droguerie Lamrani,True
+model + regex,heldout_0123,date,2024-06-05,2024-06-05,True
+model + regex,heldout_0123,invoice_number,49642,49642,True
+model + regex,heldout_0123,total,96.97,96.97,True
+model + regex,heldout_0123,currency,,,True
+regex,heldout_0124,vendor_name,Les Délices du Sud,Les Délices du Sud,True
+regex,heldout_0124,date,2025-11-20,2025-11-20,True
+regex,heldout_0124,invoice_number,F-2025-4043,,False
+regex,heldout_0124,total,26400.28,26400.28,True
+regex,heldout_0124,currency,MAD,MAD,True
+model,heldout_0124,vendor_name,Les Délices du Sud,Les Délices du Sud,True
+model,heldout_0124,date,2025-11-20,2025-11-20,True
+model,heldout_0124,invoice_number,F-2025-4043,F-2025-4043,True
+model,heldout_0124,total,26400.28,26400.28,True
+model + regex,heldout_0124,vendor_name,Les Délices du Sud,Les Délices du Sud,True
+model + regex,heldout_0124,date,2025-11-20,2025-11-20,True
+model + regex,heldout_0124,invoice_number,F-2025-4043,F-2025-4043,True
+model + regex,heldout_0124,total,26400.28,26400.28,True
+model + regex,heldout_0124,currency,MAD,MAD,True
+regex,heldout_0125,vendor_name,Menuiserie Andalous Import Export,Menuiserie Andalous Import Export,True
+regex,heldout_0125,date,2026-05-03,2026-05-18,False
+regex,heldout_0125,invoice_number,2026/190,,False
+regex,heldout_0125,total,4326.99,4326.99,True
+regex,heldout_0125,currency,EUR,EUR,True
+model,heldout_0125,vendor_name,Menuiserie Andalous Import Export,Menuiserie Andalous Import Export,True
+model,heldout_0125,date,2026-05-03,2026-05-03,True
+model,heldout_0125,invoice_number,2026/190,2026/190,True
+model,heldout_0125,total,4326.99,4326.99,True
+model + regex,heldout_0125,vendor_name,Menuiserie Andalous Import Export,Menuiserie Andalous Import Export,True
+model + regex,heldout_0125,date,2026-05-03,2026-05-03,True
+model + regex,heldout_0125,invoice_number,2026/190,2026/190,True
+model + regex,heldout_0125,total,4326.99,4326.99,True
+model + regex,heldout_0125,currency,EUR,EUR,True
+regex,heldout_0126,vendor_name,Entreprise Chraibi et Cie,Entreprise Chraibi et Cie,True
+regex,heldout_0126,date,2026-05-10,2026-05-10,True
+regex,heldout_0126,invoice_number,676/26,,False
+regex,heldout_0126,total,56001.07,56001.07,True
+regex,heldout_0126,currency,EUR,EUR,True
+model,heldout_0126,vendor_name,Entreprise Chraibi et Cie,Entreprise Chraibi et Cie,True
+model,heldout_0126,date,2026-05-10,2026-05-10,True
+model,heldout_0126,invoice_number,676/26,676/26,True
+model,heldout_0126,total,56001.07,56001.07,True
+model + regex,heldout_0126,vendor_name,Entreprise Chraibi et Cie,Entreprise Chraibi et Cie,True
+model + regex,heldout_0126,date,2026-05-10,2026-05-10,True
+model + regex,heldout_0126,invoice_number,676/26,676/26,True
+model + regex,heldout_0126,total,56001.07,56001.07,True
+model + regex,heldout_0126,currency,EUR,EUR,True
+regex,heldout_0127,vendor_name,Bazar Nour,Bazar Nour,True
+regex,heldout_0127,date,2025-12-24,2025-12-28,False
+regex,heldout_0127,invoice_number,372/25,,False
+regex,heldout_0127,total,51921.92,51921.92,True
+regex,heldout_0127,currency,MAD,MAD,True
+model,heldout_0127,vendor_name,Bazar Nour,Bazar Nour,True
+model,heldout_0127,date,2025-12-24,2025-12-24,True
+model,heldout_0127,invoice_number,372/25,372/25,True
+model,heldout_0127,total,51921.92,51921.92,True
+model + regex,heldout_0127,vendor_name,Bazar Nour,Bazar Nour,True
+model + regex,heldout_0127,date,2025-12-24,2025-12-24,True
+model + regex,heldout_0127,invoice_number,372/25,372/25,True
+model + regex,heldout_0127,total,51921.92,51921.92,True
+model + regex,heldout_0127,currency,MAD,MAD,True
+regex,heldout_0128,vendor_name,Menuiserie Andalous SARL,Menuiserie Andalous SARL,True
+regex,heldout_0128,date,2025-12-12,2025-12-12,True
+regex,heldout_0128,invoice_number,79909,,False
+regex,heldout_0128,total,30.32,31.0,False
+regex,heldout_0128,currency,,,True
+model,heldout_0128,vendor_name,Menuiserie Andalous SARL,Menuiserie Andalous SARL,True
+model,heldout_0128,date,2025-12-12,2025-12-12,True
+model,heldout_0128,invoice_number,79909,79909,True
+model,heldout_0128,total,30.32,30.32,True
+model + regex,heldout_0128,vendor_name,Menuiserie Andalous SARL,Menuiserie Andalous SARL,True
+model + regex,heldout_0128,date,2025-12-12,2025-12-12,True
+model + regex,heldout_0128,invoice_number,79909,79909,True
+model + regex,heldout_0128,total,30.32,30.32,True
+model + regex,heldout_0128,currency,,,True
+regex,heldout_0129,vendor_name,Dar Ifrane Import Export,Dar Ifrane Import Export,True
+regex,heldout_0129,date,2025-04-04,2025-04-04,True
+regex,heldout_0129,invoice_number,INV3087,,False
+regex,heldout_0129,total,3378.85,8383.96,False
+regex,heldout_0129,currency,EUR,EUR,True
+model,heldout_0129,vendor_name,Dar Ifrane Import Export,Dar Ifrane Import Export,True
+model,heldout_0129,date,2025-04-04,2025-04-04,True
+model,heldout_0129,invoice_number,INV3087,INV3087,True
+model,heldout_0129,total,3378.85,3378.85,True
+model + regex,heldout_0129,vendor_name,Dar Ifrane Import Export,Dar Ifrane Import Export,True
+model + regex,heldout_0129,date,2025-04-04,2025-04-04,True
+model + regex,heldout_0129,invoice_number,INV3087,INV3087,True
+model + regex,heldout_0129,total,3378.85,3378.85,True
+model + regex,heldout_0129,currency,EUR,EUR,True
+regex,heldout_0130,vendor_name,Bazar d'Anfa Import Export,Bazar d'Anfa Import Export,True
+regex,heldout_0130,date,2025-03-12,2025-03-12,True
+regex,heldout_0130,invoice_number,INV9573,,False
+regex,heldout_0130,total,13084.41,13084.41,True
+regex,heldout_0130,currency,MAD,MAD,True
+model,heldout_0130,vendor_name,Bazar d'Anfa Import Export,Bazar d'Anfa Import Export,True
+model,heldout_0130,date,2025-03-12,2025-03-12,True
+model,heldout_0130,invoice_number,INV9573,INV9573,True
+model,heldout_0130,total,13084.41,13084.41,True
+model + regex,heldout_0130,vendor_name,Bazar d'Anfa Import Export,Bazar d'Anfa Import Export,True
+model + regex,heldout_0130,date,2025-03-12,2025-03-12,True
+model + regex,heldout_0130,invoice_number,INV9573,INV9573,True
+model + regex,heldout_0130,total,13084.41,13084.41,True
+model + regex,heldout_0130,currency,MAD,MAD,True
+regex,heldout_0131,vendor_name,Dar du Sud Import Export,Dar du Sud Import Export,True
+regex,heldout_0131,date,2025-01-06,2025-01-21,False
+regex,heldout_0131,invoice_number,445/25,,False
+regex,heldout_0131,total,71216.30,71216.3,True
+regex,heldout_0131,currency,MAD,MAD,True
+model,heldout_0131,vendor_name,Dar du Sud Import Export,Dar du Sud Import Export,True
+model,heldout_0131,date,2025-01-06,2025-01-06,True
+model,heldout_0131,invoice_number,445/25,445/25,True
+model,heldout_0131,total,71216.30,71216.3,True
+model + regex,heldout_0131,vendor_name,Dar du Sud Import Export,Dar du Sud Import Export,True
+model + regex,heldout_0131,date,2025-01-06,2025-01-06,True
+model + regex,heldout_0131,invoice_number,445/25,445/25,True
+model + regex,heldout_0131,total,71216.30,71216.3,True
+model + regex,heldout_0131,currency,MAD,MAD,True
+regex,heldout_0132,vendor_name,Salon Kenza Import Export,Salon Kenza Import Export,True
+regex,heldout_0132,date,2026-11-07,2026-11-07,True
+regex,heldout_0132,invoice_number,91896,,False
+regex,heldout_0132,total,646.56,656.0,False
+regex,heldout_0132,currency,,,True
+model,heldout_0132,vendor_name,Salon Kenza Import Export,Salon Kenza Import Export,True
+model,heldout_0132,date,2026-11-07,2026-11-07,True
+model,heldout_0132,invoice_number,91896,91896,True
+model,heldout_0132,total,646.56,646.56,True
+model + regex,heldout_0132,vendor_name,Salon Kenza Import Export,Salon Kenza Import Export,True
+model + regex,heldout_0132,date,2026-11-07,2026-11-07,True
+model + regex,heldout_0132,invoice_number,91896,91896,True
+model + regex,heldout_0132,total,646.56,646.56,True
+model + regex,heldout_0132,currency,,,True
+regex,heldout_0133,vendor_name,Épicerie du Sud,Épicerie du Sud,True
+regex,heldout_0133,date,2025-02-22,2025-02-22,True
+regex,heldout_0133,invoice_number,58889,,False
+regex,heldout_0133,total,193.85,193.85,True
+regex,heldout_0133,currency,,,True
+model,heldout_0133,vendor_name,Épicerie du Sud,Épicerie du Sud,True
+model,heldout_0133,date,2025-02-22,2025-02-22,True
+model,heldout_0133,invoice_number,58889,58889,True
+model,heldout_0133,total,193.85,193.85,True
+model + regex,heldout_0133,vendor_name,Épicerie du Sud,Épicerie du Sud,True
+model + regex,heldout_0133,date,2025-02-22,2025-02-22,True
+model + regex,heldout_0133,invoice_number,58889,58889,True
+model + regex,heldout_0133,total,193.85,193.85,True
+model + regex,heldout_0133,currency,,,True
+regex,heldout_0134,vendor_name,Maison Ifrane,Maison Ifrane,True
+regex,heldout_0134,date,2024-06-13,2024-06-13,True
+regex,heldout_0134,invoice_number,FA74677,,False
+regex,heldout_0134,total,25713.70,25713.7,True
+regex,heldout_0134,currency,MAD,MAD,True
+model,heldout_0134,vendor_name,Maison Ifrane,Maison Ifrane,True
+model,heldout_0134,date,2024-06-13,2024-06-13,True
+model,heldout_0134,invoice_number,FA74677,FA74677,True
+model,heldout_0134,total,25713.70,25713.7,True
+model + regex,heldout_0134,vendor_name,Maison Ifrane,Maison Ifrane,True
+model + regex,heldout_0134,date,2024-06-13,2024-06-13,True
+model + regex,heldout_0134,invoice_number,FA74677,FA74677,True
+model + regex,heldout_0134,total,25713.70,25713.7,True
+model + regex,heldout_0134,currency,MAD,MAD,True
+regex,heldout_0135,vendor_name,Entreprise Nour Import Export,Entreprise Nour Import Export,True
+regex,heldout_0135,date,2024-07-24,2024-07-24,True
+regex,heldout_0135,invoice_number,FAC-59020,,False
+regex,heldout_0135,total,37716.12,37716.12,True
+regex,heldout_0135,currency,EUR,EUR,True
+model,heldout_0135,vendor_name,Entreprise Nour Import Export,Entreprise Nour Import Export,True
+model,heldout_0135,date,2024-07-24,2024-07-24,True
+model,heldout_0135,invoice_number,FAC-59020,FAC-59020,True
+model,heldout_0135,total,37716.12,37716.12,True
+model + regex,heldout_0135,vendor_name,Entreprise Nour Import Export,Entreprise Nour Import Export,True
+model + regex,heldout_0135,date,2024-07-24,2024-07-24,True
+model + regex,heldout_0135,invoice_number,FAC-59020,FAC-59020,True
+model + regex,heldout_0135,total,37716.12,37716.12,True
+model + regex,heldout_0135,currency,EUR,EUR,True
+regex,heldout_0136,vendor_name,Menuiserie Lamrani Import Export,Menuiserie Lamrani Import Export,True
+regex,heldout_0136,date,2026-07-21,2026-07-21,True
+regex,heldout_0136,invoice_number,96464,,False
+regex,heldout_0136,total,552.68,602.0,False
+regex,heldout_0136,currency,,,True
+model,heldout_0136,vendor_name,Menuiserie Lamrani Import Export,Menuiserie Lamrani Import Export,True
+model,heldout_0136,date,2026-07-21,2026-07-21,True
+model,heldout_0136,invoice_number,96464,96464,True
+model,heldout_0136,total,552.68,552.68,True
+model + regex,heldout_0136,vendor_name,Menuiserie Lamrani Import Export,Menuiserie Lamrani Import Export,True
+model + regex,heldout_0136,date,2026-07-21,2026-07-21,True
+model + regex,heldout_0136,invoice_number,96464,96464,True
+model + regex,heldout_0136,total,552.68,552.68,True
+model + regex,heldout_0136,currency,,,True
+regex,heldout_0137,vendor_name,Comptoir Chraibi Import Export,Comptoir Chraibi Import Export,True
+regex,heldout_0137,date,2025-12-07,2025-12-07,True
+regex,heldout_0137,invoice_number,FAC-77247,,False
+regex,heldout_0137,total,30591.79,30591.79,True
+regex,heldout_0137,currency,EUR,EUR,True
+model,heldout_0137,vendor_name,Comptoir Chraibi Import Export,Comptoir Chraibi Import Export,True
+model,heldout_0137,date,2025-12-07,2025-12-07,True
+model,heldout_0137,invoice_number,FAC-77247,FAC-77247,True
+model,heldout_0137,total,30591.79,30591.79,True
+model + regex,heldout_0137,vendor_name,Comptoir Chraibi Import Export,Comptoir Chraibi Import Export,True
+model + regex,heldout_0137,date,2025-12-07,2025-12-07,True
+model + regex,heldout_0137,invoice_number,FAC-77247,FAC-77247,True
+model + regex,heldout_0137,total,30591.79,30591.79,True
+model + regex,heldout_0137,currency,EUR,EUR,True
+regex,heldout_0138,vendor_name,Entreprise Saadi,Entreprise Saadi,True
+regex,heldout_0138,date,2024-12-13,2024-12-13,True
+regex,heldout_0138,invoice_number,FAC-62601,,False
+regex,heldout_0138,total,28470.63,28470.63,True
+regex,heldout_0138,currency,MAD,MAD,True
+model,heldout_0138,vendor_name,Entreprise Saadi,Entreprise Saadi,True
+model,heldout_0138,date,2024-12-13,2024-12-13,True
+model,heldout_0138,invoice_number,FAC-62601,FAC-62601,True
+model,heldout_0138,total,28470.63,28470.63,True
+model + regex,heldout_0138,vendor_name,Entreprise Saadi,Entreprise Saadi,True
+model + regex,heldout_0138,date,2024-12-13,2024-12-13,True
+model + regex,heldout_0138,invoice_number,FAC-62601,FAC-62601,True
+model + regex,heldout_0138,total,28470.63,28470.63,True
+model + regex,heldout_0138,currency,MAD,MAD,True
+regex,heldout_0139,vendor_name,Bazar Ouarzazate SARL,Bazar Ouarzazate SARL,True
+regex,heldout_0139,date,2024-06-03,2024-06-03,True
+regex,heldout_0139,invoice_number,10778,,False
+regex,heldout_0139,total,608.36,55175.98,False
+regex,heldout_0139,currency,,,True
+model,heldout_0139,vendor_name,Bazar Ouarzazate SARL,Bazar Ouarzazate SARL,True
+model,heldout_0139,date,2024-06-03,2024-06-03,True
+model,heldout_0139,invoice_number,10778,10778,True
+model,heldout_0139,total,608.36,608.36,True
+model + regex,heldout_0139,vendor_name,Bazar Ouarzazate SARL,Bazar Ouarzazate SARL,True
+model + regex,heldout_0139,date,2024-06-03,2024-06-03,True
+model + regex,heldout_0139,invoice_number,10778,10778,True
+model + regex,heldout_0139,total,608.36,608.36,True
+model + regex,heldout_0139,currency,,,True
+regex,heldout_0140,vendor_name,Maison El Kitab SARL,Maison El Kitab SARL,True
+regex,heldout_0140,date,2026-04-19,2026-04-19,True
+regex,heldout_0140,invoice_number,INV2431,,False
+regex,heldout_0140,total,48022.38,48022.38,True
+regex,heldout_0140,currency,MAD,MAD,True
+model,heldout_0140,vendor_name,Maison El Kitab SARL,Maison El Kitab SARL,True
+model,heldout_0140,date,2026-04-19,2026-04-19,True
+model,heldout_0140,invoice_number,INV2431,INV2431,True
+model,heldout_0140,total,48022.38,48022.38,True
+model + regex,heldout_0140,vendor_name,Maison El Kitab SARL,Maison El Kitab SARL,True
+model + regex,heldout_0140,date,2026-04-19,2026-04-19,True
+model + regex,heldout_0140,invoice_number,INV2431,INV2431,True
+model + regex,heldout_0140,total,48022.38,48022.38,True
+model + regex,heldout_0140,currency,MAD,MAD,True
+regex,heldout_0141,vendor_name,Atelier Andalous SARL,,False
+regex,heldout_0141,date,2025-07-15,2025-07-15,True
+regex,heldout_0141,invoice_number,FA10869,,False
+regex,heldout_0141,total,36222.03,36222.03,True
+regex,heldout_0141,currency,EUR,EUR,True
+model,heldout_0141,vendor_name,Atelier Andalous SARL,Atelier Andalous SARL,True
+model,heldout_0141,date,2025-07-15,2025-07-15,True
+model,heldout_0141,invoice_number,FA10869,FA10869,True
+model,heldout_0141,total,36222.03,36222.03,True
+model + regex,heldout_0141,vendor_name,Atelier Andalous SARL,Atelier Andalous SARL,True
+model + regex,heldout_0141,date,2025-07-15,2025-07-15,True
+model + regex,heldout_0141,invoice_number,FA10869,FA10869,True
+model + regex,heldout_0141,total,36222.03,36222.03,True
+model + regex,heldout_0141,currency,EUR,EUR,True
+regex,heldout_0142,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+regex,heldout_0142,date,2024-06-05,2024-06-05,True
+regex,heldout_0142,invoice_number,31194,,False
+regex,heldout_0142,total,749.11,749.11,True
+regex,heldout_0142,currency,,,True
+model,heldout_0142,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+model,heldout_0142,date,2024-06-05,2024-06-05,True
+model,heldout_0142,invoice_number,31194,31194,True
+model,heldout_0142,total,749.11,749.11,True
+model + regex,heldout_0142,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+model + regex,heldout_0142,date,2024-06-05,2024-06-05,True
+model + regex,heldout_0142,invoice_number,31194,31194,True
+model + regex,heldout_0142,total,749.11,749.11,True
+model + regex,heldout_0142,currency,,,True
+regex,heldout_0143,vendor_name,Les Délices Lamrani,Les Délices Lamrani,True
+regex,heldout_0143,date,2024-03-27,2024-03-27,True
+regex,heldout_0143,invoice_number,2024/80,,False
+regex,heldout_0143,total,27226.39,27226.39,True
+regex,heldout_0143,currency,MAD,MAD,True
+model,heldout_0143,vendor_name,Les Délices Lamrani,Les Délices Lamrani,True
+model,heldout_0143,date,2024-03-27,2024-03-27,True
+model,heldout_0143,invoice_number,2024/80,,False
+model,heldout_0143,total,27226.39,27226.39,True
+model + regex,heldout_0143,vendor_name,Les Délices Lamrani,Les Délices Lamrani,True
+model + regex,heldout_0143,date,2024-03-27,2024-03-27,True
+model + regex,heldout_0143,invoice_number,2024/80,,False
+model + regex,heldout_0143,total,27226.39,27226.39,True
+model + regex,heldout_0143,currency,MAD,MAD,True
+regex,heldout_0144,vendor_name,Les Délices Lamrani,Les Délices Lamrani,True
+regex,heldout_0144,date,2024-11-12,2024-11-12,True
+regex,heldout_0144,invoice_number,FAC-6589,,False
+regex,heldout_0144,total,54821.36,54821.36,True
+regex,heldout_0144,currency,MAD,MAD,True
+model,heldout_0144,vendor_name,Les Délices Lamrani,Les Délices Lamrani,True
+model,heldout_0144,date,2024-11-12,2024-11-12,True
+model,heldout_0144,invoice_number,FAC-6589,FAC-6589,True
+model,heldout_0144,total,54821.36,54821.36,True
+model + regex,heldout_0144,vendor_name,Les Délices Lamrani,Les Délices Lamrani,True
+model + regex,heldout_0144,date,2024-11-12,2024-11-12,True
+model + regex,heldout_0144,invoice_number,FAC-6589,FAC-6589,True
+model + regex,heldout_0144,total,54821.36,54821.36,True
+model + regex,heldout_0144,currency,MAD,MAD,True
+regex,heldout_0145,vendor_name,Atelier Lamrani Import Export,Meknès,False
+regex,heldout_0145,date,2025-10-17,2025-10-17,True
+regex,heldout_0145,invoice_number,67486,,False
+regex,heldout_0145,total,87.60,87.6,True
+regex,heldout_0145,currency,,,True
+model,heldout_0145,vendor_name,Atelier Lamrani Import Export,Atelier Lamrani Import Export,True
+model,heldout_0145,date,2025-10-17,2025-10-17,True
+model,heldout_0145,invoice_number,67486,67486,True
+model,heldout_0145,total,87.60,87.6,True
+model + regex,heldout_0145,vendor_name,Atelier Lamrani Import Export,Atelier Lamrani Import Export,True
+model + regex,heldout_0145,date,2025-10-17,2025-10-17,True
+model + regex,heldout_0145,invoice_number,67486,67486,True
+model + regex,heldout_0145,total,87.60,87.6,True
+model + regex,heldout_0145,currency,,,True
+regex,heldout_0146,vendor_name,Dar Ifrane et Cie,Dar Ifrane et Cie,True
+regex,heldout_0146,date,2026-01-07,2026-01-07,True
+regex,heldout_0146,invoice_number,F-2026-6350,,False
+regex,heldout_0146,total,39855.55,39855.55,True
+regex,heldout_0146,currency,,,True
+model,heldout_0146,vendor_name,Dar Ifrane et Cie,Dar Ifrane et Cie,True
+model,heldout_0146,date,2026-01-07,2026-01-07,True
+model,heldout_0146,invoice_number,F-2026-6350,F-2026-6350,True
+model,heldout_0146,total,39855.55,39855.55,True
+model + regex,heldout_0146,vendor_name,Dar Ifrane et Cie,Dar Ifrane et Cie,True
+model + regex,heldout_0146,date,2026-01-07,2026-01-07,True
+model + regex,heldout_0146,invoice_number,F-2026-6350,F-2026-6350,True
+model + regex,heldout_0146,total,39855.55,39855.55,True
+model + regex,heldout_0146,currency,,,True
+regex,heldout_0147,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+regex,heldout_0147,date,2025-05-21,2025-05-28,False
+regex,heldout_0147,invoice_number,971/25,,False
+regex,heldout_0147,total,12369.47,12369.47,True
+regex,heldout_0147,currency,EUR,EUR,True
+model,heldout_0147,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+model,heldout_0147,date,2025-05-21,2025-05-21,True
+model,heldout_0147,invoice_number,971/25,971/25,True
+model,heldout_0147,total,12369.47,12369.47,True
+model + regex,heldout_0147,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+model + regex,heldout_0147,date,2025-05-21,2025-05-21,True
+model + regex,heldout_0147,invoice_number,971/25,971/25,True
+model + regex,heldout_0147,total,12369.47,12369.47,True
+model + regex,heldout_0147,currency,EUR,EUR,True
+regex,heldout_0148,vendor_name,Atelier Saadi,Tétouan,False
+regex,heldout_0148,date,2026-02-13,2026-02-13,True
+regex,heldout_0148,invoice_number,13004,,False
+regex,heldout_0148,total,122.84,55122.84,False
+regex,heldout_0148,currency,,,True
+model,heldout_0148,vendor_name,Atelier Saadi,Atelier Saadi,True
+model,heldout_0148,date,2026-02-13,2026-02-13,True
+model,heldout_0148,invoice_number,13004,13004,True
+model,heldout_0148,total,122.84,122.84,True
+model + regex,heldout_0148,vendor_name,Atelier Saadi,Atelier Saadi,True
+model + regex,heldout_0148,date,2026-02-13,2026-02-13,True
+model + regex,heldout_0148,invoice_number,13004,13004,True
+model + regex,heldout_0148,total,122.84,122.84,True
+model + regex,heldout_0148,currency,,,True
+regex,heldout_0149,vendor_name,Comptoir Chraibi et Cie,Comptoir Chraibi et Cie,True
+regex,heldout_0149,date,2026-08-10,2026-08-10,True
+regex,heldout_0149,invoice_number,FA86483,,False
+regex,heldout_0149,total,55202.57,55202.57,True
+regex,heldout_0149,currency,,,True
+model,heldout_0149,vendor_name,Comptoir Chraibi et Cie,Comptoir Chraibi et Cie,True
+model,heldout_0149,date,2026-08-10,2026-08-10,True
+model,heldout_0149,invoice_number,FA86483,FA86483,True
+model,heldout_0149,total,55202.57,55202.57,True
+model + regex,heldout_0149,vendor_name,Comptoir Chraibi et Cie,Comptoir Chraibi et Cie,True
+model + regex,heldout_0149,date,2026-08-10,2026-08-10,True
+model + regex,heldout_0149,invoice_number,FA86483,FA86483,True
+model + regex,heldout_0149,total,55202.57,55202.57,True
+model + regex,heldout_0149,currency,,,True
+regex,heldout_0150,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+regex,heldout_0150,date,2025-07-06,2025-07-06,True
+regex,heldout_0150,invoice_number,F-2025-6161,,False
+regex,heldout_0150,total,22620.63,22620.63,True
+regex,heldout_0150,currency,MAD,MAD,True
+model,heldout_0150,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+model,heldout_0150,date,2025-07-06,2025-07-06,True
+model,heldout_0150,invoice_number,F-2025-6161,F-2025-6161,True
+model,heldout_0150,total,22620.63,22620.63,True
+model + regex,heldout_0150,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+model + regex,heldout_0150,date,2025-07-06,2025-07-06,True
+model + regex,heldout_0150,invoice_number,F-2025-6161,F-2025-6161,True
+model + regex,heldout_0150,total,22620.63,22620.63,True
+model + regex,heldout_0150,currency,MAD,MAD,True
+regex,heldout_0151,vendor_name,Salon Nour SARL,Salon Nour SARL,True
+regex,heldout_0151,date,2025-02-05,2025-02-05,True
+regex,heldout_0151,invoice_number,FA28069,,False
+regex,heldout_0151,total,42653.05,42653.05,True
+regex,heldout_0151,currency,EUR,EUR,True
+model,heldout_0151,vendor_name,Salon Nour SARL,Salon Nour SARL,True
+model,heldout_0151,date,2025-02-05,2025-02-05,True
+model,heldout_0151,invoice_number,FA28069,FA28069,True
+model,heldout_0151,total,42653.05,42653.05,True
+model + regex,heldout_0151,vendor_name,Salon Nour SARL,Salon Nour SARL,True
+model + regex,heldout_0151,date,2025-02-05,2025-02-05,True
+model + regex,heldout_0151,invoice_number,FA28069,FA28069,True
+model + regex,heldout_0151,total,42653.05,42653.05,True
+model + regex,heldout_0151,currency,EUR,EUR,True
+regex,heldout_0152,vendor_name,Maison Kenza Import Export,Maison Kenza Import Export,True
+regex,heldout_0152,date,2025-04-09,2025-04-09,True
+regex,heldout_0152,invoice_number,FAC-7608,,False
+regex,heldout_0152,total,13986.61,13986.61,True
+regex,heldout_0152,currency,EUR,EUR,True
+model,heldout_0152,vendor_name,Maison Kenza Import Export,Maison Kenza Import Export,True
+model,heldout_0152,date,2025-04-09,2025-04-09,True
+model,heldout_0152,invoice_number,FAC-7608,FAC-7608,True
+model,heldout_0152,total,13986.61,13986.61,True
+model + regex,heldout_0152,vendor_name,Maison Kenza Import Export,Maison Kenza Import Export,True
+model + regex,heldout_0152,date,2025-04-09,2025-04-09,True
+model + regex,heldout_0152,invoice_number,FAC-7608,FAC-7608,True
+model + regex,heldout_0152,total,13986.61,13986.61,True
+model + regex,heldout_0152,currency,EUR,EUR,True
+regex,heldout_0153,vendor_name,Entreprise Lamrani Import Export,Entreprise Lamrani Import Export,True
+regex,heldout_0153,date,2024-05-28,2024-05-28,True
+regex,heldout_0153,invoice_number,44886,,False
+regex,heldout_0153,total,312.89,55163.6,False
+regex,heldout_0153,currency,,,True
+model,heldout_0153,vendor_name,Entreprise Lamrani Import Export,Entreprise Lamrani Import Export,True
+model,heldout_0153,date,2024-05-28,2024-05-28,True
+model,heldout_0153,invoice_number,44886,44886,True
+model,heldout_0153,total,312.89,312.89,True
+model + regex,heldout_0153,vendor_name,Entreprise Lamrani Import Export,Entreprise Lamrani Import Export,True
+model + regex,heldout_0153,date,2024-05-28,2024-05-28,True
+model + regex,heldout_0153,invoice_number,44886,44886,True
+model + regex,heldout_0153,total,312.89,312.89,True
+model + regex,heldout_0153,currency,,,True
+regex,heldout_0154,vendor_name,Salon El Kitab,Salon El Kitab,True
+regex,heldout_0154,date,2024-01-07,2024-01-22,False
+regex,heldout_0154,invoice_number,2024/508,,False
+regex,heldout_0154,total,37769.50,37769.5,True
+regex,heldout_0154,currency,MAD,MAD,True
+model,heldout_0154,vendor_name,Salon El Kitab,Salon El Kitab,True
+model,heldout_0154,date,2024-01-07,2024-01-07,True
+model,heldout_0154,invoice_number,2024/508,2024/508,True
+model,heldout_0154,total,37769.50,37769.5,True
+model + regex,heldout_0154,vendor_name,Salon El Kitab,Salon El Kitab,True
+model + regex,heldout_0154,date,2024-01-07,2024-01-07,True
+model + regex,heldout_0154,invoice_number,2024/508,2024/508,True
+model + regex,heldout_0154,total,37769.50,37769.5,True
+model + regex,heldout_0154,currency,MAD,MAD,True
+regex,heldout_0155,vendor_name,Comptoir Lamrani SARL,Comptoir Lamrani SARL,True
+regex,heldout_0155,date,2026-04-07,2026-04-07,True
+regex,heldout_0155,invoice_number,F-2026-0702,,False
+regex,heldout_0155,total,42340.58,42340.58,True
+regex,heldout_0155,currency,MAD,MAD,True
+model,heldout_0155,vendor_name,Comptoir Lamrani SARL,Comptoir Lamrani SARL,True
+model,heldout_0155,date,2026-04-07,2026-04-07,True
+model,heldout_0155,invoice_number,F-2026-0702,F-2026-0702,True
+model,heldout_0155,total,42340.58,42340.58,True
+model + regex,heldout_0155,vendor_name,Comptoir Lamrani SARL,Comptoir Lamrani SARL,True
+model + regex,heldout_0155,date,2026-04-07,2026-04-07,True
+model + regex,heldout_0155,invoice_number,F-2026-0702,F-2026-0702,True
+model + regex,heldout_0155,total,42340.58,42340.58,True
+model + regex,heldout_0155,currency,MAD,MAD,True
+regex,heldout_0156,vendor_name,Menuiserie Nour,Menuiserie Nour,True
+regex,heldout_0156,date,2026-10-06,2026-10-06,True
+regex,heldout_0156,invoice_number,526/26,,False
+regex,heldout_0156,total,54054.90,54054.9,True
+regex,heldout_0156,currency,MAD,MAD,True
+model,heldout_0156,vendor_name,Menuiserie Nour,Menuiserie Nour,True
+model,heldout_0156,date,2026-10-06,2026-10-06,True
+model,heldout_0156,invoice_number,526/26,526/26,True
+model,heldout_0156,total,54054.90,54054.9,True
+model + regex,heldout_0156,vendor_name,Menuiserie Nour,Menuiserie Nour,True
+model + regex,heldout_0156,date,2026-10-06,2026-10-06,True
+model + regex,heldout_0156,invoice_number,526/26,526/26,True
+model + regex,heldout_0156,total,54054.90,54054.9,True
+model + regex,heldout_0156,currency,MAD,MAD,True
+regex,heldout_0157,vendor_name,Studio d'Anfa Import Export,Studio d'Anfa Import Export,True
+regex,heldout_0157,date,2026-10-06,2026-10-06,True
+regex,heldout_0157,invoice_number,2026/185,,False
+regex,heldout_0157,total,64408.30,64408.3,True
+regex,heldout_0157,currency,,,True
+model,heldout_0157,vendor_name,Studio d'Anfa Import Export,Studio d'Anfa Import Export,True
+model,heldout_0157,date,2026-10-06,2026-10-06,True
+model,heldout_0157,invoice_number,2026/185,2026/185,True
+model,heldout_0157,total,64408.30,64408.3,True
+model + regex,heldout_0157,vendor_name,Studio d'Anfa Import Export,Studio d'Anfa Import Export,True
+model + regex,heldout_0157,date,2026-10-06,2026-10-06,True
+model + regex,heldout_0157,invoice_number,2026/185,2026/185,True
+model + regex,heldout_0157,total,64408.30,64408.3,True
+model + regex,heldout_0157,currency,,,True
+regex,heldout_0158,vendor_name,Entreprise d'Anfa,Entreprise d'Anfa,True
+regex,heldout_0158,date,2024-01-09,2024-01-09,True
+regex,heldout_0158,invoice_number,F-2024-4881,,False
+regex,heldout_0158,total,50248.49,50248.49,True
+regex,heldout_0158,currency,EUR,EUR,True
+model,heldout_0158,vendor_name,Entreprise d'Anfa,Entreprise d'Anfa,True
+model,heldout_0158,date,2024-01-09,2024-01-09,True
+model,heldout_0158,invoice_number,F-2024-4881,F-2024-4881,True
+model,heldout_0158,total,50248.49,50248.49,True
+model + regex,heldout_0158,vendor_name,Entreprise d'Anfa,Entreprise d'Anfa,True
+model + regex,heldout_0158,date,2024-01-09,2024-01-09,True
+model + regex,heldout_0158,invoice_number,F-2024-4881,F-2024-4881,True
+model + regex,heldout_0158,total,50248.49,50248.49,True
+model + regex,heldout_0158,currency,EUR,EUR,True
+regex,heldout_0159,vendor_name,Salon Andalous,Salon Andalous,True
+regex,heldout_0159,date,2024-09-22,2024-09-22,True
+regex,heldout_0159,invoice_number,FA12975,,False
+regex,heldout_0159,total,16072.52,16072.52,True
+regex,heldout_0159,currency,,,True
+model,heldout_0159,vendor_name,Salon Andalous,Salon Andalous,True
+model,heldout_0159,date,2024-09-22,2024-09-22,True
+model,heldout_0159,invoice_number,FA12975,FA12975,True
+model,heldout_0159,total,16072.52,16072.52,True
+model + regex,heldout_0159,vendor_name,Salon Andalous,Salon Andalous,True
+model + regex,heldout_0159,date,2024-09-22,2024-09-22,True
+model + regex,heldout_0159,invoice_number,FA12975,FA12975,True
+model + regex,heldout_0159,total,16072.52,16072.52,True
+model + regex,heldout_0159,currency,,,True
+regex,heldout_0160,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+regex,heldout_0160,date,2026-12-18,2026-12-18,True
+regex,heldout_0160,invoice_number,INV8294,,False
+regex,heldout_0160,total,16563.75,16563.75,True
+regex,heldout_0160,currency,MAD,MAD,True
+model,heldout_0160,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+model,heldout_0160,date,2026-12-18,2026-12-18,True
+model,heldout_0160,invoice_number,INV8294,INV8294,True
+model,heldout_0160,total,16563.75,16563.75,True
+model + regex,heldout_0160,vendor_name,Les Délices Ifrane,Les Délices Ifrane,True
+model + regex,heldout_0160,date,2026-12-18,2026-12-18,True
+model + regex,heldout_0160,invoice_number,INV8294,INV8294,True
+model + regex,heldout_0160,total,16563.75,16563.75,True
+model + regex,heldout_0160,currency,MAD,MAD,True
+regex,heldout_0161,vendor_name,Bazar Ifrane,Bazar Ifrane,True
+regex,heldout_0161,date,2025-10-23,2025-10-23,True
+regex,heldout_0161,invoice_number,FA37148,,False
+regex,heldout_0161,total,73675.70,73675.7,True
+regex,heldout_0161,currency,MAD,MAD,True
+model,heldout_0161,vendor_name,Bazar Ifrane,Bazar Ifrane,True
+model,heldout_0161,date,2025-10-23,2025-10-23,True
+model,heldout_0161,invoice_number,FA37148,FA37148,True
+model,heldout_0161,total,73675.70,73675.7,True
+model + regex,heldout_0161,vendor_name,Bazar Ifrane,Bazar Ifrane,True
+model + regex,heldout_0161,date,2025-10-23,2025-10-23,True
+model + regex,heldout_0161,invoice_number,FA37148,FA37148,True
+model + regex,heldout_0161,total,73675.70,73675.7,True
+model + regex,heldout_0161,currency,MAD,MAD,True
+regex,heldout_0162,vendor_name,Atelier Lamrani,,False
+regex,heldout_0162,date,2026-05-28,2026-05-28,True
+regex,heldout_0162,invoice_number,FA29590,,False
+regex,heldout_0162,total,16415.71,16415.71,True
+regex,heldout_0162,currency,,,True
+model,heldout_0162,vendor_name,Atelier Lamrani,Atelier Lamrani,True
+model,heldout_0162,date,2026-05-28,2026-05-28,True
+model,heldout_0162,invoice_number,FA29590,FA29590,True
+model,heldout_0162,total,16415.71,16415.71,True
+model + regex,heldout_0162,vendor_name,Atelier Lamrani,Atelier Lamrani,True
+model + regex,heldout_0162,date,2026-05-28,2026-05-28,True
+model + regex,heldout_0162,invoice_number,FA29590,FA29590,True
+model + regex,heldout_0162,total,16415.71,16415.71,True
+model + regex,heldout_0162,currency,,,True
+regex,heldout_0163,vendor_name,Entreprise d'Anfa et Cie,Entreprise d'Anfa et Cie,True
+regex,heldout_0163,date,2026-12-14,2026-12-14,True
+regex,heldout_0163,invoice_number,INV6560,,False
+regex,heldout_0163,total,17968.80,17968.8,True
+regex,heldout_0163,currency,EUR,EUR,True
+model,heldout_0163,vendor_name,Entreprise d'Anfa et Cie,Entreprise d'Anfa et Cie,True
+model,heldout_0163,date,2026-12-14,2026-12-14,True
+model,heldout_0163,invoice_number,INV6560,INV6560,True
+model,heldout_0163,total,17968.80,17968.8,True
+model + regex,heldout_0163,vendor_name,Entreprise d'Anfa et Cie,Entreprise d'Anfa et Cie,True
+model + regex,heldout_0163,date,2026-12-14,2026-12-14,True
+model + regex,heldout_0163,invoice_number,INV6560,INV6560,True
+model + regex,heldout_0163,total,17968.80,17968.8,True
+model + regex,heldout_0163,currency,EUR,EUR,True
+regex,heldout_0164,vendor_name,Menuiserie Saadi,Menuiserie Saadi,True
+regex,heldout_0164,date,2026-07-09,2026-07-09,True
+regex,heldout_0164,invoice_number,FA99969,,False
+regex,heldout_0164,total,12577.40,12577.4,True
+regex,heldout_0164,currency,EUR,EUR,True
+model,heldout_0164,vendor_name,Menuiserie Saadi,Menuiserie Saadi,True
+model,heldout_0164,date,2026-07-09,2026-07-09,True
+model,heldout_0164,invoice_number,FA99969,FA99969,True
+model,heldout_0164,total,12577.40,12577.4,True
+model + regex,heldout_0164,vendor_name,Menuiserie Saadi,Menuiserie Saadi,True
+model + regex,heldout_0164,date,2026-07-09,2026-07-09,True
+model + regex,heldout_0164,invoice_number,FA99969,FA99969,True
+model + regex,heldout_0164,total,12577.40,12577.4,True
+model + regex,heldout_0164,currency,EUR,EUR,True
+regex,heldout_0165,vendor_name,Comptoir Andalous,Comptoir Andalous,True
+regex,heldout_0165,date,2024-07-13,2024-07-13,True
+regex,heldout_0165,invoice_number,2024/584,,False
+regex,heldout_0165,total,96130.17,96130.17,True
+regex,heldout_0165,currency,,,True
+model,heldout_0165,vendor_name,Comptoir Andalous,Comptoir Andalous,True
+model,heldout_0165,date,2024-07-13,2024-07-13,True
+model,heldout_0165,invoice_number,2024/584,2024/584,True
+model,heldout_0165,total,96130.17,96130.17,True
+model + regex,heldout_0165,vendor_name,Comptoir Andalous,Comptoir Andalous,True
+model + regex,heldout_0165,date,2024-07-13,2024-07-13,True
+model + regex,heldout_0165,invoice_number,2024/584,2024/584,True
+model + regex,heldout_0165,total,96130.17,96130.17,True
+model + regex,heldout_0165,currency,,,True
+regex,heldout_0166,vendor_name,Bazar Yasmine SARL,Bazar Yasmine SARL,True
+regex,heldout_0166,date,2026-03-03,2026-03-03,True
+regex,heldout_0166,invoice_number,2026/568,,False
+regex,heldout_0166,total,12723.74,12723.74,True
+regex,heldout_0166,currency,EUR,EUR,True
+model,heldout_0166,vendor_name,Bazar Yasmine SARL,Bazar Yasmine SARL,True
+model,heldout_0166,date,2026-03-03,2026-03-03,True
+model,heldout_0166,invoice_number,2026/568,2026/568,True
+model,heldout_0166,total,12723.74,12723.74,True
+model + regex,heldout_0166,vendor_name,Bazar Yasmine SARL,Bazar Yasmine SARL,True
+model + regex,heldout_0166,date,2026-03-03,2026-03-03,True
+model + regex,heldout_0166,invoice_number,2026/568,2026/568,True
+model + regex,heldout_0166,total,12723.74,12723.74,True
+model + regex,heldout_0166,currency,EUR,EUR,True
+regex,heldout_0167,vendor_name,Comptoir El Kitab et Cie,Comptoir El Kitab et Cie,True
+regex,heldout_0167,date,2026-10-24,2026-10-24,True
+regex,heldout_0167,invoice_number,2026/873,,False
+regex,heldout_0167,total,82499.14,82499.14,True
+regex,heldout_0167,currency,EUR,EUR,True
+model,heldout_0167,vendor_name,Comptoir El Kitab et Cie,Comptoir El Kitab et Cie,True
+model,heldout_0167,date,2026-10-24,2026-10-24,True
+model,heldout_0167,invoice_number,2026/873,2026/873,True
+model,heldout_0167,total,82499.14,82499.14,True
+model + regex,heldout_0167,vendor_name,Comptoir El Kitab et Cie,Comptoir El Kitab et Cie,True
+model + regex,heldout_0167,date,2026-10-24,2026-10-24,True
+model + regex,heldout_0167,invoice_number,2026/873,2026/873,True
+model + regex,heldout_0167,total,82499.14,82499.14,True
+model + regex,heldout_0167,currency,EUR,EUR,True
+regex,heldout_0168,vendor_name,Comptoir Ifrane,Comptoir Ifrane,True
+regex,heldout_0168,date,2025-02-19,2025-02-19,True
+regex,heldout_0168,invoice_number,FA68726,,False
+regex,heldout_0168,total,48236.99,48236.99,True
+regex,heldout_0168,currency,EUR,EUR,True
+model,heldout_0168,vendor_name,Comptoir Ifrane,Comptoir Ifrane,True
+model,heldout_0168,date,2025-02-19,2025-02-19,True
+model,heldout_0168,invoice_number,FA68726,FA68726,True
+model,heldout_0168,total,48236.99,48236.99,True
+model + regex,heldout_0168,vendor_name,Comptoir Ifrane,Comptoir Ifrane,True
+model + regex,heldout_0168,date,2025-02-19,2025-02-19,True
+model + regex,heldout_0168,invoice_number,FA68726,FA68726,True
+model + regex,heldout_0168,total,48236.99,48236.99,True
+model + regex,heldout_0168,currency,EUR,EUR,True
+regex,heldout_0169,vendor_name,Menuiserie Nour,Menuiserie Nour,True
+regex,heldout_0169,date,2026-10-03,2026-10-03,True
+regex,heldout_0169,invoice_number,112/26,,False
+regex,heldout_0169,total,48501.78,48501.78,True
+regex,heldout_0169,currency,EUR,EUR,True
+model,heldout_0169,vendor_name,Menuiserie Nour,Menuiserie Nour,True
+model,heldout_0169,date,2026-10-03,2026-10-03,True
+model,heldout_0169,invoice_number,112/26,,False
+model,heldout_0169,total,48501.78,48501.78,True
+model + regex,heldout_0169,vendor_name,Menuiserie Nour,Menuiserie Nour,True
+model + regex,heldout_0169,date,2026-10-03,2026-10-03,True
+model + regex,heldout_0169,invoice_number,112/26,,False
+model + regex,heldout_0169,total,48501.78,48501.78,True
+model + regex,heldout_0169,currency,EUR,EUR,True
+regex,heldout_0170,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+regex,heldout_0170,date,2026-10-07,2026-10-07,True
+regex,heldout_0170,invoice_number,FA10481,,False
+regex,heldout_0170,total,41822.92,41822.92,True
+regex,heldout_0170,currency,,,True
+model,heldout_0170,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+model,heldout_0170,date,2026-10-07,2026-10-07,True
+model,heldout_0170,invoice_number,FA10481,FA10481,True
+model,heldout_0170,total,41822.92,41822.92,True
+model + regex,heldout_0170,vendor_name,Droguerie Saadi,Droguerie Saadi,True
+model + regex,heldout_0170,date,2026-10-07,2026-10-07,True
+model + regex,heldout_0170,invoice_number,FA10481,FA10481,True
+model + regex,heldout_0170,total,41822.92,41822.92,True
+model + regex,heldout_0170,currency,,,True
+regex,heldout_0171,vendor_name,Dar Ifrane Import Export,Dar Ifrane Import Export,True
+regex,heldout_0171,date,2026-11-14,2026-11-14,True
+regex,heldout_0171,invoice_number,FA43073,,False
+regex,heldout_0171,total,90741.82,90741.82,True
+regex,heldout_0171,currency,MAD,MAD,True
+model,heldout_0171,vendor_name,Dar Ifrane Import Export,Dar Ifrane Import Export,True
+model,heldout_0171,date,2026-11-14,2026-11-14,True
+model,heldout_0171,invoice_number,FA43073,FA43073,True
+model,heldout_0171,total,90741.82,90741.82,True
+model + regex,heldout_0171,vendor_name,Dar Ifrane Import Export,Dar Ifrane Import Export,True
+model + regex,heldout_0171,date,2026-11-14,2026-11-14,True
+model + regex,heldout_0171,invoice_number,FA43073,FA43073,True
+model + regex,heldout_0171,total,90741.82,90741.82,True
+model + regex,heldout_0171,currency,MAD,MAD,True
+regex,heldout_0172,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+regex,heldout_0172,date,2024-09-15,2024-09-15,True
+regex,heldout_0172,invoice_number,2024/205,,False
+regex,heldout_0172,total,91796.79,91796.79,True
+regex,heldout_0172,currency,EUR,EUR,True
+model,heldout_0172,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+model,heldout_0172,date,2024-09-15,2024-09-15,True
+model,heldout_0172,invoice_number,2024/205,2024/205,True
+model,heldout_0172,total,91796.79,91796.79,True
+model + regex,heldout_0172,vendor_name,Les Délices Saadi SARL,Les Délices Saadi SARL,True
+model + regex,heldout_0172,date,2024-09-15,2024-09-15,True
+model + regex,heldout_0172,invoice_number,2024/205,2024/205,True
+model + regex,heldout_0172,total,91796.79,91796.79,True
+model + regex,heldout_0172,currency,EUR,EUR,True
+regex,heldout_0173,vendor_name,Les Délices El Kitab,Les Délices El Kitab,True
+regex,heldout_0173,date,2024-03-27,2024-03-27,True
+regex,heldout_0173,invoice_number,INV8465,,False
+regex,heldout_0173,total,107058.64,107058.64,True
+regex,heldout_0173,currency,MAD,MAD,True
+model,heldout_0173,vendor_name,Les Délices El Kitab,Les Délices El Kitab,True
+model,heldout_0173,date,2024-03-27,2024-03-27,True
+model,heldout_0173,invoice_number,INV8465,INV8465,True
+model,heldout_0173,total,107058.64,107058.64,True
+model + regex,heldout_0173,vendor_name,Les Délices El Kitab,Les Délices El Kitab,True
+model + regex,heldout_0173,date,2024-03-27,2024-03-27,True
+model + regex,heldout_0173,invoice_number,INV8465,INV8465,True
+model + regex,heldout_0173,total,107058.64,107058.64,True
+model + regex,heldout_0173,currency,MAD,MAD,True
+regex,heldout_0174,vendor_name,Droguerie Kenza Import Export,Droguerie Kenza Import Export,True
+regex,heldout_0174,date,2025-12-11,2025-12-11,True
+regex,heldout_0174,invoice_number,95350,,False
+regex,heldout_0174,total,110.44,110.44,True
+regex,heldout_0174,currency,,,True
+model,heldout_0174,vendor_name,Droguerie Kenza Import Export,Droguerie Kenza Import Export,True
+model,heldout_0174,date,2025-12-11,2025-12-11,True
+model,heldout_0174,invoice_number,95350,95350,True
+model,heldout_0174,total,110.44,110.44,True
+model + regex,heldout_0174,vendor_name,Droguerie Kenza Import Export,Droguerie Kenza Import Export,True
+model + regex,heldout_0174,date,2025-12-11,2025-12-11,True
+model + regex,heldout_0174,invoice_number,95350,95350,True
+model + regex,heldout_0174,total,110.44,110.44,True
+model + regex,heldout_0174,currency,,,True
+regex,heldout_0175,vendor_name,Entreprise Lamrani Import Export,Entreprise Lamrani Import Export,True
+regex,heldout_0175,date,2025-12-25,2025-12-25,True
+regex,heldout_0175,invoice_number,2025/776,,False
+regex,heldout_0175,total,19533.99,19533.99,True
+regex,heldout_0175,currency,MAD,MAD,True
+model,heldout_0175,vendor_name,Entreprise Lamrani Import Export,Entreprise Lamrani Import Export,True
+model,heldout_0175,date,2025-12-25,2025-12-25,True
+model,heldout_0175,invoice_number,2025/776,2025/776,True
+model,heldout_0175,total,19533.99,19533.99,True
+model + regex,heldout_0175,vendor_name,Entreprise Lamrani Import Export,Entreprise Lamrani Import Export,True
+model + regex,heldout_0175,date,2025-12-25,2025-12-25,True
+model + regex,heldout_0175,invoice_number,2025/776,2025/776,True
+model + regex,heldout_0175,total,19533.99,19533.99,True
+model + regex,heldout_0175,currency,MAD,MAD,True
+regex,heldout_0176,vendor_name,Maison Lamrani Import Export,Maison Lamrani Import Export,True
+regex,heldout_0176,date,2026-07-25,2026-07-28,False
+regex,heldout_0176,invoice_number,2026/37,,False
+regex,heldout_0176,total,45528.13,45528.13,True
+regex,heldout_0176,currency,MAD,MAD,True
+model,heldout_0176,vendor_name,Maison Lamrani Import Export,Maison Lamrani Import Export,True
+model,heldout_0176,date,2026-07-25,2026-07-25,True
+model,heldout_0176,invoice_number,2026/37,2026/37,True
+model,heldout_0176,total,45528.13,45528.13,True
+model + regex,heldout_0176,vendor_name,Maison Lamrani Import Export,Maison Lamrani Import Export,True
+model + regex,heldout_0176,date,2026-07-25,2026-07-25,True
+model + regex,heldout_0176,invoice_number,2026/37,2026/37,True
+model + regex,heldout_0176,total,45528.13,45528.13,True
+model + regex,heldout_0176,currency,MAD,MAD,True
+regex,heldout_0177,vendor_name,Dar El Kitab Import Export,Ste Ouarzazate Services FAC-83754 04/09/25,False
+regex,heldout_0177,date,2025-09-04,2025-09-04,True
+regex,heldout_0177,invoice_number,FAC-83754,,False
+regex,heldout_0177,total,66093.53,66093.53,True
+regex,heldout_0177,currency,MAD,MAD,True
+model,heldout_0177,vendor_name,Dar El Kitab Import Export,Dar El Kitab Import Export,True
+model,heldout_0177,date,2025-09-04,2025-09-04,True
+model,heldout_0177,invoice_number,FAC-83754,FAC-83754,True
+model,heldout_0177,total,66093.53,66093.53,True
+model + regex,heldout_0177,vendor_name,Dar El Kitab Import Export,Dar El Kitab Import Export,True
+model + regex,heldout_0177,date,2025-09-04,2025-09-04,True
+model + regex,heldout_0177,invoice_number,FAC-83754,FAC-83754,True
+model + regex,heldout_0177,total,66093.53,66093.53,True
+model + regex,heldout_0177,currency,MAD,MAD,True
+regex,heldout_0178,vendor_name,Droguerie d'Anfa SARL,Droguerie d'Anfa SARL,True
+regex,heldout_0178,date,2024-09-05,2024-09-05,True
+regex,heldout_0178,invoice_number,F-2024-0840,,False
+regex,heldout_0178,total,68699.59,68699.59,True
+regex,heldout_0178,currency,MAD,MAD,True
+model,heldout_0178,vendor_name,Droguerie d'Anfa SARL,Droguerie d'Anfa SARL,True
+model,heldout_0178,date,2024-09-05,2024-09-05,True
+model,heldout_0178,invoice_number,F-2024-0840,F-2024-0840,True
+model,heldout_0178,total,68699.59,68699.59,True
+model + regex,heldout_0178,vendor_name,Droguerie d'Anfa SARL,Droguerie d'Anfa SARL,True
+model + regex,heldout_0178,date,2024-09-05,2024-09-05,True
+model + regex,heldout_0178,invoice_number,F-2024-0840,F-2024-0840,True
+model + regex,heldout_0178,total,68699.59,68699.59,True
+model + regex,heldout_0178,currency,MAD,MAD,True
+regex,heldout_0179,vendor_name,Bazar Saadi,Bazar Saadi,True
+regex,heldout_0179,date,2026-03-03,2026-03-03,True
+regex,heldout_0179,invoice_number,F-2026-3331,,False
+regex,heldout_0179,total,37263.00,37263.0,True
+regex,heldout_0179,currency,MAD,MAD,True
+model,heldout_0179,vendor_name,Bazar Saadi,Bazar Saadi,True
+model,heldout_0179,date,2026-03-03,2026-03-03,True
+model,heldout_0179,invoice_number,F-2026-3331,F-2026-3331,True
+model,heldout_0179,total,37263.00,37263.0,True
+model + regex,heldout_0179,vendor_name,Bazar Saadi,Bazar Saadi,True
+model + regex,heldout_0179,date,2026-03-03,2026-03-03,True
+model + regex,heldout_0179,invoice_number,F-2026-3331,F-2026-3331,True
+model + regex,heldout_0179,total,37263.00,37263.0,True
+model + regex,heldout_0179,currency,MAD,MAD,True
+regex,heldout_0180,vendor_name,Droguerie d'Anfa,Droguerie d'Anfa,True
+regex,heldout_0180,date,2024-03-28,2024-03-28,True
+regex,heldout_0180,invoice_number,FAC-42091,,False
+regex,heldout_0180,total,62906.23,62906.23,True
+regex,heldout_0180,currency,EUR,EUR,True
+model,heldout_0180,vendor_name,Droguerie d'Anfa,Droguerie d'Anfa,True
+model,heldout_0180,date,2024-03-28,2024-03-28,True
+model,heldout_0180,invoice_number,FAC-42091,FAC-42091,True
+model,heldout_0180,total,62906.23,62906.23,True
+model + regex,heldout_0180,vendor_name,Droguerie d'Anfa,Droguerie d'Anfa,True
+model + regex,heldout_0180,date,2024-03-28,2024-03-28,True
+model + regex,heldout_0180,invoice_number,FAC-42091,FAC-42091,True
+model + regex,heldout_0180,total,62906.23,62906.23,True
+model + regex,heldout_0180,currency,EUR,EUR,True
+regex,heldout_0181,vendor_name,Droguerie Saadi Import Export,Droguerie Saadi Import Export,True
+regex,heldout_0181,date,2026-07-13,2026-07-13,True
+regex,heldout_0181,invoice_number,75310,,False
+regex,heldout_0181,total,47.13,47.13,True
+regex,heldout_0181,currency,,,True
+model,heldout_0181,vendor_name,Droguerie Saadi Import Export,Droguerie Saadi Import Export,True
+model,heldout_0181,date,2026-07-13,2026-07-13,True
+model,heldout_0181,invoice_number,75310,75310,True
+model,heldout_0181,total,47.13,47.13,True
+model + regex,heldout_0181,vendor_name,Droguerie Saadi Import Export,Droguerie Saadi Import Export,True
+model + regex,heldout_0181,date,2026-07-13,2026-07-13,True
+model + regex,heldout_0181,invoice_number,75310,75310,True
+model + regex,heldout_0181,total,47.13,47.13,True
+model + regex,heldout_0181,currency,,,True
+regex,heldout_0182,vendor_name,Dar Andalous,Dar Andalous,True
+regex,heldout_0182,date,2026-05-23,2026-05-28,False
+regex,heldout_0182,invoice_number,FAC-42585,,False
+regex,heldout_0182,total,79552.73,79552.73,True
+regex,heldout_0182,currency,EUR,EUR,True
+model,heldout_0182,vendor_name,Dar Andalous,Dar Andalous,True
+model,heldout_0182,date,2026-05-23,2026-05-23,True
+model,heldout_0182,invoice_number,FAC-42585,FAC-42585,True
+model,heldout_0182,total,79552.73,79552.73,True
+model + regex,heldout_0182,vendor_name,Dar Andalous,Dar Andalous,True
+model + regex,heldout_0182,date,2026-05-23,2026-05-23,True
+model + regex,heldout_0182,invoice_number,FAC-42585,FAC-42585,True
+model + regex,heldout_0182,total,79552.73,79552.73,True
+model + regex,heldout_0182,currency,EUR,EUR,True
+regex,heldout_0183,vendor_name,Dar Kenza et Cie,Dar Kenza et Cie,True
+regex,heldout_0183,date,2026-02-21,2026-02-21,True
+regex,heldout_0183,invoice_number,2026/188,,False
+regex,heldout_0183,total,16474.31,16474.31,True
+regex,heldout_0183,currency,MAD,MAD,True
+model,heldout_0183,vendor_name,Dar Kenza et Cie,Dar Kenza et Cie,True
+model,heldout_0183,date,2026-02-21,2026-02-21,True
+model,heldout_0183,invoice_number,2026/188,2026/188,True
+model,heldout_0183,total,16474.31,16474.31,True
+model + regex,heldout_0183,vendor_name,Dar Kenza et Cie,Dar Kenza et Cie,True
+model + regex,heldout_0183,date,2026-02-21,2026-02-21,True
+model + regex,heldout_0183,invoice_number,2026/188,2026/188,True
+model + regex,heldout_0183,total,16474.31,16474.31,True
+model + regex,heldout_0183,currency,MAD,MAD,True
+regex,heldout_0184,vendor_name,Comptoir Saadi et Cie,Comptoir Saadi et Cie,True
+regex,heldout_0184,date,2024-08-08,2024-08-08,True
+regex,heldout_0184,invoice_number,77469,,False
+regex,heldout_0184,total,416.73,416.73,True
+regex,heldout_0184,currency,,,True
+model,heldout_0184,vendor_name,Comptoir Saadi et Cie,Comptoir Saadi et Cie,True
+model,heldout_0184,date,2024-08-08,2024-08-08,True
+model,heldout_0184,invoice_number,77469,77469,True
+model,heldout_0184,total,416.73,416.73,True
+model + regex,heldout_0184,vendor_name,Comptoir Saadi et Cie,Comptoir Saadi et Cie,True
+model + regex,heldout_0184,date,2024-08-08,2024-08-08,True
+model + regex,heldout_0184,invoice_number,77469,77469,True
+model + regex,heldout_0184,total,416.73,416.73,True
+model + regex,heldout_0184,currency,,,True
+regex,heldout_0185,vendor_name,Studio d'Anfa SARL,Studio d'Anfa SARL,True
+regex,heldout_0185,date,2025-07-05,2025-07-05,True
+regex,heldout_0185,invoice_number,142/25,,False
+regex,heldout_0185,total,27142.17,27142.17,True
+regex,heldout_0185,currency,MAD,MAD,True
+model,heldout_0185,vendor_name,Studio d'Anfa SARL,Studio d'Anfa SARL,True
+model,heldout_0185,date,2025-07-05,2025-07-05,True
+model,heldout_0185,invoice_number,142/25,142/25,True
+model,heldout_0185,total,27142.17,27142.17,True
+model + regex,heldout_0185,vendor_name,Studio d'Anfa SARL,Studio d'Anfa SARL,True
+model + regex,heldout_0185,date,2025-07-05,2025-07-05,True
+model + regex,heldout_0185,invoice_number,142/25,142/25,True
+model + regex,heldout_0185,total,27142.17,27142.17,True
+model + regex,heldout_0185,currency,MAD,MAD,True
+regex,heldout_0186,vendor_name,Bazar Yasmine,Bazar Yasmine,True
+regex,heldout_0186,date,2025-03-11,2025-03-11,True
+regex,heldout_0186,invoice_number,301/25,,False
+regex,heldout_0186,total,14922.32,14922.32,True
+regex,heldout_0186,currency,EUR,EUR,True
+model,heldout_0186,vendor_name,Bazar Yasmine,Bazar Yasmine,True
+model,heldout_0186,date,2025-03-11,2025-03-11,True
+model,heldout_0186,invoice_number,301/25,,False
+model,heldout_0186,total,14922.32,14922.32,True
+model + regex,heldout_0186,vendor_name,Bazar Yasmine,Bazar Yasmine,True
+model + regex,heldout_0186,date,2025-03-11,2025-03-11,True
+model + regex,heldout_0186,invoice_number,301/25,,False
+model + regex,heldout_0186,total,14922.32,14922.32,True
+model + regex,heldout_0186,currency,EUR,EUR,True
+regex,heldout_0187,vendor_name,Bazar Kenza Import Export,Bazar Kenza Import Export,True
+regex,heldout_0187,date,2024-04-10,2024-04-10,True
+regex,heldout_0187,invoice_number,2024/591,,False
+regex,heldout_0187,total,20850.15,20850.15,True
+regex,heldout_0187,currency,MAD,MAD,True
+model,heldout_0187,vendor_name,Bazar Kenza Import Export,Bazar Kenza Import Export,True
+model,heldout_0187,date,2024-04-10,2024-04-10,True
+model,heldout_0187,invoice_number,2024/591,2024/591,True
+model,heldout_0187,total,20850.15,20850.15,True
+model + regex,heldout_0187,vendor_name,Bazar Kenza Import Export,Bazar Kenza Import Export,True
+model + regex,heldout_0187,date,2024-04-10,2024-04-10,True
+model + regex,heldout_0187,invoice_number,2024/591,2024/591,True
+model + regex,heldout_0187,total,20850.15,20850.15,True
+model + regex,heldout_0187,currency,MAD,MAD,True
+regex,heldout_0188,vendor_name,Bazar El Kitab,Bazar El Kitab,True
+regex,heldout_0188,date,2025-07-28,2025-07-28,True
+regex,heldout_0188,invoice_number,933/25,,False
+regex,heldout_0188,total,76324.50,76324.5,True
+regex,heldout_0188,currency,MAD,MAD,True
+model,heldout_0188,vendor_name,Bazar El Kitab,Bazar El Kitab,True
+model,heldout_0188,date,2025-07-28,2025-07-28,True
+model,heldout_0188,invoice_number,933/25,933/25,True
+model,heldout_0188,total,76324.50,76324.5,True
+model + regex,heldout_0188,vendor_name,Bazar El Kitab,Bazar El Kitab,True
+model + regex,heldout_0188,date,2025-07-28,2025-07-28,True
+model + regex,heldout_0188,invoice_number,933/25,933/25,True
+model + regex,heldout_0188,total,76324.50,76324.5,True
+model + regex,heldout_0188,currency,MAD,MAD,True
+regex,heldout_0189,vendor_name,Studio Ouarzazate,Studio Ouarzazate,True
+regex,heldout_0189,date,2024-03-05,2024-03-05,True
+regex,heldout_0189,invoice_number,17504,,False
+regex,heldout_0189,total,351.35,4123.68,False
+regex,heldout_0189,currency,,,True
+model,heldout_0189,vendor_name,Studio Ouarzazate,Studio Ouarzazate,True
+model,heldout_0189,date,2024-03-05,2024-03-05,True
+model,heldout_0189,invoice_number,17504,17504,True
+model,heldout_0189,total,351.35,351.35,True
+model + regex,heldout_0189,vendor_name,Studio Ouarzazate,Studio Ouarzazate,True
+model + regex,heldout_0189,date,2024-03-05,2024-03-05,True
+model + regex,heldout_0189,invoice_number,17504,17504,True
+model + regex,heldout_0189,total,351.35,351.35,True
+model + regex,heldout_0189,currency,,,True
+regex,heldout_0190,vendor_name,Entreprise Saadi,Entreprise Saadi,True
+regex,heldout_0190,date,2026-01-15,2026-01-28,False
+regex,heldout_0190,invoice_number,INV7566,,False
+regex,heldout_0190,total,71278.38,71278.38,True
+regex,heldout_0190,currency,EUR,EUR,True
+model,heldout_0190,vendor_name,Entreprise Saadi,Entreprise Saadi,True
+model,heldout_0190,date,2026-01-15,2026-01-15,True
+model,heldout_0190,invoice_number,INV7566,INV7566,True
+model,heldout_0190,total,71278.38,71278.38,True
+model + regex,heldout_0190,vendor_name,Entreprise Saadi,Entreprise Saadi,True
+model + regex,heldout_0190,date,2026-01-15,2026-01-15,True
+model + regex,heldout_0190,invoice_number,INV7566,INV7566,True
+model + regex,heldout_0190,total,71278.38,71278.38,True
+model + regex,heldout_0190,currency,EUR,EUR,True
+regex,heldout_0191,vendor_name,Studio Kenza,Studio Kenza,True
+regex,heldout_0191,date,2026-03-02,2026-03-17,False
+regex,heldout_0191,invoice_number,INV7719,,False
+regex,heldout_0191,total,43885.00,43885.0,True
+regex,heldout_0191,currency,MAD,MAD,True
+model,heldout_0191,vendor_name,Studio Kenza,Studio Kenza,True
+model,heldout_0191,date,2026-03-02,2026-03-02,True
+model,heldout_0191,invoice_number,INV7719,INV7719,True
+model,heldout_0191,total,43885.00,43885.0,True
+model + regex,heldout_0191,vendor_name,Studio Kenza,Studio Kenza,True
+model + regex,heldout_0191,date,2026-03-02,2026-03-02,True
+model + regex,heldout_0191,invoice_number,INV7719,INV7719,True
+model + regex,heldout_0191,total,43885.00,43885.0,True
+model + regex,heldout_0191,currency,MAD,MAD,True
+regex,heldout_0192,vendor_name,Maison Saadi et Cie,Maison Saadi et Cie,True
+regex,heldout_0192,date,2024-02-17,2024-02-17,True
+regex,heldout_0192,invoice_number,INV3471,,False
+regex,heldout_0192,total,1931.70,1931.7,True
+regex,heldout_0192,currency,,,True
+model,heldout_0192,vendor_name,Maison Saadi et Cie,Maison Saadi et Cie,True
+model,heldout_0192,date,2024-02-17,2024-02-17,True
+model,heldout_0192,invoice_number,INV3471,INV3471,True
+model,heldout_0192,total,1931.70,1931.7,True
+model + regex,heldout_0192,vendor_name,Maison Saadi et Cie,Maison Saadi et Cie,True
+model + regex,heldout_0192,date,2024-02-17,2024-02-17,True
+model + regex,heldout_0192,invoice_number,INV3471,INV3471,True
+model + regex,heldout_0192,total,1931.70,1931.7,True
+model + regex,heldout_0192,currency,,,True
+regex,heldout_0193,vendor_name,Dar Yasmine SARL,Dar Yasmine SARL,True
+regex,heldout_0193,date,2025-04-02,2025-04-17,False
+regex,heldout_0193,invoice_number,FA49509,,False
+regex,heldout_0193,total,5235.19,5235.19,True
+regex,heldout_0193,currency,MAD,MAD,True
+model,heldout_0193,vendor_name,Dar Yasmine SARL,Dar Yasmine SARL,True
+model,heldout_0193,date,2025-04-02,2025-04-02,True
+model,heldout_0193,invoice_number,FA49509,FA49509,True
+model,heldout_0193,total,5235.19,5235.19,True
+model + regex,heldout_0193,vendor_name,Dar Yasmine SARL,Dar Yasmine SARL,True
+model + regex,heldout_0193,date,2025-04-02,2025-04-02,True
+model + regex,heldout_0193,invoice_number,FA49509,FA49509,True
+model + regex,heldout_0193,total,5235.19,5235.19,True
+model + regex,heldout_0193,currency,MAD,MAD,True
+regex,heldout_0194,vendor_name,Dar d'Anfa,Dar d'Anfa,True
+regex,heldout_0194,date,2026-07-13,2026-07-13,True
+regex,heldout_0194,invoice_number,F-2026-7383,,False
+regex,heldout_0194,total,66787.74,66787.74,True
+regex,heldout_0194,currency,MAD,MAD,True
+model,heldout_0194,vendor_name,Dar d'Anfa,Dar d'Anfa,True
+model,heldout_0194,date,2026-07-13,2026-07-13,True
+model,heldout_0194,invoice_number,F-2026-7383,F-2026-7383,True
+model,heldout_0194,total,66787.74,66787.74,True
+model + regex,heldout_0194,vendor_name,Dar d'Anfa,Dar d'Anfa,True
+model + regex,heldout_0194,date,2026-07-13,2026-07-13,True
+model + regex,heldout_0194,invoice_number,F-2026-7383,F-2026-7383,True
+model + regex,heldout_0194,total,66787.74,66787.74,True
+model + regex,heldout_0194,currency,MAD,MAD,True
+regex,heldout_0195,vendor_name,Salon Ouarzazate,Salon Ouarzazate,True
+regex,heldout_0195,date,2026-01-17,2026-01-17,True
+regex,heldout_0195,invoice_number,2026/758,,False
+regex,heldout_0195,total,26712.71,26712.71,True
+regex,heldout_0195,currency,MAD,MAD,True
+model,heldout_0195,vendor_name,Salon Ouarzazate,Salon Ouarzazate,True
+model,heldout_0195,date,2026-01-17,2026-01-17,True
+model,heldout_0195,invoice_number,2026/758,2026/758,True
+model,heldout_0195,total,26712.71,26712.71,True
+model + regex,heldout_0195,vendor_name,Salon Ouarzazate,Salon Ouarzazate,True
+model + regex,heldout_0195,date,2026-01-17,2026-01-17,True
+model + regex,heldout_0195,invoice_number,2026/758,2026/758,True
+model + regex,heldout_0195,total,26712.71,26712.71,True
+model + regex,heldout_0195,currency,MAD,MAD,True
+regex,heldout_0196,vendor_name,Entreprise Nour,Entreprise Nour,True
+regex,heldout_0196,date,2026-09-20,2026-09-20,True
+regex,heldout_0196,invoice_number,F-2026-1095,,False
+regex,heldout_0196,total,46625.55,46625.55,True
+regex,heldout_0196,currency,EUR,EUR,True
+model,heldout_0196,vendor_name,Entreprise Nour,Entreprise Nour,True
+model,heldout_0196,date,2026-09-20,2026-09-20,True
+model,heldout_0196,invoice_number,F-2026-1095,F-2026-1095,True
+model,heldout_0196,total,46625.55,46625.55,True
+model + regex,heldout_0196,vendor_name,Entreprise Nour,Entreprise Nour,True
+model + regex,heldout_0196,date,2026-09-20,2026-09-20,True
+model + regex,heldout_0196,invoice_number,F-2026-1095,F-2026-1095,True
+model + regex,heldout_0196,total,46625.55,46625.55,True
+model + regex,heldout_0196,currency,EUR,EUR,True
+regex,heldout_0197,vendor_name,Les Délices Lamrani Import Export,Les Délices Lamrani Import Export,True
+regex,heldout_0197,date,2026-05-27,2026-05-27,True
+regex,heldout_0197,invoice_number,INV7863,,False
+regex,heldout_0197,total,80668.56,80668.56,True
+regex,heldout_0197,currency,MAD,MAD,True
+model,heldout_0197,vendor_name,Les Délices Lamrani Import Export,Les Délices Lamrani Import Export,True
+model,heldout_0197,date,2026-05-27,2026-05-27,True
+model,heldout_0197,invoice_number,INV7863,INV7863,True
+model,heldout_0197,total,80668.56,80668.56,True
+model + regex,heldout_0197,vendor_name,Les Délices Lamrani Import Export,Les Délices Lamrani Import Export,True
+model + regex,heldout_0197,date,2026-05-27,2026-05-27,True
+model + regex,heldout_0197,invoice_number,INV7863,INV7863,True
+model + regex,heldout_0197,total,80668.56,80668.56,True
+model + regex,heldout_0197,currency,MAD,MAD,True
+regex,heldout_0198,vendor_name,Maison Yasmine Import Export,Maison Yasmine Import Export,True
+regex,heldout_0198,date,2024-04-26,2024-04-26,True
+regex,heldout_0198,invoice_number,57556,,False
+regex,heldout_0198,total,357.16,367.0,False
+regex,heldout_0198,currency,,,True
+model,heldout_0198,vendor_name,Maison Yasmine Import Export,Maison Yasmine Import Export,True
+model,heldout_0198,date,2024-04-26,2024-04-26,True
+model,heldout_0198,invoice_number,57556,57556,True
+model,heldout_0198,total,357.16,357.16,True
+model + regex,heldout_0198,vendor_name,Maison Yasmine Import Export,Maison Yasmine Import Export,True
+model + regex,heldout_0198,date,2024-04-26,2024-04-26,True
+model + regex,heldout_0198,invoice_number,57556,57556,True
+model + regex,heldout_0198,total,357.16,357.16,True
+model + regex,heldout_0198,currency,,,True
+regex,heldout_0199,vendor_name,Menuiserie Saadi et Cie,Menuiserie Saadi et Cie,True
+regex,heldout_0199,date,2024-12-04,2024-12-04,True
+regex,heldout_0199,invoice_number,INV6826,,False
+regex,heldout_0199,total,15447.01,15447.01,True
+regex,heldout_0199,currency,MAD,MAD,True
+model,heldout_0199,vendor_name,Menuiserie Saadi et Cie,Menuiserie Saadi et Cie,True
+model,heldout_0199,date,2024-12-04,2024-12-04,True
+model,heldout_0199,invoice_number,INV6826,INV6826,True
+model,heldout_0199,total,15447.01,15447.01,True
+model + regex,heldout_0199,vendor_name,Menuiserie Saadi et Cie,Menuiserie Saadi et Cie,True
+model + regex,heldout_0199,date,2024-12-04,2024-12-04,True
+model + regex,heldout_0199,invoice_number,INV6826,INV6826,True
+model + regex,heldout_0199,total,15447.01,15447.01,True
+model + regex,heldout_0199,currency,MAD,MAD,True

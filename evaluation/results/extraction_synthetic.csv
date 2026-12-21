@@ -6,6 +6,7 @@ regex,invoice_fr_01,total,5889.82,5889.82,True
 regex,invoice_fr_01,currency,MAD,MAD,True
 model,invoice_fr_01,vendor_name,Bureau Plus Maroc SARL,Bureau Plus Maroc SARL,True
 model,invoice_fr_01,date,2025-05-24,2025-05-24,True
+model,invoice_fr_01,invoice_number,FA23434,FA23434,True
 model,invoice_fr_01,total,5889.82,5889.82,True
 model + regex,invoice_fr_01,vendor_name,Bureau Plus Maroc SARL,Bureau Plus Maroc SARL,True
 model + regex,invoice_fr_01,date,2025-05-24,2025-05-24,True
@@ -17,8 +18,9 @@ regex,invoice_fr_02,date,2025-11-22,2025-11-22,True
 regex,invoice_fr_02,invoice_number,FA32431,FA32431,True
 regex,invoice_fr_02,total,18339.98,18339.98,True
 regex,invoice_fr_02,currency,MAD,MAD,True
-model,invoice_fr_02,vendor_name,Société Nadir Distribution,Société Distribution,False
+model,invoice_fr_02,vendor_name,Société Nadir Distribution,Société Nadir Distribution,True
 model,invoice_fr_02,date,2025-11-22,2025-11-22,True
+model,invoice_fr_02,invoice_number,FA32431,FA32431,True
 model,invoice_fr_02,total,18339.98,18339.98,True
 model + regex,invoice_fr_02,vendor_name,Société Nadir Distribution,Société Nadir Distribution,True
 model + regex,invoice_fr_02,date,2025-11-22,2025-11-22,True
@@ -30,9 +32,10 @@ regex,invoice_fr_03,date,2026-03-07,2026-03-07,True
 regex,invoice_fr_03,invoice_number,FA80697,FA80697,True
 regex,invoice_fr_03,total,17056.91,17056.91,True
 regex,invoice_fr_03,currency,MAD,MAD,True
-model,invoice_fr_03,vendor_name,Librairie Les Oliviers,Librairie Les,False
+model,invoice_fr_03,vendor_name,Librairie Les Oliviers,Librairie Les Oliviers,True
 model,invoice_fr_03,date,2026-03-07,2026-03-07,True
-model,invoice_fr_03,total,17056.91,14214.09,False
+model,invoice_fr_03,invoice_number,FA80697,FA80697,True
+model,invoice_fr_03,total,17056.91,17056.91,True
 model + regex,invoice_fr_03,vendor_name,Librairie Les Oliviers,Librairie Les Oliviers,True
 model + regex,invoice_fr_03,date,2026-03-07,2026-03-07,True
 model + regex,invoice_fr_03,invoice_number,FA80697,FA80697,True
@@ -44,8 +47,9 @@ regex,invoice_fr_04,invoice_number,F-2025-0052,F-2025-0052,True
 regex,invoice_fr_04,total,15440.38,15440.38,True
 regex,invoice_fr_04,currency,MAD,MAD,True
 model,invoice_fr_04,vendor_name,Imprimerie Al Amal,Imprimerie Al Amal,True
-model,invoice_fr_04,date,2025-09-15,,False
-model,invoice_fr_04,total,15440.38,12866.98,False
+model,invoice_fr_04,date,2025-09-15,2025-09-15,True
+model,invoice_fr_04,invoice_number,F-2025-0052,F-2025-0052,True
+model,invoice_fr_04,total,15440.38,15440.38,True
 model + regex,invoice_fr_04,vendor_name,Imprimerie Al Amal,Imprimerie Al Amal,True
 model + regex,invoice_fr_04,date,2025-09-15,2025-09-15,True
 model + regex,invoice_fr_04,invoice_number,F-2025-0052,F-2025-0052,True
@@ -58,7 +62,8 @@ regex,invoice_fr_05,total,3818.58,3818.58,True
 regex,invoice_fr_05,currency,MAD,MAD,True
 model,invoice_fr_05,vendor_name,Café des Arts,Café des Arts,True
 model,invoice_fr_05,date,2026-01-17,2026-01-17,True
-model,invoice_fr_05,total,3818.58,3182.15,False
+model,invoice_fr_05,invoice_number,F-2026-0955,F-2026-0955,True
+model,invoice_fr_05,total,3818.58,3818.58,True
 model + regex,invoice_fr_05,vendor_name,Café des Arts,Café des Arts,True
 model + regex,invoice_fr_05,date,2026-01-17,2026-01-17,True
 model + regex,invoice_fr_05,invoice_number,F-2026-0955,F-2026-0955,True
@@ -70,7 +75,8 @@ regex,invoice_fr_06,invoice_number,2026/92,2026/92,True
 regex,invoice_fr_06,total,13290.79,13290.79,True
 regex,invoice_fr_06,currency,MAD,MAD,True
 model,invoice_fr_06,vendor_name,Imprimerie Al Amal,Imprimerie Al Amal,True
-model,invoice_fr_06,date,2026-03-26,,False
+model,invoice_fr_06,date,2026-03-26,2026-03-26,True
+model,invoice_fr_06,invoice_number,2026/92,2026/92,True
 model,invoice_fr_06,total,13290.79,13290.79,True
 model + regex,invoice_fr_06,vendor_name,Imprimerie Al Amal,Imprimerie Al Amal,True
 model + regex,invoice_fr_06,date,2026-03-26,2026-03-26,True
@@ -84,7 +90,8 @@ regex,invoice_fr_07,total,4086.36,4086.36,True
 regex,invoice_fr_07,currency,MAD,MAD,True
 model,invoice_fr_07,vendor_name,Global Electro SA,Global Electro SA,True
 model,invoice_fr_07,date,2026-11-03,2026-11-03,True
-model,invoice_fr_07,total,4086.36,3405.3,False
+model,invoice_fr_07,invoice_number,F-2026-0639,F-2026-0639,True
+model,invoice_fr_07,total,4086.36,4086.36,True
 model + regex,invoice_fr_07,vendor_name,Global Electro SA,Global Electro SA,True
 model + regex,invoice_fr_07,date,2026-11-03,2026-11-03,True
 model + regex,invoice_fr_07,invoice_number,F-2026-0639,F-2026-0639,True
@@ -97,7 +104,8 @@ regex,invoice_fr_08,total,26235.23,26235.23,True
 regex,invoice_fr_08,currency,MAD,MAD,True
 model,invoice_fr_08,vendor_name,Restaurant Le Jardin,Restaurant Le Jardin,True
 model,invoice_fr_08,date,2025-04-18,2025-04-18,True
-model,invoice_fr_08,total,26235.23,21862.69,False
+model,invoice_fr_08,invoice_number,FA70901,FA70901,True
+model,invoice_fr_08,total,26235.23,26235.23,True
 model + regex,invoice_fr_08,vendor_name,Restaurant Le Jardin,Restaurant Le Jardin,True
 model + regex,invoice_fr_08,date,2025-04-18,2025-04-18,True
 model + regex,invoice_fr_08,invoice_number,FA70901,FA70901,True
@@ -110,6 +118,7 @@ regex,invoice_fr_09,total,1659.98,1659.98,True
 regex,invoice_fr_09,currency,MAD,MAD,True
 model,invoice_fr_09,vendor_name,Restaurant Le Jardin,Restaurant Le Jardin,True
 model,invoice_fr_09,date,2026-05-02,2026-05-02,True
+model,invoice_fr_09,invoice_number,2026/109,2026/109,True
 model,invoice_fr_09,total,1659.98,1659.98,True
 model + regex,invoice_fr_09,vendor_name,Restaurant Le Jardin,Restaurant Le Jardin,True
 model + regex,invoice_fr_09,date,2026-05-02,2026-05-02,True
@@ -121,9 +130,10 @@ regex,invoice_fr_10,date,2026-01-11,2026-01-11,True
 regex,invoice_fr_10,invoice_number,2026/251,2026/251,True
 regex,invoice_fr_10,total,8181.55,8181.55,True
 regex,invoice_fr_10,currency,MAD,MAD,True
-model,invoice_fr_10,vendor_name,Librairie Les Oliviers,Librairie Les,False
+model,invoice_fr_10,vendor_name,Librairie Les Oliviers,Librairie Les Oliviers,True
 model,invoice_fr_10,date,2026-01-11,2026-01-11,True
-model,invoice_fr_10,total,8181.55,6817.96,False
+model,invoice_fr_10,invoice_number,2026/251,2026/251,True
+model,invoice_fr_10,total,8181.55,8181.55,True
 model + regex,invoice_fr_10,vendor_name,Librairie Les Oliviers,Librairie Les Oliviers,True
 model + regex,invoice_fr_10,date,2026-01-11,2026-01-11,True
 model + regex,invoice_fr_10,invoice_number,2026/251,2026/251,True
@@ -135,7 +145,8 @@ regex,receipt_en_01,invoice_number,INV-25543,INV-25543,True
 regex,receipt_en_01,total,90.32,90.32,True
 regex,receipt_en_01,currency,,,True
 model,receipt_en_01,vendor_name,Blue Ocean Cafe,Blue Ocean Cafe,True
-model,receipt_en_01,date,2026-12-09,,False
+model,receipt_en_01,date,2026-12-09,2026-12-09,True
+model,receipt_en_01,invoice_number,INV-25543,INV-25543,True
 model,receipt_en_01,total,90.32,90.32,True
 model + regex,receipt_en_01,vendor_name,Blue Ocean Cafe,Blue Ocean Cafe,True
 model + regex,receipt_en_01,date,2026-12-09,2026-12-09,True
@@ -147,9 +158,10 @@ regex,receipt_en_02,date,2025-01-20,2025-01-20,True
 regex,receipt_en_02,invoice_number,R-099974,R-099974,True
 regex,receipt_en_02,total,142.76,142.76,True
 regex,receipt_en_02,currency,MYR,MYR,True
-model,receipt_en_02,vendor_name,Metro Office Supplies Inc,Metro Office Supplies Inc 42,False
+model,receipt_en_02,vendor_name,Metro Office Supplies Inc,Metro Office Supplies Inc,True
 model,receipt_en_02,date,2025-01-20,2025-01-20,True
-model,receipt_en_02,total,142.76,142.76,True
+model,receipt_en_02,invoice_number,R-099974,,False
+model,receipt_en_02,total,142.76,,False
 model + regex,receipt_en_02,vendor_name,Metro Office Supplies Inc,Metro Office Supplies Inc,True
 model + regex,receipt_en_02,date,2025-01-20,2025-01-20,True
 model + regex,receipt_en_02,invoice_number,R-099974,R-099974,True
@@ -162,6 +174,7 @@ regex,receipt_en_03,total,159.39,159.39,True
 regex,receipt_en_03,currency,,,True
 model,receipt_en_03,vendor_name,Metro Office Supplies Inc,Metro Office Supplies Inc,True
 model,receipt_en_03,date,2026-11-14,2026-11-14,True
+model,receipt_en_03,invoice_number,INV-61705,INV-61705,True
 model,receipt_en_03,total,159.39,159.39,True
 model + regex,receipt_en_03,vendor_name,Metro Office Supplies Inc,Metro Office Supplies Inc,True
 model + regex,receipt_en_03,date,2026-11-14,2026-11-14,True
@@ -175,6 +188,7 @@ regex,receipt_en_04,total,165.68,165.68,True
 regex,receipt_en_04,currency,,,True
 model,receipt_en_04,vendor_name,Sunrise Bakery Co.,Sunrise Bakery Co,True
 model,receipt_en_04,date,2025-04-13,,False
+model,receipt_en_04,invoice_number,INV-36308,INV-36308,True
 model,receipt_en_04,total,165.68,165.68,True
 model + regex,receipt_en_04,vendor_name,Sunrise Bakery Co.,Sunrise Bakery Co,True
 model + regex,receipt_en_04,date,2025-04-13,2025-04-13,True
@@ -188,6 +202,7 @@ regex,receipt_en_05,total,75.13,75.13,True
 regex,receipt_en_05,currency,MYR,MYR,True
 model,receipt_en_05,vendor_name,Metro Office Supplies Inc,Metro Office Supplies Inc,True
 model,receipt_en_05,date,2026-06-13,2026-06-13,True
+model,receipt_en_05,invoice_number,R-070913,,False
 model,receipt_en_05,total,75.13,75.13,True
 model + regex,receipt_en_05,vendor_name,Metro Office Supplies Inc,Metro Office Supplies Inc,True
 model + regex,receipt_en_05,date,2026-06-13,2026-06-13,True
