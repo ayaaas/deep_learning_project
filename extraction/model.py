@@ -1,8 +1,9 @@
 """Field extraction with a fine-tuned LayoutLM model (named entity recognition).
 
 LayoutLM is a transformer that reads each word together with its position on
-the page. It was fine-tuned (extraction/training/train_model.ipynb) to label
-every word of a receipt as COMPANY, DATE, ADDRESS, TOTAL or O (other). This
+the page. It was fine-tuned (extraction/training/train_model.ipynb) to label every
+word of a receipt or invoice as COMPANY, DATE, ADDRESS, TOTAL, INVOICE_NUMBER
+or O (other). This
 module loads the trained model, labels the words of an OCR result, and turns
 those labels into field values in the agreed format.
 
@@ -18,7 +19,8 @@ from .rules import AMOUNT, TITLE_WORDS, clean_name, dates_in, fix_ocr_digits, pa
 
 logger = logging.getLogger(__name__)         # → this module's logger
 
-LABELS = ["O", "B-COMPANY", "I-COMPANY", "B-DATE", "I-DATE", "B-ADDRESS", "I-ADDRESS", "B-TOTAL", "I-TOTAL"]  # → SROIE labels, in the dataset's order
+LABELS = ["O", "B-COMPANY", "I-COMPANY", "B-DATE", "I-DATE", "B-ADDRESS", "I-ADDRESS", "B-TOTAL", "I-TOTAL",  # → SROIE's labels, same ids
+          "B-INVOICE_NUMBER", "I-INVOICE_NUMBER"]                                                            # → added for our invoices
 LABEL2ID = {label: i for i, label in enumerate(LABELS)}   # → "B-DATE" → 3
 ID2LABEL = {i: label for i, label in enumerate(LABELS)}   # → 3 → "B-DATE"
 
@@ -52,11 +54,29 @@ def ocr_to_words(ocr: dict) -> tuple[list[str], list[list[int]]]:
     for line in boxes:
         xs = [p[0] for p in line["bbox"]]
         ys = [p[1] for p in line["bbox"]]
-        box = normalise_box([min(xs), min(ys), max(xs), max(ys)], width, height)   # → the OCR box on the 0-1000 scale
-        for word in line["text"].split():                           # → "Total TTC" → "Total", "TTC"
+        line_words = line["text"].split()                           # → "Total TTC" → "Total", "TTC"
+        for word, box in zip(line_words, split_box([min(xs), min(ys), max(xs), max(ys)], line_words)):
             words.append(word)
-            word_boxes.append(box)                                  # → every word of a box shares the box's position
+            word_boxes.append(normalise_box(box, width, height))    # → each word's own box, on the 0-1000 scale
     return words, word_boxes
+
+
+def split_box(box, words: list[str]) -> list[list[float]]:
+    """Share an OCR box between its words, in proportion to their length.
+
+    EasyOCR returns one box per phrase, but the model learned from one box per
+    word (SROIE): giving each word its own slice of the phrase box makes the
+    model's input closer to what it was trained on.
+    """
+    x0, y0, x1, y1 = box
+    sizes = [len(w) for w in words]                                 # → a word's share grows with its length
+    total = sum(sizes) + (len(words) - 1)                           # → plus one character per space between words
+    boxes, left = [], x0
+    for size in sizes:
+        right = left + (x1 - x0) * size / total                     # → this word's width
+        boxes.append([left, y0, right, y1])
+        left = right + (x1 - x0) / total                            # → skip the space after it
+    return boxes
 
 
 # =============================================================================
@@ -121,6 +141,7 @@ def predict_word_labels(model, tokenizer, words: list[str], boxes: list[list[int
     device = next(model.parameters()).device                        # → CPU or GPU, wherever the model is
     keys = [k for k in ("input_ids", "attention_mask", "bbox", "token_type_ids") if k in chunks[0]]
     batch = {k: torch.tensor([c[k] for c in chunks], device=device) for k in keys}   # → all chunks in one batch
+    id2label = {int(k): v for k, v in model.config.id2label.items()}   # → label names saved with the model
     model.eval()                                                    # → prediction mode (no dropout)
     with torch.no_grad():                                           # → no gradients needed to predict
         probabilities = model(**batch).logits.softmax(dim=-1).cpu() # → for each token, a probability per label
@@ -132,7 +153,7 @@ def predict_word_labels(model, tokenizer, words: list[str], boxes: list[list[int
             if word_id is not None and word_id != previous:         # → first token of a word carries its prediction
                 score, label_id = probabilities[chunk_index, token_index].max(dim=-1)
                 if score.item() > scores[word_id]:                  # → a word seen in two chunks keeps the surer prediction
-                    labels[word_id], scores[word_id] = ID2LABEL[label_id.item()], score.item()
+                    labels[word_id], scores[word_id] = id2label[label_id.item()], score.item()
             previous = word_id
     return labels, scores
 
@@ -167,9 +188,9 @@ def empty_field() -> dict:
 
 
 def fields_from_word_labels(words: list[str], labels: list[str], scores: list[float] = None) -> dict:
-    """Turn word labels into vendor_name, date and total, in the agreed format."""
+    """Turn word labels into vendor_name, date, invoice_number and total, in the agreed format."""
     spans = entity_spans(words, labels, scores)
-    fields = {"vendor_name": empty_field(), "date": empty_field(),
+    fields = {"vendor_name": empty_field(), "date": empty_field(), "invoice_number": empty_field(),
               "total": {**empty_field(), "currency": None}}
 
     companies = [s for s in spans if s["type"] == "COMPANY"]
@@ -196,6 +217,12 @@ def fields_from_word_labels(words: list[str], labels: list[str], scores: list[fl
             fields["total"] = {"value": round(amounts[-1], 2), "currency": None,
                                "confidence": round(span["score"], 2), "source": "model"}
             break
+
+    for span in sorted([s for s in spans if s["type"] == "INVOICE_NUMBER"], key=lambda s: -s["score"]):   # → surest number first
+        value = fix_ocr_digits(span["text"].replace(" ", "")).strip(".:-/_,;")   # → "FA8O697" → "FA80697", no stray punctuation
+        if any(c.isdigit() for c in value) and not dates_in(value):   # → a number has digits and is not a date
+            fields["invoice_number"] = {"value": value, "confidence": round(span["score"], 2), "source": "model"}
+            break
     return fields
 
 
@@ -215,8 +242,14 @@ class FieldModel:
         self.model.to("cuda" if torch.cuda.is_available() else "cpu")   # → GPU if there is one
         self.model.eval()
 
+    @property
+    def fields(self) -> list[str]:
+        """The fields this model predicts (a model trained on SROIE only has no invoice number)."""
+        labels = set(self.model.config.id2label.values())
+        return ["vendor_name", "date", "total"] + (["invoice_number"] if "B-INVOICE_NUMBER" in labels else [])
+
     def predict_fields(self, ocr: dict) -> dict:
-        """vendor_name, date and total found by the model in an OCR result."""
+        """vendor_name, date, invoice_number and total found by the model in an OCR result."""
         words, boxes = ocr_to_words(ocr)
         labels, scores = predict_word_labels(self.model, self.tokenizer, words, boxes)
         return fields_from_word_labels(words, labels, scores)
