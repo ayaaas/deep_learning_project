@@ -6,7 +6,7 @@ Businesses process large volumes of scanned invoices, receipts and administrativ
 
 - **Document detection:** finds the page boundaries in a phone photo and corrects the perspective, so a tilted photo becomes a flat, top-down page.
 - **Image enhancement:** deskewing, denoising and contrast correction to make the text easier to read.
-- **OCR:** reads the text in English and French with EasyOCR, with a position and a confidence score for each line.
+- **OCR:** reads the text in English and French with EasyOCR (Arabic is also supported by the OCR module), with a position and a confidence score for each line.
 - **Field extraction:** finds the vendor name, date, invoice number and total, using regular expressions together with a fine-tuned transformer model.
 - **Review and correction:** a Streamlit interface shows every processing step and lets the user correct the extracted fields before saving.
 - **Storage and export:** every document is saved in PostgreSQL and can be exported to CSV.
@@ -65,7 +65,7 @@ sequenceDiagram
 | --- | --- |
 | Language | Python 3.11 |
 | Image preprocessing | OpenCV |
-| OCR | EasyOCR (English + French) |
+| OCR | EasyOCR (English + French, Arabic in the OCR module) |
 | Field extraction | Regular expressions, Hugging Face Transformers (PyTorch), trained on Google Colab |
 | Backend | FastAPI |
 | Database | PostgreSQL (Docker) |
@@ -351,6 +351,6 @@ For field extraction, a regular-expression baseline was built first, so the full
 | Contributor | Part | Work |
 | --- | --- | --- |
 | [Aya](https://github.com/ayaaas) | Image preprocessing | Page detection, perspective correction and image enhancement with OpenCV (`preprocessing/`) |
-| [Nadia](https://github.com/Nadya-El-abbassi) | OCR and interface | EasyOCR module, OCR evaluation, Streamlit interface (`ocr/`, `ui/`) |
+| [Nadya](https://github.com/Nadya-El-abbassi) | OCR and interface | EasyOCR module, OCR evaluation, Streamlit interface (`ocr/`, `ui/`) |
 | [Fatima Zahra](https://github.com/fzlmn) | Field extraction | Regular-expression rules, fine-tuned transformer model, extraction evaluation (`extraction/`) |
 | [Doha](https://github.com/dohakhiar) | Backend and integration | FastAPI service, PostgreSQL database, processing pipeline, Docker setup (`api/`) |

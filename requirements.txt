@@ -21,6 +21,7 @@ python-dotenv==1.2.4
 # Interface et évaluation
 streamlit==1.68.0
 pandas==3.1.2
+jiwer
 requests==2.34.2
 
 # Tests
