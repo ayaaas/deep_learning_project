@@ -13,31 +13,23 @@ Two methods are combined:
 from .model import load_model                                       # → the trained model (None if not available)
 from .rules import build_rows, detect_doc_type, extract_with_rules, find_currency   # → the regex baseline
 
-STRONG_RULE = 0.9    # → rules confidence from which a value found next to an explicit label is trusted over the model
-
-
 def merge_fields(rule_fields: dict, model_fields: dict = None, currency: str = None) -> dict:
     """Choose, for each field, between the rules and the model.
 
-    - each field: the rules when they found the value next to an explicit label
-      (confidence ≥ 0.9); otherwise the answer with the higher confidence, so an
-      unsure model does not replace a decent rule;
-    - a field the model does not predict (invoice_number with a model trained on
-      SROIE only) comes from the rules;
+    - each field: the model's value; the rules' value only when the model found
+      nothing, or does not predict this field (invoice_number with a model
+      trained on SROIE only). This "model first" rule was chosen on the
+      validation documents (evaluation/compare_combination_rules.py), where it
+      did better than trusting the rules next to an explicit label, which
+      took due dates for invoice dates;
     - the currency always comes from the rules (the model does not predict it).
     """
     if not model_fields:                                            # → no model: the rules alone
         return rule_fields
     merged = {}
     for name in ("vendor_name", "date", "invoice_number", "total"):
-        rule = rule_fields[name]
         model = model_fields.get(name) or {"value": None, "confidence": 0.0, "source": None}
-        if rule["value"] is not None and rule["confidence"] >= STRONG_RULE:   # → strong rule: keep it
-            merged[name] = rule
-        elif model["value"] is not None and (rule["value"] is None or model["confidence"] > rule["confidence"]):
-            merged[name] = model                                    # → the model is surer than the rules (or they found nothing)
-        else:                                                       # → otherwise whatever the rules found (maybe nothing)
-            merged[name] = rule
+        merged[name] = model if model["value"] is not None else rule_fields[name]   # → the rules fill what the model missed
     if merged["total"]["source"] == "model":                        # → the model's total gets the currency from the rules
         merged["total"] = {**merged["total"], "currency": rule_fields["total"].get("currency") or currency}
     return merged
