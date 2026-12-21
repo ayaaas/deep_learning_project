@@ -79,7 +79,7 @@ deep_learning_project/
 ├── ocr/                  # engine.py → run_ocr(): EasyOCR wrapper
 ├── ui/                   # app.py: Streamlit interface, api_client.py: functions to call the API
 ├── extraction/           # extractor.py → extract_fields(), rules.py (regular expressions)
-│   ├── training/         # train_model.ipynb: model training on Google Colab
+│   ├── training/         # train_model.ipynb: model training on Google Colab; generate_training_data.py and synthetic/: generated training and test documents
 │   └── model/            # trained model (not versioned, see "Extraction model" below)
 ├── api/                  # main.py (FastAPI), db.py (PostgreSQL), pipeline.py → process()
 ├── samples/              # test documents and the expected output of each step
@@ -185,47 +185,67 @@ CREATE TABLE documents (
 
 `extract_fields()` combines two methods, because each one is strong where the other is weak.
 
-**Regex rules** (`extraction/rules.py`). EasyOCR returns separate text boxes, so the boxes are first grouped into visual lines (two boxes belong to the same line when their vertical spans overlap by at least half). The rules then read each field: the date, preferring the one labelled "date" and ignoring due dates; the invoice number written after its label ("Facture N°", "Invoice No", "#"); the total, from the line with the strongest total label ("Net à payer", "Total TTC", "Grand total", "Total"), skipping subtotal, VAT, cash and change lines; the currency; and the vendor name at the top of the page. The rules are precise when a value sits next to a clear label, but they only know the wordings they were written for.
+**Regex rules** (`extraction/rules.py`). EasyOCR returns separate text boxes, so the boxes are first grouped into visual lines (two boxes belong to the same line when their vertical spans overlap by at least half). The rules then read each field: the date, preferring the one labelled "date" and skipping the due dates it recognises; the invoice number written after its label ("Facture N°", "Invoice No", "#"); the total, from the line with the strongest total label ("Net à payer", "Total TTC", "Grand total", "Total"), skipping subtotal, VAT, cash and change lines; the currency; and the vendor name at the top of the page. The rules are precise when a value sits next to a clear label, but they only know the wordings they were written for.
 
-**LayoutLM model** (`extraction/model.py`). [LayoutLM](https://huggingface.co/microsoft/layoutlm-base-uncased) is a transformer that reads each word together with its position on the page. It was fine-tuned for named entity recognition on [SROIE](https://huggingface.co/datasets/trng1305/sroie_dataset), a dataset of scanned receipts in which every word is labelled COMPANY, DATE, ADDRESS, TOTAL or other. Long documents are split into overlapping chunks of 512 tokens so that the bottom of a long receipt is never cut off. Training details are in `extraction/training/train_model.ipynb`: 626 training receipts (10% kept for validation), 10 epochs, learning rate 5e-5, and the epoch with the best validation F1 kept.
+**LayoutLM model** (`extraction/model.py`). [LayoutLM](https://huggingface.co/microsoft/layoutlm-base-uncased) is a transformer that reads each word together with its position on the page. It was fine-tuned for named entity recognition, labelling every word as COMPANY, DATE, ADDRESS, TOTAL, INVOICE_NUMBER or other, on two sources:
 
-**Combination** (`extraction/extractor.py`). A value the rules found next to an explicit label (confidence ≥ 0.9) is kept; otherwise the answer with the higher confidence wins. The invoice number and the currency always come from the rules, since SROIE does not label them.
+- [SROIE](https://huggingface.co/datasets/trng1305/sroie_dataset), 626 scanned receipts in English with a label for every word;
+- 900 generated French invoices and receipts (`extraction/training/generate_training_data.py`), because SROIE alone does not prepare the model for French invoices: other language, other layout, no invoice number. The documents vary the vendors, the label wordings, the layouts, the fonts and the number formats, and include OCR-like errors (lost accents, `O` for `0`, misread `°`). Each word's label is known from how the document was built.
+
+Long documents are split into overlapping chunks of 512 tokens so that the bottom of a long receipt is never cut off. Training details are in `extraction/training/train_model.ipynb`: 10% of each source kept for validation, 6 epochs, learning rate 5e-5, and the epoch with the best validation F1 kept (0.981).
+
+**Combination** (`extraction/extractor.py`). For each field, the model gives the answer, and the rules fill in what the model did not find. The currency always comes from the rules, since the model does not predict it. This rule was chosen on the validation documents (`evaluation/compare_combination_rules.py`), not on the test sets: among four ways of combining the two, the earlier rule, which trusted the rules whenever a value sat next to an explicit label, scored 97.3% on average, against 98.5% for this one, because the rules took due dates for invoice dates.
 
 ### Results
 
-On the **SROIE test set**, 347 real receipts never seen during training (field accuracy, from the run saved in the training notebook; the date is evaluated on the 339 receipts whose correct date could be read):
+The extraction is tested on three sets of documents. None of them was used for training or to choose the combination rule:
+
+- the **SROIE test set**: 347 real receipts;
+- the **held-out documents**: 200 generated French invoices and receipts that use label wordings ("Total à régler", "Référence", "Date d'émission", "Somme due"...), a layout and vendor names found neither in the training data nor in the rules. 36 of them also exist as images (26 scans and 10 tilted photos, in `samples/heldout/`) and go through the whole pipeline with EasyOCR;
+- **our sample documents** (`samples/synthetic/`): the 10 French invoices and 5 English receipts used to write the rules.
+
+Field accuracy on the **SROIE test set** (the date is evaluated on the 339 receipts whose correct date can be read; SROIE has no invoice numbers):
 
 | Field | Regex | Model | Model + regex |
 | --- | --- | --- | --- |
-| vendor_name | 60.2% | 91.4% | **92.2%** |
-| date | 99.1% | 97.3% | **100%** |
-| total | 84.4% | 90.5% | **92.5%** |
+| vendor_name | 60.2% | 93.4% | **93.7%** |
+| date | 99.1% | 99.7% | **100%** |
+| total | 84.4% | 93.9% | **95.4%** |
 
-At the entity level, on the same test set, the model reaches an F1 score of 0.923 (COMPANY 0.933, DATE 0.975, ADDRESS 0.908, TOTAL 0.878).
+Field accuracy on the **held-out documents**, from perfect text and from real OCR:
 
-On our **synthetic documents** (`samples/synthetic/`): 10 French invoices and 5 English receipts, a layout and a language the model was not trained on:
+| Field | Regex (text) | Model (text) | Model + regex (text) | Regex (OCR) | Model (OCR) | Model + regex (OCR) |
+| --- | --- | --- | --- | --- | --- | --- |
+| vendor_name | 93.0% | 100% | **100%** | 86.1% | 94.4% | **94.4%** |
+| date | 85.5% | 100% | **100%** | 75.0% | 94.4% | **94.4%** |
+| invoice_number | 0% | 98.5% | **98.5%** | 0% | 83.3% | **83.3%** |
+| total | 86.0% | 100% | **100%** | 77.8% | 91.7% | **91.7%** |
 
-| Field | Regex | Model | Model + regex |
-| --- | --- | --- | --- |
-| vendor_name | 100% | 73.3% | **100%** |
-| date | 100% | 73.3% | **100%** |
-| invoice_number | 100% | – | **100%** |
-| total | 100% | 60.0% | **100%** |
+On **our sample documents**, the combination is right on every field, from perfect text and from the real OCR of the 15 scans and 5 tilted photos. The rules alone are too, since they were written for these documents; the model alone gets 87% to 100% depending on the field.
 
-On real receipts, the model clearly beats the rules, above all on the vendor name (60% → 91%), which the rules can only guess from its position. On French invoices it does not generalise well on its own, and the rules make up for it. The combination is the best or equal best on every field of both test sets. The 100% of the rules on the synthetic documents is optimistic: the rules and these documents were written together and their OCR text is perfect.
+At the entity level, the model reaches an F1 score of 0.934 on the SROIE test set (COMPANY 0.932, DATE 0.986, ADDRESS 0.911, TOTAL 0.906) and 0.979 on the held-out documents (COMPANY 1.000, DATE 0.993, ADDRESS 0.947, TOTAL 1.000, INVOICE_NUMBER 0.992).
+
+The rules are precise on the wordings they were written for, but they do not generalise: on the held-out documents they miss every invoice number written after a label they do not know, and they often take the due date for the invoice date. The model learned from examples: it beats the rules on every field of the SROIE test set and the held-out documents, and keeps most of its accuracy on real OCR from scans and photos. The combination is the best or equal best on every field of every test set. Its remaining mistakes on real OCR are mostly invoice numbers without their prefix ("FAC-69536" read as "69536") and two receipts where the change was taken for the total.
+
+![Field accuracy of the regex rules, the model and their combination](evaluation/results/extraction_comparison.png)
 
 ![Training loss and validation F1 per epoch](evaluation/results/training_curves.png)
 
-![Field accuracy on the SROIE test set](evaluation/results/sroie_comparison.png)
-
-The full results are in `evaluation/results/`: the comparison tables (`results_sroie.csv`, `results_synthetic.csv`, `extraction_synthetic.csv`) and the per-entity report (`classification_report.txt`).
+The full results are in `evaluation/results/`: the comparisons of every document and field (`extraction_*.csv`), the per-entity report (`classification_report.txt`) and the tables saved by the training notebook (`results_*.csv`). The notebook's own "model + regex" numbers were computed with the earlier combination rule; the numbers above come from the evaluation scripts below, with the current rule.
 
 ### Evaluating and retraining
 
 ```bash
 python evaluation/evaluate_extraction.py              # regex vs model vs combination on samples/synthetic/
+python evaluation/evaluate_extraction.py --jsonl extraction/training/synthetic/heldout.jsonl --output evaluation/results/extraction_heldout.csv
+python evaluation/evaluate_extraction.py --sroie --output evaluation/results/extraction_sroie.csv   # needs: pip install datasets
+python evaluation/evaluate_pipeline.py --set heldout  # full pipeline with EasyOCR on samples/heldout/
+python evaluation/evaluate_pipeline.py                # full pipeline on samples/synthetic/ and the phone photos
+python evaluation/compare_combination_rules.py        # the comparison used to choose the combination rule
 python evaluation/evaluate_extraction.py --no-model   # the rules only
 ```
+
+The generated documents are already in the repository. To generate them again: `python -m extraction.training.generate_training_data --images` (the fonts installed on the computer change the boxes slightly).
 
 To get the trained model or retrain it, see [Extraction model](#extraction-model) under Getting started.
 
@@ -267,7 +287,7 @@ The trained model (`extraction/model/`, about 430 MB) is too large for GitHub, s
 4. Unzip `model.zip` inside the `extraction/` folder. Check that the files end up directly in `extraction/model/` (for example `extraction/model/config.json` and `extraction/model/model.safetensors`), not in `extraction/model/model/`. If there is an extra level, move the files up one folder.
 5. `results.zip` contains the result tables and charts of your run. Unzipping it into `evaluation/results/` replaces the results committed in the repository, so only do it if you want to update them.
 
-Each training run gives a very slightly different model, so the scores can differ by a point or two from the ones above. To check that the model is loaded:
+Each training run gives a very slightly different model, so the scores can differ by a point or two from the ones in [Results](#results). To check that the model is loaded:
 
 ```bash
 python evaluation/evaluate_extraction.py
@@ -307,7 +327,7 @@ The automated tests replace EasyOCR with a fake OCR that returns the OCR of `sam
 
 We designed the interfaces between the modules first: the function names, the input and output formats, the field names, the API endpoints and the database table. Each module was then developed independently on its own branch (`feat/preprocessing`, `feat/ocr-ui`, `feat/extraction`, `feat/api`) against those agreed formats, and merged into `main` through pull requests. The processing pipeline in `api/pipeline.py` connects the modules into a single flow.
 
-For field extraction, a regular-expression baseline was built first, so the full pipeline worked end to end early. A transformer model, fine-tuned for named entity recognition on the SROIE dataset of scanned receipts, was then added on top. Both approaches were compared field by field on our test documents.
+For field extraction, a regular-expression baseline was built first, so the full pipeline worked end to end early. A transformer model was then fine-tuned for named entity recognition on the SROIE receipts. On our French invoices it did worse than the rules, so we generated labelled French invoices and receipts to train it on, and a separate held-out set, with other wordings and layouts, to test it fairly. The two approaches and their combination were compared field by field on every test set.
 
 ## Contributors
 
