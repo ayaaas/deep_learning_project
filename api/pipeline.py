@@ -3,7 +3,7 @@
 process() est la seule fonction que l'API appelle. Elle enchaîne les trois
 modules de l'équipe :
   1. scan_document()  (preprocessing/, Aya)          → image redressée et nettoyée
-  2. run_ocr()        (ocr/, Nadya)                  → lignes de texte
+  2. process_document() (ocr/, Nadya)               → lignes de texte + image annotée
   3. extract_fields() (extraction/, Fatima Zahra)    → les 4 champs
 puis prépare les images de chaque étape pour l'interface.
 """
@@ -19,20 +19,22 @@ from preprocessing import scan_document      # → module d'Aya
 
 MAX_PREVIEW_WIDTH = 1000                     # → largeur max des images renvoyées à l'interface (en pixels)
 
-_run_ocr = None                              # → la fonction OCR, chargée seulement au premier appel
+_ocr_pipeline = None                         # → le pipeline OCR de Nadya, chargé seulement au premier appel
 
 
-def _get_run_ocr():
-    """Importe le module OCR au premier appel seulement.
+def _get_ocr_pipeline():
+    """Importe le pipeline OCR (ocr/pipeline.py) au premier appel seulement.
 
     EasyOCR charge ses modèles au moment de l'import (plusieurs secondes) :
     on évite ainsi de ralentir le démarrage de l'API.
+    process_document() lit le texte, remet les lignes dans l'ordre de lecture,
+    évalue la qualité et dessine les détections sur l'image.
     """
-    global _run_ocr
-    if _run_ocr is None:
-        from ocr.engine import run_ocr       # → module de Nadya
-        _run_ocr = run_ocr
-    return _run_ocr
+    global _ocr_pipeline
+    if _ocr_pipeline is None:
+        from ocr.pipeline import process_document   # → module de Nadya
+        _ocr_pipeline = process_document
+    return _ocr_pipeline
 
 
 def decode_image(image_bytes: bytes) -> np.ndarray:
@@ -75,11 +77,11 @@ def process(image_bytes: bytes, filename: str, run_ocr=None) -> dict:
 
     image_bytes : le contenu du fichier envoyé par l'utilisateur.
     filename : son nom (gardé pour la base de données).
-    run_ocr : pour les tests seulement, une autre fonction OCR à utiliser.
+    run_ocr : pour les tests seulement, une fonction OCR factice à utiliser à la place d'EasyOCR.
     Renvoie {"id", "filename", "corners", "images", "ocr", "extraction", "timings"} ;
     "id" vaut None ici : c'est l'API qui le remplit après l'enregistrement.
     """
-    run_ocr = run_ocr or _get_run_ocr()
+    ocr_pipeline = run_ocr or _get_ocr_pipeline()                  # → OCR factice pendant les tests
     timings = {}
 
     start = time.perf_counter()
@@ -88,8 +90,11 @@ def process(image_bytes: bytes, filename: str, run_ocr=None) -> dict:
     timings["preprocessing"] = round(time.perf_counter() - start, 3)
 
     start = time.perf_counter()
-    ocr = to_jsonable(run_ocr(scan["enhanced"]))                   # → 2. OCR sur l'image nettoyée
+    ocr_full = ocr_pipeline(scan["enhanced"], language="fr")       # → 2. OCR sur l'image nettoyée
     timings["ocr"] = round(time.perf_counter() - start, 3)
+
+    ocr_visualized = ocr_full.get("visualized_image")              # → image avec les mots encadrés (pour l'interface)
+    ocr = to_jsonable({k: v for k, v in ocr_full.items() if k != "visualized_image"})   # → pas d'image dans le JSON
 
     start = time.perf_counter()
     extraction = extract_fields(ocr)                               # → 3. extraction des champs
@@ -102,6 +107,8 @@ def process(image_bytes: bytes, filename: str, run_ocr=None) -> dict:
         "warped": to_base64_png(scan["warped"]),
         "enhanced": to_base64_png(scan["enhanced"]),
     }
+    if ocr_visualized is not None:
+        images["ocr_visualized"] = to_base64_png(ocr_visualized)
     return {
         "id": None,
         "filename": filename,

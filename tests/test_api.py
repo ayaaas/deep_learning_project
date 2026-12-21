@@ -26,7 +26,7 @@ def client():
         db.list_documents()
     except Exception:
         pytest.skip("Base PostgreSQL non disponible : lancer docker compose up -d")
-    pipeline._run_ocr = lambda image: SAMPLE_OCR     # → remplace EasyOCR pendant les tests
+    pipeline._ocr_pipeline = lambda image, language="fr": SAMPLE_OCR     # → remplace EasyOCR pendant les tests
     return TestClient(app)
 
 
