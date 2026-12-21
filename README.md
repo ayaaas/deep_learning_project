@@ -227,7 +227,7 @@ python evaluation/evaluate_extraction.py              # regex vs model vs combin
 python evaluation/evaluate_extraction.py --no-model   # the rules only
 ```
 
-To retrain the model, open `extraction/training/train_model.ipynb` in Google Colab with a T4 GPU and run all the cells (about 15 minutes). Then unzip the downloaded `model.zip` into `extraction/`.
+To get the trained model or retrain it, see [Extraction model](#extraction-model) under Getting started.
 
 ## Getting started
 
@@ -259,7 +259,21 @@ API_URL=http://localhost:8000
 
 ### Extraction model
 
-The trained model is too large for GitHub, so it is not part of the repository. To use it, either unzip the shared `model.zip` into `extraction/model/`, or train it yourself by running `extraction/training/train_model.ipynb` on Google Colab with a GPU and downloading the result. Without the model, field extraction falls back to regular expressions only.
+The trained model (`extraction/model/`, about 430 MB) is too large for GitHub, so it is not part of the repository. Without it, field extraction still works with the regular expressions only. To get it, train it on Google Colab (about 15 minutes):
+
+1. In [Google Colab](https://colab.research.google.com), open File → Open notebook → GitHub, enter `https://github.com/ayaaas/deep_learning_project` and open `extraction/training/train_model.ipynb`.
+2. Select Runtime → Change runtime type → **T4 GPU**.
+3. Select Runtime → **Run all**. If Colab asks to restart after the installation cell, restart and run all again. At the end, two files are downloaded: `model.zip` and `results.zip`. Wait for `model.zip` to finish before closing the tab.
+4. Unzip `model.zip` inside the `extraction/` folder. Check that the files end up directly in `extraction/model/` (for example `extraction/model/config.json` and `extraction/model/model.safetensors`), not in `extraction/model/model/`. If there is an extra level, move the files up one folder.
+5. `results.zip` contains the result tables and charts of your run. Unzipping it into `evaluation/results/` replaces the results committed in the repository, so only do it if you want to update them.
+
+Each training run gives a very slightly different model, so the scores can differ by a point or two from the ones above. To check that the model is loaded:
+
+```bash
+python evaluation/evaluate_extraction.py
+```
+
+When the model is loaded, the evaluation shows three columns: regex, model, and model + regex. Do not commit `extraction/model/`: it is already listed in `.gitignore`.
 
 ### Running the application
 
