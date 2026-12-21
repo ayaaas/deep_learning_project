@@ -11,7 +11,7 @@ with open("samples/synthetic/invoice_fr_01_ocr.json", encoding="utf-8") as f:
     SAMPLE_OCR = json.load(f)
 
 
-def fake_ocr(image):
+def fake_ocr(image, language="fr"):
     """Remplace EasyOCR pendant le test : renvoie toujours l'OCR de invoice_fr_01."""
     return SAMPLE_OCR
 
