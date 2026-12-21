@@ -1,0 +1,37 @@
+file,image,group,doc_type,vendor_name,date,invoice_number,total,currency
+heldout_invoice_01,heldout_invoice_01.png,scans,invoice,Comptoir Ifrane,2025-06-12,416/25,49007.86,MAD
+heldout_photo_01,heldout_photo_01.jpg,photos,invoice,Comptoir Ifrane,2025-06-12,416/25,49007.86,MAD
+heldout_invoice_02,heldout_invoice_02.png,scans,invoice,Salon Nour et Cie,2024-10-03,FAC-1515,36231.34,EUR
+heldout_photo_02,heldout_photo_02.jpg,photos,invoice,Salon Nour et Cie,2024-10-03,FAC-1515,36231.34,EUR
+heldout_invoice_03,heldout_invoice_03.png,scans,invoice,Studio Nour SARL,2025-01-06,FAC-77850,12690.19,
+heldout_photo_03,heldout_photo_03.jpg,photos,invoice,Studio Nour SARL,2025-01-06,FAC-77850,12690.19,
+heldout_invoice_04,heldout_invoice_04.png,scans,invoice,Épicerie Chraibi Import Export,2025-11-03,FAC-36609,24959.99,MAD
+heldout_photo_04,heldout_photo_04.jpg,photos,invoice,Épicerie Chraibi Import Export,2025-11-03,FAC-36609,24959.99,MAD
+heldout_invoice_05,heldout_invoice_05.png,scans,invoice,Dar Ouarzazate Import Export,2026-06-26,FAC-45065,31456.44,EUR
+heldout_photo_05,heldout_photo_05.jpg,photos,invoice,Dar Ouarzazate Import Export,2026-06-26,FAC-45065,31456.44,EUR
+heldout_invoice_06,heldout_invoice_06.png,scans,invoice,Dar du Sud,2026-04-03,FAC-69536,5431.27,EUR
+heldout_photo_06,heldout_photo_06.jpg,photos,invoice,Dar du Sud,2026-04-03,FAC-69536,5431.27,EUR
+heldout_invoice_07,heldout_invoice_07.png,scans,invoice,Entreprise Ouarzazate et Cie,2024-07-01,FAC-49045,19117.31,MAD
+heldout_photo_07,heldout_photo_07.jpg,photos,invoice,Entreprise Ouarzazate et Cie,2024-07-01,FAC-49045,19117.31,MAD
+heldout_invoice_08,heldout_invoice_08.png,scans,invoice,Studio Yasmine SARL,2026-02-06,FA71825,26757.97,MAD
+heldout_photo_08,heldout_photo_08.jpg,photos,invoice,Studio Yasmine SARL,2026-02-06,FA71825,26757.97,MAD
+heldout_invoice_09,heldout_invoice_09.png,scans,invoice,Menuiserie Yasmine SARL,2024-02-14,156/24,18671.02,
+heldout_photo_09,heldout_photo_09.jpg,photos,invoice,Menuiserie Yasmine SARL,2024-02-14,156/24,18671.02,
+heldout_invoice_10,heldout_invoice_10.png,scans,invoice,Menuiserie Chraibi,2025-01-05,2025/310,53366.41,
+heldout_photo_10,heldout_photo_10.jpg,photos,invoice,Menuiserie Chraibi,2025-01-05,2025/310,53366.41,
+heldout_invoice_11,heldout_invoice_11.png,scans,invoice,Maison El Kitab et Cie,2024-04-05,FAC-85884,749.98,MAD
+heldout_invoice_12,heldout_invoice_12.png,scans,invoice,Maison Andalous,2025-09-16,INV3412,14117.33,MAD
+heldout_invoice_13,heldout_invoice_13.png,scans,invoice,Atelier Lamrani,2025-04-14,2025/281,30249.52,
+heldout_invoice_14,heldout_invoice_14.png,scans,invoice,Droguerie Kenza,2025-07-27,FAC-78445,34276.64,EUR
+heldout_invoice_15,heldout_invoice_15.png,scans,invoice,Droguerie Andalous,2026-04-15,FAC-29645,41762.17,EUR
+heldout_invoice_16,heldout_invoice_16.png,scans,invoice,Les Délices El Kitab,2024-11-18,FA56511,3162.36,EUR
+heldout_invoice_17,heldout_invoice_17.png,scans,invoice,Atelier Saadi Import Export,2026-07-17,INV1788,24077.99,MAD
+heldout_invoice_18,heldout_invoice_18.png,scans,invoice,Dar Lamrani,2024-09-07,634/24,41660.15,EUR
+heldout_invoice_19,heldout_invoice_19.png,scans,invoice,Les Délices Lamrani Import Export,2026-09-18,FAC-62292,13753.21,EUR
+heldout_invoice_20,heldout_invoice_20.png,scans,invoice,Atelier Ifrane Import Export,2026-08-09,FA98604,41338.31,EUR
+heldout_receipt_21,heldout_receipt_21.png,scans,receipt,Salon Lamrani SARL,2025-03-05,27203,112.09,
+heldout_receipt_22,heldout_receipt_22.png,scans,receipt,Les Délices Kenza SARL,2025-03-24,28515,743.54,
+heldout_receipt_23,heldout_receipt_23.png,scans,receipt,Studio Saadi et Cie,2024-12-13,95850,593.92,
+heldout_receipt_24,heldout_receipt_24.png,scans,receipt,Dar Ouarzazate,2024-05-12,66026,685.57,
+heldout_receipt_25,heldout_receipt_25.png,scans,receipt,Salon El Kitab,2026-04-26,52022,118.84,
+heldout_receipt_26,heldout_receipt_26.png,scans,receipt,Comptoir El Kitab SARL,2025-03-21,11413,356.65,

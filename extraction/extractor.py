@@ -19,17 +19,19 @@ STRONG_RULE = 0.9    # → rules confidence from which a value found next to an 
 def merge_fields(rule_fields: dict, model_fields: dict = None, currency: str = None) -> dict:
     """Choose, for each field, between the rules and the model.
 
-    - invoice_number: always the rules (the training data has no invoice numbers);
-    - vendor_name, date, total: the rules when they found the value next to an
-      explicit label (confidence ≥ 0.9); otherwise the answer with the higher
-      confidence, so an unsure model does not replace a decent rule;
+    - each field: the rules when they found the value next to an explicit label
+      (confidence ≥ 0.9); otherwise the answer with the higher confidence, so an
+      unsure model does not replace a decent rule;
+    - a field the model does not predict (invoice_number with a model trained on
+      SROIE only) comes from the rules;
     - the currency always comes from the rules (the model does not predict it).
     """
     if not model_fields:                                            # → no model: the rules alone
         return rule_fields
-    merged = {"invoice_number": rule_fields["invoice_number"]}
-    for name in ("vendor_name", "date", "total"):
-        rule, model = rule_fields[name], model_fields[name]
+    merged = {}
+    for name in ("vendor_name", "date", "invoice_number", "total"):
+        rule = rule_fields[name]
+        model = model_fields.get(name) or {"value": None, "confidence": 0.0, "source": None}
         if rule["value"] is not None and rule["confidence"] >= STRONG_RULE:   # → strong rule: keep it
             merged[name] = rule
         elif model["value"] is not None and (rule["value"] is None or model["confidence"] > rule["confidence"]):
@@ -54,7 +56,7 @@ def extract_fields(ocr: dict, use_model: bool = True) -> dict:
     rows = build_rows(ocr)                                          # → OCR boxes grouped into rows of text, top to bottom
     rule_fields = extract_with_rules(rows)                          # → regex baseline for the four fields
     model = load_model() if use_model else None                     # → the trained model, if available
-    model_fields = model.predict_fields(ocr) if model else None     # → the model's vendor_name, date and total
+    model_fields = model.predict_fields(ocr) if model else None     # → the model's vendor_name, date, invoice_number and total
     currency = find_currency("\n".join(rows))                       # → currency written anywhere on the document
     return {
         "doc_type": detect_doc_type(rows),                          # → "invoice", "receipt" or "unknown"

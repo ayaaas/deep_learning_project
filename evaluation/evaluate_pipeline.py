@@ -6,10 +6,15 @@ the whole application pipeline on document images:
 and compares the fields with the correct values, for the three methods
 (regex, model, model + regex).
 
-Documents:
-  - scans:  samples/synthetic/*.png (correct values in ground_truth.csv);
-  - photos: samples/preprocessing_phone/phone_invoice_0N.jpg, tilted photos
-            of invoice_fr_0N.png, so their correct values are the same.
+Two sets of documents:
+  - synthetic (default):
+      scans:  samples/synthetic/*.png (correct values in ground_truth.csv);
+      photos: samples/preprocessing_phone/phone_invoice_0N.jpg, tilted photos
+              of invoice_fr_0N.png, so their correct values are the same.
+  - heldout (--set heldout): samples/heldout/, scans and tilted photos made by
+      extraction/training/generate_training_data.py with wordings, layouts and
+      vendor names that the model never trained on and the rules were never
+      written for.
 
 EasyOCR is slow on a CPU (several seconds per image), so each OCR result is
 saved in outputs/pipeline_ocr/ (ignored by git) and reused on the next run.
@@ -18,6 +23,7 @@ Run from the project root:
     python evaluation/evaluate_pipeline.py
     python evaluation/evaluate_pipeline.py --limit 3     # quick try on 3 documents per group
     python evaluation/evaluate_pipeline.py --refresh     # run the OCR again
+    python evaluation/evaluate_pipeline.py --set heldout
 """
 
 import argparse                              # → command-line options
@@ -34,11 +40,24 @@ from evaluation.evaluate_extraction import FIELDS, is_correct, predicted_values,
 from extraction.model import load_model        # noqa: E402 → the trained model (None if missing)
 
 TRUTH = ROOT / "samples" / "synthetic" / "ground_truth.csv"     # → correct values of the synthetic documents
+HELDOUT = ROOT / "samples" / "heldout"                          # → held-out images and their ground_truth.csv
 CACHE = ROOT / "outputs" / "pipeline_ocr"                       # → saved OCR results
 
 
+def heldout_documents(limit: int = None) -> list[dict]:
+    """The held-out images; their ground_truth.csv gives each image's file and group."""
+    with open(HELDOUT / "ground_truth.csv", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    docs = []
+    for group in ("scans", "photos"):
+        found = [{"group": group, "name": r["file"], "image": HELDOUT / r["image"], "truth": r}
+                 for r in rows if r["group"] == group]
+        docs += found[:limit] if limit else found                # → --limit keeps the first N of each group
+    return docs
+
+
 def documents(limit: int = None) -> list[dict]:
-    """Every image to test, with its group and its correct values."""
+    """Every synthetic image to test, with its group and its correct values."""
     with open(TRUTH, encoding="utf-8") as f:
         truth = {row["file"]: row for row in csv.DictReader(f)}  # → "invoice_fr_01" → its correct values
     docs = []
@@ -83,15 +102,17 @@ def print_table(title: str, rows: list[dict], methods: list[str]):
 
 def main():
     parser = argparse.ArgumentParser(description="Evaluate the extraction on real OCR output (full pipeline).")
+    parser.add_argument("--set", choices=["synthetic", "heldout"], default="synthetic", help="which documents to test")
     parser.add_argument("--limit", type=int, default=None, help="only the first N documents of each group")
     parser.add_argument("--refresh", action="store_true", help="run the OCR again instead of reusing saved results")
     parser.add_argument("--no-model", action="store_true", help="evaluate the regex rules only")
-    parser.add_argument("--output", default="evaluation/results/extraction_pipeline.csv", help="where to save every comparison")
+    parser.add_argument("--output", default=None, help="where to save every comparison")
     args = parser.parse_args()
+    output = args.output or f"evaluation/results/extraction_pipeline_{args.set}.csv"   # → one file per set
 
     model = None if args.no_model else load_model()             # → the trained model, if available
     methods = ["regex", "model", "model + regex"] if model else ["regex"]
-    docs = documents(args.limit)
+    docs = heldout_documents(args.limit) if args.set == "heldout" else documents(args.limit)
     start = time.perf_counter()
 
     rows, timings = [], []
@@ -102,7 +123,7 @@ def main():
         for method in methods:
             predicted = predicted_values(run_method(method, ocr, model))   # → the fields found by this method
             for field in FIELDS:
-                if predicts(method, field):
+                if predicts(method, field, model):
                     rows.append({"method": method, "group": doc["group"], "name": doc["name"], "field": field,
                                  "expected": doc["truth"][field], "predicted": predicted[field],
                                  "correct": is_correct(field, doc["truth"][field], predicted[field])})
@@ -126,13 +147,13 @@ def main():
                 print(f"Average {step} time: {sum(values) / len(values):.2f} s")
     print(f"Total run time: {time.perf_counter() - start:.0f} s")
 
-    output = ROOT / args.output
-    output.parent.mkdir(parents=True, exist_ok=True)
-    with open(output, "w", newline="", encoding="utf-8") as f:
+    path = ROOT / output
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=["method", "group", "name", "field", "expected", "predicted", "correct"])
         writer.writeheader()
         writer.writerows(rows)
-    print(f"Details saved to {args.output}")
+    print(f"Details saved to {output}")
 
 
 if __name__ == "__main__":
