@@ -14,7 +14,7 @@ import logging                               # → to warn once when the model c
 import os                                    # → to read the EXTRACTION_MODEL_DIR environment variable
 from pathlib import Path                     # → file paths
 
-from .rules import AMOUNT, TITLE_WORDS, clean_name, dates_in, parse_amount   # → reuse the rules to read dates, amounts and names
+from .rules import AMOUNT, TITLE_WORDS, clean_name, dates_in, fix_ocr_digits, parse_amount   # → reuse the rules to read dates, amounts and names
 
 logger = logging.getLogger(__name__)         # → this module's logger
 
@@ -184,13 +184,13 @@ def fields_from_word_labels(words: list[str], labels: list[str], scores: list[fl
             fields["vendor_name"] = {"value": name, "confidence": round(score, 2), "source": "model"}
 
     for span in sorted([s for s in spans if s["type"] == "DATE"], key=lambda s: -s["score"]):   # → surest date first
-        found = dates_in(span["text"])                              # → the rules check it is a real date
+        found = dates_in(fix_ocr_digits(span["text"]))              # → the rules check it is a real date
         if found:
             fields["date"] = {"value": found[0], "confidence": round(span["score"], 2), "source": "model"}
             break
 
     for span in sorted([s for s in spans if s["type"] == "TOTAL"], key=lambda s: -s["score"]):  # → surest total first
-        amounts = [parse_amount(a) for a in AMOUNT.findall(span["text"])]   # → the rules read the amount
+        amounts = [parse_amount(a) for a in AMOUNT.findall(fix_ocr_digits(span["text"]))]   # → the rules read the amount
         amounts = [a for a in amounts if a is not None]
         if amounts:
             fields["total"] = {"value": round(amounts[-1], 2), "currency": None,
