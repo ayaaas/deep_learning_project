@@ -1,4 +1,4 @@
-,vendor_name,vendor_name (n),date,date (n),total,total (n)
-regex,1.0,15.0,1.0,15.0,1.0,15.0
-model,0.26666666666666666,15.0,0.7333333333333333,15.0,0.6,15.0
-model + regex,0.8,15.0,1.0,15.0,1.0,15.0
+,vendor_name,vendor_name (n),date,date (n),invoice_number,invoice_number (n),total,total (n)
+regex,1.0,15.0,1.0,15.0,1.0,15.0,1.0,15.0
+model,1.0,15.0,0.9333333333333333,15.0,0.8666666666666667,15.0,0.9333333333333333,15.0
+model + regex,1.0,15.0,1.0,15.0,1.0,15.0,1.0,15.0

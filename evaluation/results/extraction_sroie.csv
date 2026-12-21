@@ -1,0 +1,3100 @@
+method,file,field,expected,predicted,correct
+regex,sroie_000,vendor_name,OJC MARKETING SDN BHD,OJC MARKETING SDN BHD,True
+regex,sroie_000,date,2019-01-15,2019-01-15,True
+regex,sroie_000,total,193.0,193.0,True
+model,sroie_000,vendor_name,OJC MARKETING SDN BHD,OJC MARKETING SDN BHD,True
+model,sroie_000,date,2019-01-15,2019-01-15,True
+model,sroie_000,total,193.0,193.0,True
+model + regex,sroie_000,vendor_name,OJC MARKETING SDN BHD,OJC MARKETING SDN BHD,True
+model + regex,sroie_000,date,2019-01-15,2019-01-15,True
+model + regex,sroie_000,total,193.0,193.0,True
+regex,sroie_001,vendor_name,OJC MARKETING SDN BHD,OJC MARKETING SDN BHD,True
+regex,sroie_001,date,2019-01-02,2019-01-02,True
+regex,sroie_001,total,170.0,170.0,True
+model,sroie_001,vendor_name,OJC MARKETING SDN BHD,OJC MARKETING SDN BHD,True
+model,sroie_001,date,2019-01-02,2019-01-02,True
+model,sroie_001,total,170.0,170.0,True
+model + regex,sroie_001,vendor_name,OJC MARKETING SDN BHD,OJC MARKETING SDN BHD,True
+model + regex,sroie_001,date,2019-01-02,2019-01-02,True
+model + regex,sroie_001,total,170.0,170.0,True
+regex,sroie_002,vendor_name,PERNIAGAAN ZHENG HUI,PERNIAGAAN ZHENG HUI,True
+regex,sroie_002,date,2018-02-09,2018-02-09,True
+regex,sroie_002,total,436.2,436.2,True
+model,sroie_002,vendor_name,PERNIAGAAN ZHENG HUI,PERNIAGAAN ZHENG HUI,True
+model,sroie_002,date,2018-02-09,2018-02-09,True
+model,sroie_002,total,436.2,436.2,True
+model + regex,sroie_002,vendor_name,PERNIAGAAN ZHENG HUI,PERNIAGAAN ZHENG HUI,True
+model + regex,sroie_002,date,2018-02-09,2018-02-09,True
+model + regex,sroie_002,total,436.2,436.2,True
+regex,sroie_003,vendor_name,PETRON BKT LANJAN SB,PETRON BKT LANJAN SB,True
+regex,sroie_003,date,2018-02-01,2018-02-01,True
+regex,sroie_003,total,4.9,6.0,False
+model,sroie_003,vendor_name,PETRON BKT LANJAN SB,PETRON BKT LANJAN SB ALSERKAM ENTERPRISE,False
+model,sroie_003,date,2018-02-01,2018-02-01,True
+model,sroie_003,total,4.9,4.9,True
+model + regex,sroie_003,vendor_name,PETRON BKT LANJAN SB,PETRON BKT LANJAN SB ALSERKAM ENTERPRISE,False
+model + regex,sroie_003,date,2018-02-01,2018-02-01,True
+model + regex,sroie_003,total,4.9,4.9,True
+regex,sroie_004,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+regex,sroie_004,date,2018-01-18,2018-01-18,True
+regex,sroie_004,total,38.9,2.2,False
+model,sroie_004,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model,sroie_004,date,2018-01-18,2018-01-18,True
+model,sroie_004,total,38.9,38.9,True
+model + regex,sroie_004,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model + regex,sroie_004,date,2018-01-18,2018-01-18,True
+model + regex,sroie_004,total,38.9,38.9,True
+regex,sroie_005,vendor_name,SIN LIANHAP SON BHD,SIN LIANHAP SON BHD,True
+regex,sroie_005,date,2018-02-05,2018-02-05,True
+regex,sroie_005,total,7.3,7.3,True
+model,sroie_005,vendor_name,SIN LIANHAP SON BHD,SIN LIANHAP SON BHD,True
+model,sroie_005,date,2018-02-05,2018-02-05,True
+model,sroie_005,total,7.3,7.3,True
+model + regex,sroie_005,vendor_name,SIN LIANHAP SON BHD,SIN LIANHAP SON BHD,True
+model + regex,sroie_005,date,2018-02-05,2018-02-05,True
+model + regex,sroie_005,total,7.3,7.3,True
+regex,sroie_006,vendor_name,CROSS CHANNEL NETWORK SDN. BHD,CROSS CHANNEL NETWORK SDN. BHD,True
+regex,sroie_006,date,2018-01-29,2018-01-29,True
+regex,sroie_006,total,6.35,6.36,False
+model,sroie_006,vendor_name,CROSS CHANNEL NETWORK SDN. BHD,CROSS CHANNEL NETWORK SDN. BHD,True
+model,sroie_006,date,2018-01-29,2018-01-29,True
+model,sroie_006,total,6.35,6.35,True
+model + regex,sroie_006,vendor_name,CROSS CHANNEL NETWORK SDN. BHD,CROSS CHANNEL NETWORK SDN. BHD,True
+model + regex,sroie_006,date,2018-01-29,2018-01-29,True
+model + regex,sroie_006,total,6.35,6.35,True
+regex,sroie_007,vendor_name,CROSS CHANNEL NETWORK SDN. BHD,CROSS CHANNEL NETWORK SDN. BHD,True
+regex,sroie_007,date,2017-12-31,2017-12-31,True
+regex,sroie_007,total,7.95,7.95,True
+model,sroie_007,vendor_name,CROSS CHANNEL NETWORK SDN. BHD,CROSS CHANNEL NETWORK SDN. BHD,True
+model,sroie_007,date,2017-12-31,2017-12-31,True
+model,sroie_007,total,7.95,7.95,True
+model + regex,sroie_007,vendor_name,CROSS CHANNEL NETWORK SDN. BHD,CROSS CHANNEL NETWORK SDN. BHD,True
+model + regex,sroie_007,date,2017-12-31,2017-12-31,True
+model + regex,sroie_007,total,7.95,7.95,True
+regex,sroie_008,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+regex,sroie_008,date,2018-01-08,2018-01-08,True
+regex,sroie_008,total,8.0,8.0,True
+model,sroie_008,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+model,sroie_008,date,2018-01-08,2018-01-08,True
+model,sroie_008,total,8.0,8.0,True
+model + regex,sroie_008,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+model + regex,sroie_008,date,2018-01-08,2018-01-08,True
+model + regex,sroie_008,total,8.0,8.0,True
+regex,sroie_009,vendor_name,LIGHTROOM GALLERY SDN BHD,LIGHTROOM GALLERY SDN BHD,True
+regex,sroie_009,date,2017-11-20,2017-11-20,True
+regex,sroie_009,total,278.8,278.8,True
+model,sroie_009,vendor_name,LIGHTROOM GALLERY SDN BHD,LIGHTROOM GALLERY SDN BHD,True
+model,sroie_009,date,2017-11-20,2017-11-20,True
+model,sroie_009,total,278.8,278.8,True
+model + regex,sroie_009,vendor_name,LIGHTROOM GALLERY SDN BHD,LIGHTROOM GALLERY SDN BHD,True
+model + regex,sroie_009,date,2017-11-20,2017-11-20,True
+model + regex,sroie_009,total,278.8,278.8,True
+regex,sroie_010,vendor_name,99 SPEED MART S/B,TAMAN BERKELEY,False
+regex,sroie_010,date,2017-11-20,2017-11-20,True
+regex,sroie_010,total,169.8,169.78,False
+model,sroie_010,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_010,date,2017-11-20,2017-11-20,True
+model,sroie_010,total,169.8,169.8,True
+model + regex,sroie_010,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_010,date,2017-11-20,2017-11-20,True
+model + regex,sroie_010,total,169.8,169.8,True
+regex,sroie_011,vendor_name,SECURE PARKING CORPORATION S/B,SECURE PARKING,False
+regex,sroie_011,date,2018-03-23,2018-03-23,True
+regex,sroie_011,total,1.0,23.03,False
+model,sroie_011,vendor_name,SECURE PARKING CORPORATION S/B,SECURE PARKING CORPORATION S/B,True
+model,sroie_011,date,2018-03-23,2018-03-23,True
+model,sroie_011,total,1.0,,False
+model + regex,sroie_011,vendor_name,SECURE PARKING CORPORATION S/B,SECURE PARKING CORPORATION S/B,True
+model + regex,sroie_011,date,2018-03-23,2018-03-23,True
+model + regex,sroie_011,total,1.0,23.03,False
+regex,sroie_012,vendor_name,LIGHTROOM GALLERY SDN BHD,LIGHTROOM GALLERY SDN BHD,True
+regex,sroie_012,date,2017-11-20,2017-11-20,True
+regex,sroie_012,total,278.8,278.8,True
+model,sroie_012,vendor_name,LIGHTROOM GALLERY SDN BHD,LIGHTROOM GALLERY SDN BHD,True
+model,sroie_012,date,2017-11-20,2017-11-20,True
+model,sroie_012,total,278.8,278.8,True
+model + regex,sroie_012,vendor_name,LIGHTROOM GALLERY SDN BHD,LIGHTROOM GALLERY SDN BHD,True
+model + regex,sroie_012,date,2017-11-20,2017-11-20,True
+model + regex,sroie_012,total,278.8,278.8,True
+regex,sroie_013,vendor_name,Old Town Kopitiam Sdn Bhd,Old Town Kopitiam Sdn Bhd (716269-X),False
+regex,sroie_013,total,30.25,30.25,True
+model,sroie_013,vendor_name,Old Town Kopitiam Sdn Bhd,Old Town Kopitiam Sdn Bhd,True
+model,sroie_013,total,30.25,,False
+model + regex,sroie_013,vendor_name,Old Town Kopitiam Sdn Bhd,Old Town Kopitiam Sdn Bhd,True
+model + regex,sroie_013,total,30.25,30.25,True
+regex,sroie_014,vendor_name,UROKO JAPANESE CUISINE SDN BHD,UROKO JAPANESE CUISINE SDN BHD,True
+regex,sroie_014,date,2018-03-20,2018-03-20,True
+regex,sroie_014,total,53.0,53.0,True
+model,sroie_014,vendor_name,UROKO JAPANESE CUISINE SDN BHD,UROKO JAPANESE CUISINE SDN BHD,True
+model,sroie_014,date,2018-03-20,2018-03-20,True
+model,sroie_014,total,53.0,53.0,True
+model + regex,sroie_014,vendor_name,UROKO JAPANESE CUISINE SDN BHD,UROKO JAPANESE CUISINE SDN BHD,True
+model + regex,sroie_014,date,2018-03-20,2018-03-20,True
+model + regex,sroie_014,total,53.0,53.0,True
+regex,sroie_015,vendor_name,TEO HENG STATIONERY & BOOKS,TEO HENG STATIONERY & BOOKS,True
+regex,sroie_015,date,2018-01-27,2018-01-27,True
+regex,sroie_015,total,27.35,27.35,True
+model,sroie_015,vendor_name,TEO HENG STATIONERY & BOOKS,TEO HENG STATIONERY & BOOKS,True
+model,sroie_015,date,2018-01-27,2018-01-27,True
+model,sroie_015,total,27.35,27.35,True
+model + regex,sroie_015,vendor_name,TEO HENG STATIONERY & BOOKS,TEO HENG STATIONERY & BOOKS,True
+model + regex,sroie_015,date,2018-01-27,2018-01-27,True
+model + regex,sroie_015,total,27.35,27.35,True
+regex,sroie_016,vendor_name,TED HENG STATIONERY & BOOKS,TED HENG STATIONERY & BOOKS,True
+regex,sroie_016,date,2018-03-15,2018-03-15,True
+regex,sroie_016,total,127.2,127.2,True
+model,sroie_016,vendor_name,TED HENG STATIONERY & BOOKS,TED HENG STATIONERY & BOOKS,True
+model,sroie_016,date,2018-03-15,2018-03-15,True
+model,sroie_016,total,127.2,127.2,True
+model + regex,sroie_016,vendor_name,TED HENG STATIONERY & BOOKS,TED HENG STATIONERY & BOOKS,True
+model + regex,sroie_016,date,2018-03-15,2018-03-15,True
+model + regex,sroie_016,total,127.2,127.2,True
+regex,sroie_017,vendor_name,TED HENG STATIONERY & BOOKS,TED HENG STATIONERY & BOOKS,True
+regex,sroie_017,date,2018-01-29,2018-01-29,True
+regex,sroie_017,total,1.05,1.05,True
+model,sroie_017,vendor_name,TED HENG STATIONERY & BOOKS,TED HENG STATIONERY & BOOKS,True
+model,sroie_017,date,2018-01-29,2018-01-29,True
+model,sroie_017,total,1.05,1.05,True
+model + regex,sroie_017,vendor_name,TED HENG STATIONERY & BOOKS,TED HENG STATIONERY & BOOKS,True
+model + regex,sroie_017,date,2018-01-29,2018-01-29,True
+model + regex,sroie_017,total,1.05,1.05,True
+regex,sroie_018,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+regex,sroie_018,date,2018-01-02,2018-01-02,True
+regex,sroie_018,total,4.2,4.2,True
+model,sroie_018,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+model,sroie_018,date,2018-01-02,2018-01-02,True
+model,sroie_018,total,4.2,4.2,True
+model + regex,sroie_018,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+model + regex,sroie_018,date,2018-01-02,2018-01-02,True
+model + regex,sroie_018,total,4.2,4.2,True
+regex,sroie_019,vendor_name,F&P PHARMACY,F&P PHARMACY,True
+regex,sroie_019,date,2018-03-02,2018-03-02,True
+regex,sroie_019,total,31.9,31.9,True
+model,sroie_019,vendor_name,F&P PHARMACY,F&P PHARMACY,True
+model,sroie_019,date,2018-03-02,2018-03-02,True
+model,sroie_019,total,31.9,31.9,True
+model + regex,sroie_019,vendor_name,F&P PHARMACY,F&P PHARMACY,True
+model + regex,sroie_019,date,2018-03-02,2018-03-02,True
+model + regex,sroie_019,total,31.9,31.9,True
+regex,sroie_020,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_020,date,2018-03-07,2018-03-07,True
+regex,sroie_020,total,8.2,8.2,True
+model,sroie_020,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_020,date,2018-03-07,2018-03-07,True
+model,sroie_020,total,8.2,8.2,True
+model + regex,sroie_020,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_020,date,2018-03-07,2018-03-07,True
+model + regex,sroie_020,total,8.2,8.2,True
+regex,sroie_021,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_021,date,2018-03-13,2018-03-13,True
+regex,sroie_021,total,8.2,8.2,True
+model,sroie_021,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_021,date,2018-03-13,2018-03-13,True
+model,sroie_021,total,8.2,8.2,True
+model + regex,sroie_021,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_021,date,2018-03-13,2018-03-13,True
+model + regex,sroie_021,total,8.2,8.2,True
+regex,sroie_022,vendor_name,PASAR MINI JIN SENG,PASAR MINI JIN SENG,True
+regex,sroie_022,date,2018-03-03,2018-03-03,True
+regex,sroie_022,total,33.8,50.0,False
+model,sroie_022,vendor_name,PASAR MINI JIN SENG,PASAR MINI JIN SENG,True
+model,sroie_022,date,2018-03-03,2018-03-03,True
+model,sroie_022,total,33.8,33.8,True
+model + regex,sroie_022,vendor_name,PASAR MINI JIN SENG,PASAR MINI JIN SENG,True
+model + regex,sroie_022,date,2018-03-03,2018-03-03,True
+model + regex,sroie_022,total,33.8,33.8,True
+regex,sroie_023,vendor_name,YHM Aeon Tebrau City,YHM Aeon Tebrau City,True
+regex,sroie_023,date,2018-03-11,2018-03-11,True
+regex,sroie_023,total,49.7,49.7,True
+model,sroie_023,vendor_name,YHM Aeon Tebrau City,YHM Aeon Tebrau City,True
+model,sroie_023,date,2018-03-11,2018-03-11,True
+model,sroie_023,total,49.7,49.7,True
+model + regex,sroie_023,vendor_name,YHM Aeon Tebrau City,YHM Aeon Tebrau City,True
+model + regex,sroie_023,date,2018-03-11,2018-03-11,True
+model + regex,sroie_023,total,49.7,49.7,True
+regex,sroie_024,vendor_name,GRAND COMPANIONS SON BHD,RESTAURANT,False
+regex,sroie_024,total,269.4,269.4,True
+model,sroie_024,vendor_name,GRAND COMPANIONS SON BHD,GRAND COMPANIONS SON BHD,True
+model,sroie_024,total,269.4,269.4,True
+model + regex,sroie_024,vendor_name,GRAND COMPANIONS SON BHD,GRAND COMPANIONS SON BHD,True
+model + regex,sroie_024,total,269.4,269.4,True
+regex,sroie_025,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_025,date,2018-03-26,2018-03-26,True
+regex,sroie_025,total,8.2,8.2,True
+model,sroie_025,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_025,date,2018-03-26,2018-03-26,True
+model,sroie_025,total,8.2,8.2,True
+model + regex,sroie_025,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_025,date,2018-03-26,2018-03-26,True
+model + regex,sroie_025,total,8.2,8.2,True
+regex,sroie_026,vendor_name,YONG TAT HARDWARE TRADING,YONG TAT HARDWARE TRADING,True
+regex,sroie_026,date,2018-03-13,2018-03-13,True
+regex,sroie_026,total,72.0,72.0,True
+model,sroie_026,vendor_name,YONG TAT HARDWARE TRADING,YONG TAT HARDWARE TRADING,True
+model,sroie_026,date,2018-03-13,2018-03-13,True
+model,sroie_026,total,72.0,72.0,True
+model + regex,sroie_026,vendor_name,YONG TAT HARDWARE TRADING,YONG TAT HARDWARE TRADING,True
+model + regex,sroie_026,date,2018-03-13,2018-03-13,True
+model + regex,sroie_026,total,72.0,72.0,True
+regex,sroie_027,vendor_name,Triple Six Point Enterprise 666,Triple Six Point Enterprise 666,True
+regex,sroie_027,date,2018-03-22,2018-03-22,True
+regex,sroie_027,total,22.6,22.6,True
+model,sroie_027,vendor_name,Triple Six Point Enterprise 666,Triple Six Point Enterprise 666,True
+model,sroie_027,date,2018-03-22,2018-03-22,True
+model,sroie_027,total,22.6,22.6,True
+model + regex,sroie_027,vendor_name,Triple Six Point Enterprise 666,Triple Six Point Enterprise 666,True
+model + regex,sroie_027,date,2018-03-22,2018-03-22,True
+model + regex,sroie_027,total,22.6,22.6,True
+regex,sroie_028,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_028,date,2018-03-25,2018-03-25,True
+regex,sroie_028,total,8.5,8.5,True
+model,sroie_028,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_028,date,2018-03-25,2018-03-25,True
+model,sroie_028,total,8.5,8.5,True
+model + regex,sroie_028,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_028,date,2018-03-25,2018-03-25,True
+model + regex,sroie_028,total,8.5,8.5,True
+regex,sroie_029,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_029,date,2018-03-20,2018-03-20,True
+regex,sroie_029,total,6.6,6.6,True
+model,sroie_029,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_029,date,2018-03-20,2018-03-20,True
+model,sroie_029,total,6.6,6.6,True
+model + regex,sroie_029,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_029,date,2018-03-20,2018-03-20,True
+model + regex,sroie_029,total,6.6,6.6,True
+regex,sroie_030,vendor_name,CONTENTO,,False
+regex,sroie_030,date,2018-03-20,2018-03-20,True
+regex,sroie_030,total,21.6,21.6,True
+model,sroie_030,vendor_name,CONTENTO,CONTENTO,True
+model,sroie_030,date,2018-03-20,2018-03-20,True
+model,sroie_030,total,21.6,21.6,True
+model + regex,sroie_030,vendor_name,CONTENTO,CONTENTO,True
+model + regex,sroie_030,date,2018-03-20,2018-03-20,True
+model + regex,sroie_030,total,21.6,21.6,True
+regex,sroie_031,vendor_name,BENS INDEPENDENT GROCER SDN. BHD,BENS INDEPENDENT GROCER SDN. BHD,True
+regex,sroie_031,date,2018-03-09,2018-03-09,True
+regex,sroie_031,total,133.7,133.7,True
+model,sroie_031,vendor_name,BENS INDEPENDENT GROCER SDN. BHD,Der's Independent Grocer BENS INDEPENDENT GROCER SDN. BHD,False
+model,sroie_031,date,2018-03-09,2018-03-09,True
+model,sroie_031,total,133.7,133.7,True
+model + regex,sroie_031,vendor_name,BENS INDEPENDENT GROCER SDN. BHD,Der's Independent Grocer BENS INDEPENDENT GROCER SDN. BHD,False
+model + regex,sroie_031,date,2018-03-09,2018-03-09,True
+model + regex,sroie_031,total,133.7,133.7,True
+regex,sroie_032,vendor_name,BENS INDEPENDENT GROCER SDN. BHD,BENS INDEPENDENT GROCER SDN. BHD,True
+regex,sroie_032,date,2018-03-08,2018-03-08,True
+regex,sroie_032,total,81.0,81.0,True
+model,sroie_032,vendor_name,BENS INDEPENDENT GROCER SDN. BHD,Der's BENS INDEPENDENT GROCER SDN. BHD,False
+model,sroie_032,date,2018-03-08,2018-03-08,True
+model,sroie_032,total,81.0,81.0,True
+model + regex,sroie_032,vendor_name,BENS INDEPENDENT GROCER SDN. BHD,Der's BENS INDEPENDENT GROCER SDN. BHD,False
+model + regex,sroie_032,date,2018-03-08,2018-03-08,True
+model + regex,sroie_032,total,81.0,81.0,True
+regex,sroie_033,vendor_name,99 SPEED MART S/B,TAMAN BERKELEY,False
+regex,sroie_033,date,2018-03-10,2018-03-10,True
+regex,sroie_033,total,5.35,5.35,True
+model,sroie_033,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_033,date,2018-03-10,2018-03-10,True
+model,sroie_033,total,5.35,5.35,True
+model + regex,sroie_033,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_033,date,2018-03-10,2018-03-10,True
+model + regex,sroie_033,total,5.35,5.35,True
+regex,sroie_034,vendor_name,STAR GROCER SDN BHD,STAR GROCER SDN BHD (1171881-W),False
+regex,sroie_034,date,2018-03-25,2018-03-25,True
+regex,sroie_034,total,66.15,66.15,True
+model,sroie_034,vendor_name,STAR GROCER SDN BHD,STAR GROCER SDN BHD,True
+model,sroie_034,date,2018-03-25,2018-03-25,True
+model,sroie_034,total,66.15,66.15,True
+model + regex,sroie_034,vendor_name,STAR GROCER SDN BHD,STAR GROCER SDN BHD,True
+model + regex,sroie_034,date,2018-03-25,2018-03-25,True
+model + regex,sroie_034,total,66.15,66.15,True
+regex,sroie_035,vendor_name,PASARAYA BORONG PINTAR SDN BHD,SDN BHD,False
+regex,sroie_035,date,2018-03-09,2018-03-09,True
+regex,sroie_035,total,10.4,10.4,True
+model,sroie_035,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model,sroie_035,date,2018-03-09,2018-03-09,True
+model,sroie_035,total,10.4,10.4,True
+model + regex,sroie_035,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model + regex,sroie_035,date,2018-03-09,2018-03-09,True
+model + regex,sroie_035,total,10.4,10.4,True
+regex,sroie_036,vendor_name,PASARAYA BORONG PINTAR SDN BHD,SDN BHD,False
+regex,sroie_036,date,2018-03-14,2018-03-14,True
+regex,sroie_036,total,0.9,0.9,True
+model,sroie_036,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model,sroie_036,date,2018-03-14,2018-03-14,True
+model,sroie_036,total,0.9,0.9,True
+model + regex,sroie_036,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model + regex,sroie_036,date,2018-03-14,2018-03-14,True
+model + regex,sroie_036,total,0.9,0.9,True
+regex,sroie_037,vendor_name,RESTAURANT JIAWEI JIAWEI HOUSE,RESTAURANT JIAWEI,False
+regex,sroie_037,date,2018-02-23,2018-02-23,True
+regex,sroie_037,total,110.0,110.0,True
+model,sroie_037,vendor_name,RESTAURANT JIAWEI JIAWEI HOUSE,RESTAURANT JIAWEI JIAWEI HOUSE,True
+model,sroie_037,date,2018-02-23,2018-02-23,True
+model,sroie_037,total,110.0,,False
+model + regex,sroie_037,vendor_name,RESTAURANT JIAWEI JIAWEI HOUSE,RESTAURANT JIAWEI JIAWEI HOUSE,True
+model + regex,sroie_037,date,2018-02-23,2018-02-23,True
+model + regex,sroie_037,total,110.0,110.0,True
+regex,sroie_038,vendor_name,PASARAYA BORONG PINTAR SDN BHD,SDN BHD,False
+regex,sroie_038,date,2018-01-30,2018-01-30,True
+regex,sroie_038,total,1.7,1.7,True
+model,sroie_038,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model,sroie_038,date,2018-01-30,2018-01-30,True
+model,sroie_038,total,1.7,1.7,True
+model + regex,sroie_038,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model + regex,sroie_038,date,2018-01-30,2018-01-30,True
+model + regex,sroie_038,total,1.7,1.7,True
+regex,sroie_039,vendor_name,PASARAYA BORONG PINTAR SDN BHD,SDN BHD,False
+regex,sroie_039,date,2018-02-14,2018-02-14,True
+regex,sroie_039,total,1.45,1.45,True
+model,sroie_039,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model,sroie_039,date,2018-02-14,2018-02-14,True
+model,sroie_039,total,1.45,1.45,True
+model + regex,sroie_039,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model + regex,sroie_039,date,2018-02-14,2018-02-14,True
+model + regex,sroie_039,total,1.45,1.45,True
+regex,sroie_040,vendor_name,POPULAR BOOK CO. (M) SDN BHD,CO. (M) SDN BHD,False
+regex,sroie_040,date,2017-12-23,2017-12-23,True
+regex,sroie_040,total,140.65,140.65,True
+model,sroie_040,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model,sroie_040,date,2017-12-23,2017-12-23,True
+model,sroie_040,total,140.65,140.65,True
+model + regex,sroie_040,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model + regex,sroie_040,date,2017-12-23,2017-12-23,True
+model + regex,sroie_040,total,140.65,140.65,True
+regex,sroie_041,vendor_name,POPULAR BOOK CO. (M) SDN BHD,CO. (M) SDN BHD,False
+regex,sroie_041,date,2017-08-20,2017-09-03,False
+regex,sroie_041,total,5.05,56.0,False
+model,sroie_041,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model,sroie_041,date,2017-08-20,2017-08-20,True
+model,sroie_041,total,5.05,5.05,True
+model + regex,sroie_041,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model + regex,sroie_041,date,2017-08-20,2017-08-20,True
+model + regex,sroie_041,total,5.05,5.05,True
+regex,sroie_042,vendor_name,EVERGREEN LIGHT SON BHD,EVERGREEN LIGHT SON BHD,True
+regex,sroie_042,date,2017-07-10,2017-07-10,True
+regex,sroie_042,total,56.0,56.0,True
+model,sroie_042,vendor_name,EVERGREEN LIGHT SON BHD,EVERGREEN LIGHT SON BHD,True
+model,sroie_042,date,2017-07-10,2017-07-10,True
+model,sroie_042,total,56.0,56.0,True
+model + regex,sroie_042,vendor_name,EVERGREEN LIGHT SON BHD,EVERGREEN LIGHT SON BHD,True
+model + regex,sroie_042,date,2017-07-10,2017-07-10,True
+model + regex,sroie_042,total,56.0,56.0,True
+regex,sroie_043,vendor_name,HON HWA HARDWARE TRADING,Company Reg. No. : 001055194X,False
+regex,sroie_043,date,2017-04-28,2017-04-28,True
+regex,sroie_043,total,7.2,7.2,True
+model,sroie_043,vendor_name,HON HWA HARDWARE TRADING,HON HWA HARDWARE TRADING,True
+model,sroie_043,date,2017-04-28,2017-04-28,True
+model,sroie_043,total,7.2,7.2,True
+model + regex,sroie_043,vendor_name,HON HWA HARDWARE TRADING,HON HWA HARDWARE TRADING,True
+model + regex,sroie_043,date,2017-04-28,2017-04-28,True
+model + regex,sroie_043,total,7.2,7.2,True
+regex,sroie_044,vendor_name,HON HWA HARDWARE TRADING,Company Reg. No. : 001055194X,False
+regex,sroie_044,date,2017-02-11,2017-02-11,True
+regex,sroie_044,total,19.6,19.6,True
+model,sroie_044,vendor_name,HON HWA HARDWARE TRADING,HON HWA HARDWARE TRADING,True
+model,sroie_044,date,2017-02-11,2017-02-11,True
+model,sroie_044,total,19.6,19.6,True
+model + regex,sroie_044,vendor_name,HON HWA HARDWARE TRADING,HON HWA HARDWARE TRADING,True
+model + regex,sroie_044,date,2017-02-11,2017-02-11,True
+model + regex,sroie_044,total,19.6,19.6,True
+regex,sroie_045,vendor_name,HON HWA HARDWARE TRADING,Company Reg. No. : 001055194X,False
+regex,sroie_045,date,2017-01-05,2017-01-05,True
+regex,sroie_045,total,5.0,5.0,True
+model,sroie_045,vendor_name,HON HWA HARDWARE TRADING,HON HWA HARDWARE TRADING,True
+model,sroie_045,date,2017-01-05,2017-01-05,True
+model,sroie_045,total,5.0,5.0,True
+model + regex,sroie_045,vendor_name,HON HWA HARDWARE TRADING,HON HWA HARDWARE TRADING,True
+model + regex,sroie_045,date,2017-01-05,2017-01-05,True
+model + regex,sroie_045,total,5.0,5.0,True
+regex,sroie_046,vendor_name,EVERGREEN LIGHT SON BHD,EVERGREEN LIGHT SON BHD,True
+regex,sroie_046,date,2017-09-18,2017-09-18,True
+regex,sroie_046,total,26.0,26.0,True
+model,sroie_046,vendor_name,EVERGREEN LIGHT SON BHD,EVERGREEN LIGHT SON BHD,True
+model,sroie_046,date,2017-09-18,2017-09-18,True
+model,sroie_046,total,26.0,26.0,True
+model + regex,sroie_046,vendor_name,EVERGREEN LIGHT SON BHD,EVERGREEN LIGHT SON BHD,True
+model + regex,sroie_046,date,2017-09-18,2017-09-18,True
+model + regex,sroie_046,total,26.0,26.0,True
+regex,sroie_047,vendor_name,VIVOPAC MARKETING SDN BHD,VIVOPAC MARKETING SDN BHD (1070687-M),False
+regex,sroie_047,date,2017-01-17,2017-01-17,True
+regex,sroie_047,total,46.65,46.65,True
+model,sroie_047,vendor_name,VIVOPAC MARKETING SDN BHD,VIVOPAC MARKETING SDN BHD,True
+model,sroie_047,date,2017-01-17,2017-01-17,True
+model,sroie_047,total,46.65,46.65,True
+model + regex,sroie_047,vendor_name,VIVOPAC MARKETING SDN BHD,VIVOPAC MARKETING SDN BHD,True
+model + regex,sroie_047,date,2017-01-17,2017-01-17,True
+model + regex,sroie_047,total,46.65,46.65,True
+regex,sroie_048,vendor_name,VIVOPAC MARKETING SDN BHD,VIVOPAC MARKETING SDN BHD (1070687-M),False
+regex,sroie_048,date,2017-09-13,2017-09-13,True
+regex,sroie_048,total,52.45,52.45,True
+model,sroie_048,vendor_name,VIVOPAC MARKETING SDN BHD,VIVOPAC MARKETING SDN BHD,True
+model,sroie_048,date,2017-09-13,2017-09-13,True
+model,sroie_048,total,52.45,52.45,True
+model + regex,sroie_048,vendor_name,VIVOPAC MARKETING SDN BHD,VIVOPAC MARKETING SDN BHD,True
+model + regex,sroie_048,date,2017-09-13,2017-09-13,True
+model + regex,sroie_048,total,52.45,52.45,True
+regex,sroie_049,vendor_name,FY EAGLE ENTERPRISE,FY EAGLE ENTERPRISE,True
+regex,sroie_049,date,2017-12-07,2017-12-07,True
+regex,sroie_049,total,10.0,10.0,True
+model,sroie_049,vendor_name,FY EAGLE ENTERPRISE,FY EAGLE ENTERPRISE,True
+model,sroie_049,date,2017-12-07,2017-12-07,True
+model,sroie_049,total,10.0,10.0,True
+model + regex,sroie_049,vendor_name,FY EAGLE ENTERPRISE,FY EAGLE ENTERPRISE,True
+model + regex,sroie_049,date,2017-12-07,2017-12-07,True
+model + regex,sroie_049,total,10.0,10.0,True
+regex,sroie_050,vendor_name,MODERN DEPOT SDN BHD,MODERN DEPOT SDN BHD,True
+regex,sroie_050,date,2016-12-04,2016-12-04,True
+regex,sroie_050,total,150.0,150.0,True
+model,sroie_050,vendor_name,MODERN DEPOT SDN BHD,MODERN DEPOT SDN BHD,True
+model,sroie_050,date,2016-12-04,2016-12-04,True
+model,sroie_050,total,150.0,150.0,True
+model + regex,sroie_050,vendor_name,MODERN DEPOT SDN BHD,MODERN DEPOT SDN BHD,True
+model + regex,sroie_050,date,2016-12-04,2016-12-04,True
+model + regex,sroie_050,total,150.0,150.0,True
+regex,sroie_051,vendor_name,CHOP YEW LIAN,Company No : 000200101-A,False
+regex,sroie_051,date,2017-03-23,2017-03-23,True
+regex,sroie_051,total,30.0,30.0,True
+model,sroie_051,vendor_name,CHOP YEW LIAN,CHOP YEW LIAN,True
+model,sroie_051,date,2017-03-23,2017-03-23,True
+model,sroie_051,total,30.0,30.0,True
+model + regex,sroie_051,vendor_name,CHOP YEW LIAN,CHOP YEW LIAN,True
+model + regex,sroie_051,date,2017-03-23,2017-03-23,True
+model + regex,sroie_051,total,30.0,30.0,True
+regex,sroie_052,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD (126926-H),False
+regex,sroie_052,date,2018-03-14,2018-03-14,True
+regex,sroie_052,total,12.25,12.25,True
+model,sroie_052,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model,sroie_052,date,2018-03-14,2018-03-14,True
+model,sroie_052,total,12.25,12.25,True
+model + regex,sroie_052,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model + regex,sroie_052,date,2018-03-14,2018-03-14,True
+model + regex,sroie_052,total,12.25,12.25,True
+regex,sroie_053,vendor_name,ECONSAVE CASH & CARRY (FC) $/3,ECONSAVE OE,False
+regex,sroie_053,date,2018-03-22,2018-03-22,True
+regex,sroie_053,total,5.15,5.15,True
+model,sroie_053,vendor_name,ECONSAVE CASH & CARRY (FC) $/3,ECONSAVE CASH & CARRY (FC) $/3,True
+model,sroie_053,date,2018-03-22,2018-03-22,True
+model,sroie_053,total,5.15,5.15,True
+model + regex,sroie_053,vendor_name,ECONSAVE CASH & CARRY (FC) $/3,ECONSAVE CASH & CARRY (FC) $/3,True
+model + regex,sroie_053,date,2018-03-22,2018-03-22,True
+model + regex,sroie_053,total,5.15,5.15,True
+regex,sroie_054,vendor_name,POPULAR BOOK CO. (M) SDN BHD,CO. (M) SDN BHD,False
+regex,sroie_054,date,2018-03-14,2018-03-14,True
+regex,sroie_054,total,7.95,7.95,True
+model,sroie_054,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model,sroie_054,date,2018-03-14,2018-03-14,True
+model,sroie_054,total,7.95,7.95,True
+model + regex,sroie_054,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model + regex,sroie_054,date,2018-03-14,2018-03-14,True
+model + regex,sroie_054,total,7.95,7.95,True
+regex,sroie_055,vendor_name,PREMIO STATIONERY SDN BHD,PREMIO STATIONERY SDN BHD,True
+regex,sroie_055,date,2018-03-20,2018-03-20,True
+regex,sroie_055,total,13.4,13.4,True
+model,sroie_055,vendor_name,PREMIO STATIONERY SDN BHD,PREMIO STATIONERY SDN BHD,True
+model,sroie_055,date,2018-03-20,2018-03-20,True
+model,sroie_055,total,13.4,13.4,True
+model + regex,sroie_055,vendor_name,PREMIO STATIONERY SDN BHD,PREMIO STATIONERY SDN BHD,True
+model + regex,sroie_055,date,2018-03-20,2018-03-20,True
+model + regex,sroie_055,total,13.4,13.4,True
+regex,sroie_056,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+regex,sroie_056,date,2018-02-08,2018-02-08,True
+regex,sroie_056,total,10.5,15.0,False
+model,sroie_056,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+model,sroie_056,date,2018-02-08,2018-02-08,True
+model,sroie_056,total,10.5,10.5,True
+model + regex,sroie_056,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+model + regex,sroie_056,date,2018-02-08,2018-02-08,True
+model + regex,sroie_056,total,10.5,10.5,True
+regex,sroie_057,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+regex,sroie_057,date,2018-02-02,2018-02-02,True
+regex,sroie_057,total,7.0,7.0,True
+model,sroie_057,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+model,sroie_057,date,2018-02-02,2018-02-02,True
+model,sroie_057,total,7.0,7.0,True
+model + regex,sroie_057,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+model + regex,sroie_057,date,2018-02-02,2018-02-02,True
+model + regex,sroie_057,total,7.0,7.0,True
+regex,sroie_058,vendor_name,LA STATIONERY SDN BHD,LA STATIONERY SDN BHD (640899-P),False
+regex,sroie_058,date,2018-02-09,2018-02-09,True
+regex,sroie_058,total,56.8,56.8,True
+model,sroie_058,vendor_name,LA STATIONERY SDN BHD,LA STATIONERY SDN BHD,True
+model,sroie_058,date,2018-02-09,2018-02-09,True
+model,sroie_058,total,56.8,56.8,True
+model + regex,sroie_058,vendor_name,LA STATIONERY SDN BHD,LA STATIONERY SDN BHD,True
+model + regex,sroie_058,date,2018-02-09,2018-02-09,True
+model + regex,sroie_058,total,56.8,56.8,True
+regex,sroie_059,vendor_name,KOH SENG HARDWARE,KOH SENG HARDWARE,True
+regex,sroie_059,date,2018-02-01,2018-02-01,True
+regex,sroie_059,total,5.3,30.0,False
+model,sroie_059,vendor_name,KOH SENG HARDWARE,KOH SENG HARDWARE,True
+model,sroie_059,date,2018-02-01,2018-02-01,True
+model,sroie_059,total,5.3,,False
+model + regex,sroie_059,vendor_name,KOH SENG HARDWARE,KOH SENG HARDWARE,True
+model + regex,sroie_059,date,2018-02-01,2018-02-01,True
+model + regex,sroie_059,total,5.3,30.0,False
+regex,sroie_060,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+regex,sroie_060,date,2018-02-09,2018-02-09,True
+regex,sroie_060,total,8.4,8.4,True
+model,sroie_060,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+model,sroie_060,date,2018-02-09,2018-02-09,True
+model,sroie_060,total,8.4,8.4,True
+model + regex,sroie_060,vendor_name,LIM SENG THO HARDWARE TRADING,LIM SENG THO HARDWARE TRADING,True
+model + regex,sroie_060,date,2018-02-09,2018-02-09,True
+model + regex,sroie_060,total,8.4,8.4,True
+regex,sroie_061,vendor_name,KOH SENG HARDWARE,KOH SENG HARDWARE,True
+regex,sroie_061,date,2017-12-04,2017-12-04,True
+regex,sroie_061,total,848.0,848.0,True
+model,sroie_061,vendor_name,KOH SENG HARDWARE,KOH SENG HARDWARE,True
+model,sroie_061,date,2017-12-04,2017-12-04,True
+model,sroie_061,total,848.0,848.0,True
+model + regex,sroie_061,vendor_name,KOH SENG HARDWARE,KOH SENG HARDWARE,True
+model + regex,sroie_061,date,2017-12-04,2017-12-04,True
+model + regex,sroie_061,total,848.0,848.0,True
+regex,sroie_062,vendor_name,Super Terminal Sdn Bhd,Super Terminal Sdn Bhd,True
+regex,sroie_062,date,2018-01-20,2018-01-20,True
+regex,sroie_062,total,132.5,132.5,True
+model,sroie_062,vendor_name,Super Terminal Sdn Bhd,Super Terminal Sdn Bhd,True
+model,sroie_062,date,2018-01-20,2018-01-20,True
+model,sroie_062,total,132.5,132.5,True
+model + regex,sroie_062,vendor_name,Super Terminal Sdn Bhd,Super Terminal Sdn Bhd,True
+model + regex,sroie_062,date,2018-01-20,2018-01-20,True
+model + regex,sroie_062,total,132.5,132.5,True
+regex,sroie_063,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_063,date,2018-01-04,2018-01-04,True
+regex,sroie_063,total,100.17,100.17,True
+model,sroie_063,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_063,date,2018-01-04,2018-01-04,True
+model,sroie_063,total,100.17,100.17,True
+model + regex,sroie_063,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_063,date,2018-01-04,2018-01-04,True
+model + regex,sroie_063,total,100.17,100.17,True
+regex,sroie_064,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_064,date,2018-01-25,2018-01-25,True
+regex,sroie_064,total,190.8,190.8,True
+model,sroie_064,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_064,date,2018-01-25,2018-01-25,True
+model,sroie_064,total,190.8,190.8,True
+model + regex,sroie_064,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_064,date,2018-01-25,2018-01-25,True
+model + regex,sroie_064,total,190.8,190.8,True
+regex,sroie_065,vendor_name,BEYOND BROTHERS HARDWARE,BEYOND BROTHERS HARDWARE,True
+regex,sroie_065,date,2017-01-10,2017-01-10,True
+regex,sroie_065,total,67.85,67.85,True
+model,sroie_065,vendor_name,BEYOND BROTHERS HARDWARE,BEYOND BROTHERS HARDWARE,True
+model,sroie_065,date,2017-01-10,2017-01-10,True
+model,sroie_065,total,67.85,67.85,True
+model + regex,sroie_065,vendor_name,BEYOND BROTHERS HARDWARE,BEYOND BROTHERS HARDWARE,True
+model + regex,sroie_065,date,2017-01-10,2017-01-10,True
+model + regex,sroie_065,total,67.85,67.85,True
+regex,sroie_066,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_066,date,2018-01-03,2018-01-03,True
+regex,sroie_066,total,72.08,72.08,True
+model,sroie_066,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_066,date,2018-01-03,2018-01-03,True
+model,sroie_066,total,72.08,72.08,True
+model + regex,sroie_066,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_066,date,2018-01-03,2018-01-03,True
+model + regex,sroie_066,total,72.08,72.08,True
+regex,sroie_067,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_067,date,2017-12-30,2017-12-30,True
+regex,sroie_067,total,89.04,89.04,True
+model,sroie_067,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_067,date,2017-12-30,2017-12-30,True
+model,sroie_067,total,89.04,89.04,True
+model + regex,sroie_067,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_067,date,2017-12-30,2017-12-30,True
+model + regex,sroie_067,total,89.04,89.04,True
+regex,sroie_068,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_068,date,2018-01-03,2018-01-03,True
+regex,sroie_068,total,94.34,94.34,True
+model,sroie_068,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_068,date,2018-01-03,2018-01-03,True
+model,sroie_068,total,94.34,94.34,True
+model + regex,sroie_068,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_068,date,2018-01-03,2018-01-03,True
+model + regex,sroie_068,total,94.34,94.34,True
+regex,sroie_069,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_069,date,2017-12-29,2017-12-29,True
+regex,sroie_069,total,10.6,10.6,True
+model,sroie_069,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_069,date,2017-12-29,2017-12-29,True
+model,sroie_069,total,10.6,10.6,True
+model + regex,sroie_069,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_069,date,2017-12-29,2017-12-29,True
+model + regex,sroie_069,total,10.6,10.6,True
+regex,sroie_070,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_070,date,2018-01-15,2018-01-15,True
+regex,sroie_070,total,11.13,11.13,True
+model,sroie_070,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_070,date,2018-01-15,2018-01-15,True
+model,sroie_070,total,11.13,11.13,True
+model + regex,sroie_070,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_070,date,2018-01-15,2018-01-15,True
+model + regex,sroie_070,total,11.13,11.13,True
+regex,sroie_071,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_071,date,2018-02-01,2018-02-01,True
+regex,sroie_071,total,36.04,36.04,True
+model,sroie_071,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_071,date,2018-02-01,2018-02-01,True
+model,sroie_071,total,36.04,36.04,True
+model + regex,sroie_071,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_071,date,2018-02-01,2018-02-01,True
+model + regex,sroie_071,total,36.04,36.04,True
+regex,sroie_072,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_072,date,2018-01-31,2018-01-31,True
+regex,sroie_072,total,101.76,101.76,True
+model,sroie_072,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_072,date,2018-01-31,2018-01-31,True
+model,sroie_072,total,101.76,101.76,True
+model + regex,sroie_072,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_072,date,2018-01-31,2018-01-31,True
+model + regex,sroie_072,total,101.76,101.76,True
+regex,sroie_073,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_073,date,2018-01-27,2018-01-27,True
+regex,sroie_073,total,22.26,22.26,True
+model,sroie_073,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_073,date,2018-01-27,2018-01-27,True
+model,sroie_073,total,22.26,22.26,True
+model + regex,sroie_073,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_073,date,2018-01-27,2018-01-27,True
+model + regex,sroie_073,total,22.26,22.26,True
+regex,sroie_074,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+regex,sroie_074,date,2018-02-02,2018-02-02,True
+regex,sroie_074,total,94.13,94.13,True
+model,sroie_074,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model,sroie_074,date,2018-02-02,2018-02-02,True
+model,sroie_074,total,94.13,94.13,True
+model + regex,sroie_074,vendor_name,SYARIKAT PERNIAGAAN GIN KEE,SYARIKAT PERNIAGAAN GIN KEE,True
+model + regex,sroie_074,date,2018-02-02,2018-02-02,True
+model + regex,sroie_074,total,94.13,94.13,True
+regex,sroie_075,vendor_name,WESTERN EASTERN STATIONERY SON. BHD,STATIONERY SON. BHD,False
+regex,sroie_075,date,2018-02-26,2018-02-26,True
+regex,sroie_075,total,7.42,42.0,False
+model,sroie_075,vendor_name,WESTERN EASTERN STATIONERY SON. BHD,WESTERN EASTERN STATIONERY SON. BHD,True
+model,sroie_075,date,2018-02-26,2018-02-26,True
+model,sroie_075,total,7.42,7.42,True
+model + regex,sroie_075,vendor_name,WESTERN EASTERN STATIONERY SON. BHD,WESTERN EASTERN STATIONERY SON. BHD,True
+model + regex,sroie_075,date,2018-02-26,2018-02-26,True
+model + regex,sroie_075,total,7.42,7.42,True
+regex,sroie_076,vendor_name,WESTERN EASTERN STATIONERY SON. BHD,STATIONERY SON. BHD,False
+regex,sroie_076,date,2018-02-26,2018-02-26,True
+regex,sroie_076,total,7.42,42.0,False
+model,sroie_076,vendor_name,WESTERN EASTERN STATIONERY SON. BHD,WESTERN EASTERN STATIONERY SON. BHD,True
+model,sroie_076,date,2018-02-26,2018-02-26,True
+model,sroie_076,total,7.42,7.42,True
+model + regex,sroie_076,vendor_name,WESTERN EASTERN STATIONERY SON. BHD,WESTERN EASTERN STATIONERY SON. BHD,True
+model + regex,sroie_076,date,2018-02-26,2018-02-26,True
+model + regex,sroie_076,total,7.42,7.42,True
+regex,sroie_077,vendor_name,KEDAI BUKU NEW ACHEIVERS,(CO NO. SA0345444-K),False
+regex,sroie_077,date,2017-12-28,2017-12-28,True
+regex,sroie_077,total,38.15,38.15,True
+model,sroie_077,vendor_name,KEDAI BUKU NEW ACHEIVERS,KEDAI BUKU NEW ACHEIVERS,True
+model,sroie_077,date,2017-12-28,2017-12-28,True
+model,sroie_077,total,38.15,38.15,True
+model + regex,sroie_077,vendor_name,KEDAI BUKU NEW ACHEIVERS,KEDAI BUKU NEW ACHEIVERS,True
+model + regex,sroie_077,date,2017-12-28,2017-12-28,True
+model + regex,sroie_077,total,38.15,38.15,True
+regex,sroie_078,vendor_name,ASO ELECTRICAL TRADING SDN BHD,ASO ELECTRICAL TRADING SDN BHD,True
+regex,sroie_078,date,2017-10-13,2017-10-13,True
+regex,sroie_078,total,94.6,94.6,True
+model,sroie_078,vendor_name,ASO ELECTRICAL TRADING SDN BHD,ASO ELECTRICAL TRADING SDN BHD,True
+model,sroie_078,date,2017-10-13,2017-10-13,True
+model,sroie_078,total,94.6,94.6,True
+model + regex,sroie_078,vendor_name,ASO ELECTRICAL TRADING SDN BHD,ASO ELECTRICAL TRADING SDN BHD,True
+model + regex,sroie_078,date,2017-10-13,2017-10-13,True
+model + regex,sroie_078,total,94.6,94.6,True
+regex,sroie_079,vendor_name,(EDAI BUKU NEW ACHEIVERS,Ite/,False
+regex,sroie_079,date,2017-09-15,2017-09-15,True
+regex,sroie_079,total,48.0,48.0,True
+model,sroie_079,vendor_name,(EDAI BUKU NEW ACHEIVERS,L F (EDAI BUKU NEW ACHEIVERS,False
+model,sroie_079,date,2017-09-15,2017-09-15,True
+model,sroie_079,total,48.0,48.0,True
+model + regex,sroie_079,vendor_name,(EDAI BUKU NEW ACHEIVERS,L F (EDAI BUKU NEW ACHEIVERS,False
+model + regex,sroie_079,date,2017-09-15,2017-09-15,True
+model + regex,sroie_079,total,48.0,48.0,True
+regex,sroie_080,vendor_name,TS TOOLS HARDWARE & MACHINERY SOR EED,TS TOOLS HARDWARE & MACHINERY SOR EED,True
+regex,sroie_080,date,2018-03-21,2018-03-21,True
+regex,sroie_080,total,7.4,7.4,True
+model,sroie_080,vendor_name,TS TOOLS HARDWARE & MACHINERY SOR EED,TS TOOLS HARDWARE & MACHINERY SOR EED,True
+model,sroie_080,date,2018-03-21,2018-03-21,True
+model,sroie_080,total,7.4,7.4,True
+model + regex,sroie_080,vendor_name,TS TOOLS HARDWARE & MACHINERY SOR EED,TS TOOLS HARDWARE & MACHINERY SOR EED,True
+model + regex,sroie_080,date,2018-03-21,2018-03-21,True
+model + regex,sroie_080,total,7.4,7.4,True
+regex,sroie_081,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_081,date,2018-03-17,2018-03-17,True
+regex,sroie_081,total,9.6,9.6,True
+model,sroie_081,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_081,date,2018-03-17,2018-03-17,True
+model,sroie_081,total,9.6,9.6,True
+model + regex,sroie_081,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_081,date,2018-03-17,2018-03-17,True
+model + regex,sroie_081,total,9.6,9.6,True
+regex,sroie_082,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_082,date,2018-03-23,2018-03-23,True
+regex,sroie_082,total,6.7,6.7,True
+model,sroie_082,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_082,date,2018-03-23,2018-03-23,True
+model,sroie_082,total,6.7,6.7,True
+model + regex,sroie_082,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_082,date,2018-03-23,2018-03-23,True
+model + regex,sroie_082,total,6.7,6.7,True
+regex,sroie_083,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_083,date,2018-03-21,2018-03-21,True
+regex,sroie_083,total,4.8,4.8,True
+model,sroie_083,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_083,date,2018-03-21,2018-03-21,True
+model,sroie_083,total,4.8,4.8,True
+model + regex,sroie_083,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_083,date,2018-03-21,2018-03-21,True
+model + regex,sroie_083,total,4.8,4.8,True
+regex,sroie_084,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_084,date,2018-03-10,2018-03-10,True
+regex,sroie_084,total,7.2,7.2,True
+model,sroie_084,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_084,date,2018-03-10,2018-03-10,True
+model,sroie_084,total,7.2,7.2,True
+model + regex,sroie_084,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_084,date,2018-03-10,2018-03-10,True
+model + regex,sroie_084,total,7.2,7.2,True
+regex,sroie_085,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_085,date,2018-03-07,2018-03-07,True
+regex,sroie_085,total,4.8,4.8,True
+model,sroie_085,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_085,date,2018-03-07,2018-03-07,True
+model,sroie_085,total,4.8,4.8,True
+model + regex,sroie_085,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_085,date,2018-03-07,2018-03-07,True
+model + regex,sroie_085,total,4.8,4.8,True
+regex,sroie_086,vendor_name,KAISON FURNISHING SDN BHD,KAISON FURNISHING SDN BHD,True
+regex,sroie_086,date,2018-03-25,2018-03-25,True
+regex,sroie_086,total,18.7,18.7,True
+model,sroie_086,vendor_name,KAISON FURNISHING SDN BHD,KAISON FURNISHING SDN BHD,True
+model,sroie_086,date,2018-03-25,2018-03-25,True
+model,sroie_086,total,18.7,18.7,True
+model + regex,sroie_086,vendor_name,KAISON FURNISHING SDN BHD,KAISON FURNISHING SDN BHD,True
+model + regex,sroie_086,date,2018-03-25,2018-03-25,True
+model + regex,sroie_086,total,18.7,18.7,True
+regex,sroie_087,vendor_name,99 SPEED MART S/B,TAMAN BERKELEY,False
+regex,sroie_087,date,2018-03-26,2018-03-26,True
+regex,sroie_087,total,10.6,10.6,True
+model,sroie_087,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_087,date,2018-03-26,2018-03-26,True
+model,sroie_087,total,10.6,10.6,True
+model + regex,sroie_087,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_087,date,2018-03-26,2018-03-26,True
+model + regex,sroie_087,total,10.6,10.6,True
+regex,sroie_088,vendor_name,AA PHARMACY,SIMPLIFIED,False
+regex,sroie_088,date,2018-01-29,2018-01-29,True
+regex,sroie_088,total,46.2,20.0,False
+model,sroie_088,vendor_name,AA PHARMACY,AA,False
+model,sroie_088,date,2018-01-29,2018-01-29,True
+model,sroie_088,total,46.2,,False
+model + regex,sroie_088,vendor_name,AA PHARMACY,AA,False
+model + regex,sroie_088,date,2018-01-29,2018-01-29,True
+model + regex,sroie_088,total,46.2,20.0,False
+regex,sroie_089,vendor_name,CPI ROCKU SDN. BHD,CPI ROCKU SDN. BHD. (1096317-P),False
+regex,sroie_089,date,2018-02-19,2018-02-19,True
+regex,sroie_089,total,181.55,181.55,True
+model,sroie_089,vendor_name,CPI ROCKU SDN. BHD,CPI ROCKU SDN. BHD,True
+model,sroie_089,date,2018-02-19,2018-02-19,True
+model,sroie_089,total,181.55,181.55,True
+model + regex,sroie_089,vendor_name,CPI ROCKU SDN. BHD,CPI ROCKU SDN. BHD,True
+model + regex,sroie_089,date,2018-02-19,2018-02-19,True
+model + regex,sroie_089,total,181.55,181.55,True
+regex,sroie_090,vendor_name,ALI BABA INTERNATIONAL SON BHD(955950-H),ALI BABA INTERNATIONAL SON BHD(955950-H),True
+regex,sroie_090,date,2018-02-19,2018-02-19,True
+regex,sroie_090,total,23.8,23.8,True
+model,sroie_090,vendor_name,ALI BABA INTERNATIONAL SON BHD(955950-H),ALI BABA INTERNATIONAL SON BHD(955950-H),True
+model,sroie_090,date,2018-02-19,2018-02-19,True
+model,sroie_090,total,23.8,23.8,True
+model + regex,sroie_090,vendor_name,ALI BABA INTERNATIONAL SON BHD(955950-H),ALI BABA INTERNATIONAL SON BHD(955950-H),True
+model + regex,sroie_090,date,2018-02-19,2018-02-19,True
+model + regex,sroie_090,total,23.8,23.8,True
+regex,sroie_091,vendor_name,SEN LEE HEONG RESTAURANT,SEN LEE HEONG RESTAURANT,True
+regex,sroie_091,date,2018-01-12,2018-01-12,True
+regex,sroie_091,total,77.4,77.4,True
+model,sroie_091,vendor_name,SEN LEE HEONG RESTAURANT,SEN LEE HEONG RESTAURANT,True
+model,sroie_091,date,2018-01-12,2018-01-12,True
+model,sroie_091,total,77.4,77.4,True
+model + regex,sroie_091,vendor_name,SEN LEE HEONG RESTAURANT,SEN LEE HEONG RESTAURANT,True
+model + regex,sroie_091,date,2018-01-12,2018-01-12,True
+model + regex,sroie_091,total,77.4,77.4,True
+regex,sroie_092,vendor_name,POTTERS GARDEN SDN BHD,POTTERS GARDEN SDN BHD,True
+regex,sroie_092,date,2018-01-04,2018-01-04,True
+regex,sroie_092,total,39.8,39.8,True
+model,sroie_092,vendor_name,POTTERS GARDEN SDN BHD,POTTERS GARDEN SDN BHD,True
+model,sroie_092,date,2018-01-04,2018-01-04,True
+model,sroie_092,total,39.8,39.8,True
+model + regex,sroie_092,vendor_name,POTTERS GARDEN SDN BHD,POTTERS GARDEN SDN BHD,True
+model + regex,sroie_092,date,2018-01-04,2018-01-04,True
+model + regex,sroie_092,total,39.8,39.8,True
+regex,sroie_093,vendor_name,HENG KEE DELIGHTS BAK KUT TEH,HENG KEE DELIGHTS BAK KUT TEH,True
+regex,sroie_093,date,2018-01-04,2018-01-04,True
+regex,sroie_093,total,42.0,42.0,True
+model,sroie_093,vendor_name,HENG KEE DELIGHTS BAK KUT TEH,HENG KEE DELIGHTS BAK KUT TEH,True
+model,sroie_093,date,2018-01-04,2018-01-04,True
+model,sroie_093,total,42.0,42.0,True
+model + regex,sroie_093,vendor_name,HENG KEE DELIGHTS BAK KUT TEH,HENG KEE DELIGHTS BAK KUT TEH,True
+model + regex,sroie_093,date,2018-01-04,2018-01-04,True
+model + regex,sroie_093,total,42.0,42.0,True
+regex,sroie_094,vendor_name,GREEN LANE PHARMACY SON BHD,GREEN LANE PHARMACY SON BHD,True
+regex,sroie_094,date,2018-08-01,2018-08-01,True
+regex,sroie_094,total,34.8,34.8,True
+model,sroie_094,vendor_name,GREEN LANE PHARMACY SON BHD,GREEN LANE PHARMACY SON BHD,True
+model,sroie_094,date,2018-08-01,2018-08-01,True
+model,sroie_094,total,34.8,34.8,True
+model + regex,sroie_094,vendor_name,GREEN LANE PHARMACY SON BHD,GREEN LANE PHARMACY SON BHD,True
+model + regex,sroie_094,date,2018-08-01,2018-08-01,True
+model + regex,sroie_094,total,34.8,34.8,True
+regex,sroie_095,vendor_name,MR. D.I.Y. (KUCHAI) SON BHD,MR. D.I.Y. (KUCHAI) SON BHD,True
+regex,sroie_095,date,2018-03-19,2018-03-19,True
+regex,sroie_095,total,11.9,11.9,True
+model,sroie_095,vendor_name,MR. D.I.Y. (KUCHAI) SON BHD,MR. D.I.Y. (KUCHAI) SON BHD,True
+model,sroie_095,date,2018-03-19,2018-03-19,True
+model,sroie_095,total,11.9,11.9,True
+model + regex,sroie_095,vendor_name,MR. D.I.Y. (KUCHAI) SON BHD,MR. D.I.Y. (KUCHAI) SON BHD,True
+model + regex,sroie_095,date,2018-03-19,2018-03-19,True
+model + regex,sroie_095,total,11.9,11.9,True
+regex,sroie_096,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+regex,sroie_096,date,2018-03-11,2018-03-11,True
+regex,sroie_096,total,8.5,0.48,False
+model,sroie_096,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model,sroie_096,date,2018-03-11,2018-03-11,True
+model,sroie_096,total,8.5,8.5,True
+model + regex,sroie_096,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model + regex,sroie_096,date,2018-03-11,2018-03-11,True
+model + regex,sroie_096,total,8.5,8.5,True
+regex,sroie_097,vendor_name,SAINT HEART PASTRY,SAINT HEART PASTRY,True
+regex,sroie_097,date,2018-03-25,2018-03-25,True
+regex,sroie_097,total,8.2,8.2,True
+model,sroie_097,vendor_name,SAINT HEART PASTRY,SAINT HEART PASTRY,True
+model,sroie_097,date,2018-03-25,2018-03-25,True
+model,sroie_097,total,8.2,8.2,True
+model + regex,sroie_097,vendor_name,SAINT HEART PASTRY,SAINT HEART PASTRY,True
+model + regex,sroie_097,date,2018-03-25,2018-03-25,True
+model + regex,sroie_097,total,8.2,8.2,True
+regex,sroie_098,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+regex,sroie_098,date,2018-03-21,2018-03-21,True
+regex,sroie_098,total,68.9,68.9,True
+model,sroie_098,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model,sroie_098,date,2018-03-21,2018-03-21,True
+model,sroie_098,total,68.9,68.9,True
+model + regex,sroie_098,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model + regex,sroie_098,date,2018-03-21,2018-03-21,True
+model + regex,sroie_098,total,68.9,68.9,True
+regex,sroie_099,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+regex,sroie_099,date,2018-03-21,2018-03-21,True
+regex,sroie_099,total,144.16,144.16,True
+model,sroie_099,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model,sroie_099,date,2018-03-21,2018-03-21,True
+model,sroie_099,total,144.16,144.16,True
+model + regex,sroie_099,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model + regex,sroie_099,date,2018-03-21,2018-03-21,True
+model + regex,sroie_099,total,144.16,144.16,True
+regex,sroie_100,vendor_name,KEDAI PAPAN YEW CHUAN,Comb Chy,False
+regex,sroie_100,date,2018-03-07,2018-03-07,True
+regex,sroie_100,total,91.16,91.16,True
+model,sroie_100,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model,sroie_100,date,2018-03-07,2018-03-07,True
+model,sroie_100,total,91.16,91.16,True
+model + regex,sroie_100,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model + regex,sroie_100,date,2018-03-07,2018-03-07,True
+model + regex,sroie_100,total,91.16,91.16,True
+regex,sroie_101,vendor_name,cer KEDA IPAN YEW CH JAN,cer,False
+regex,sroie_101,date,2018-03-08,2018-03-08,True
+regex,sroie_101,total,312.7,312.7,True
+model,sroie_101,vendor_name,cer KEDA IPAN YEW CH JAN,KEDA IPAN YEW CH JAN,False
+model,sroie_101,date,2018-03-08,2018-03-08,True
+model,sroie_101,total,312.7,312.7,True
+model + regex,sroie_101,vendor_name,cer KEDA IPAN YEW CH JAN,KEDA IPAN YEW CH JAN,False
+model + regex,sroie_101,date,2018-03-08,2018-03-08,True
+model + regex,sroie_101,total,312.7,312.7,True
+regex,sroie_102,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+regex,sroie_102,date,2018-03-16,2018-03-16,True
+regex,sroie_102,total,135.68,135.68,True
+model,sroie_102,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model,sroie_102,date,2018-03-16,2018-03-16,True
+model,sroie_102,total,135.68,135.68,True
+model + regex,sroie_102,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model + regex,sroie_102,date,2018-03-16,2018-03-16,True
+model + regex,sroie_102,total,135.68,135.68,True
+regex,sroie_103,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+regex,sroie_103,date,2018-03-12,2018-03-12,True
+regex,sroie_103,total,283.55,283.55,True
+model,sroie_103,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model,sroie_103,date,2018-03-12,2018-03-12,True
+model,sroie_103,total,283.55,283.55,True
+model + regex,sroie_103,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model + regex,sroie_103,date,2018-03-12,2018-03-12,True
+model + regex,sroie_103,total,283.55,283.55,True
+regex,sroie_104,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+regex,sroie_104,date,2018-04-02,2018-04-02,True
+regex,sroie_104,total,270.3,270.3,True
+model,sroie_104,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model,sroie_104,date,2018-04-02,2018-04-02,True
+model,sroie_104,total,270.3,270.3,True
+model + regex,sroie_104,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model + regex,sroie_104,date,2018-04-02,2018-04-02,True
+model + regex,sroie_104,total,270.3,270.3,True
+regex,sroie_105,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+regex,sroie_105,date,2018-03-10,2018-03-10,True
+regex,sroie_105,total,84.8,84.8,True
+model,sroie_105,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model,sroie_105,date,2018-03-10,2018-03-10,True
+model,sroie_105,total,84.8,84.8,True
+model + regex,sroie_105,vendor_name,KEDAI PAPAN YEW CHUAN,KEDAI PAPAN YEW CHUAN,True
+model + regex,sroie_105,date,2018-03-10,2018-03-10,True
+model + regex,sroie_105,total,84.8,84.8,True
+regex,sroie_106,vendor_name,MY MYDIN SDN BHD,MY MYDIN SDN BHD (257229-K),False
+regex,sroie_106,date,2018-01-15,2018-01-15,True
+regex,sroie_106,total,5.5,5.5,True
+model,sroie_106,vendor_name,MY MYDIN SDN BHD,MyMydin MY MYDIN SDN BHD,False
+model,sroie_106,date,2018-01-15,2018-01-15,True
+model,sroie_106,total,5.5,5.5,True
+model + regex,sroie_106,vendor_name,MY MYDIN SDN BHD,MyMydin MY MYDIN SDN BHD,False
+model + regex,sroie_106,date,2018-01-15,2018-01-15,True
+model + regex,sroie_106,total,5.5,5.5,True
+regex,sroie_107,vendor_name,YONG CEN ENTERPRISE,YONG CEN ENTERPRISE,True
+regex,sroie_107,date,2018-01-06,2018-01-06,True
+regex,sroie_107,total,65.7,65.7,True
+model,sroie_107,vendor_name,YONG CEN ENTERPRISE,YONG CEN ENTERPRISE,True
+model,sroie_107,date,2018-01-06,2018-01-06,True
+model,sroie_107,total,65.7,65.7,True
+model + regex,sroie_107,vendor_name,YONG CEN ENTERPRISE,YONG CEN ENTERPRISE,True
+model + regex,sroie_107,date,2018-01-06,2018-01-06,True
+model + regex,sroie_107,total,65.7,65.7,True
+regex,sroie_108,vendor_name,MUN HENG ELECTRICAL & HARDWARE SUPPLY,MUN HENG ELECTRICAL &,False
+regex,sroie_108,date,2018-02-01,2018-02-01,True
+regex,sroie_108,total,7.0,7.0,True
+model,sroie_108,vendor_name,MUN HENG ELECTRICAL & HARDWARE SUPPLY,MUN HENG ELECTRICAL & HARDWARE SUPPLY,True
+model,sroie_108,date,2018-02-01,2018-02-01,True
+model,sroie_108,total,7.0,7.0,True
+model + regex,sroie_108,vendor_name,MUN HENG ELECTRICAL & HARDWARE SUPPLY,MUN HENG ELECTRICAL & HARDWARE SUPPLY,True
+model + regex,sroie_108,date,2018-02-01,2018-02-01,True
+model + regex,sroie_108,total,7.0,7.0,True
+regex,sroie_109,vendor_name,URBAN IDEA SDN BHD,URBAN IDEA SDN BHD (417940-M),False
+regex,sroie_109,date,2018-02-14,2018-02-14,True
+regex,sroie_109,total,11.9,11.9,True
+model,sroie_109,vendor_name,URBAN IDEA SDN BHD,URBAN IDEA SDN BHD,True
+model,sroie_109,date,2018-02-14,2018-02-14,True
+model,sroie_109,total,11.9,11.9,True
+model + regex,sroie_109,vendor_name,URBAN IDEA SDN BHD,URBAN IDEA SDN BHD,True
+model + regex,sroie_109,date,2018-02-14,2018-02-14,True
+model + regex,sroie_109,total,11.9,11.9,True
+regex,sroie_110,vendor_name,99 SPEED MART S/B,TAMAN BERKELEY,False
+regex,sroie_110,date,2018-03-31,2018-03-31,True
+regex,sroie_110,total,4.0,3.99,True
+model,sroie_110,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_110,date,2018-03-31,2018-03-31,True
+model,sroie_110,total,4.0,4.0,True
+model + regex,sroie_110,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_110,date,2018-03-31,2018-03-31,True
+model + regex,sroie_110,total,4.0,4.0,True
+regex,sroie_111,vendor_name,SUPER SEVEN CASH & CARRY SON BHD,SUPER SEVEN CASH & CARRY SON BHD,True
+regex,sroie_111,date,2018-03-01,2018-03-01,True
+regex,sroie_111,total,408.45,408.45,True
+model,sroie_111,vendor_name,SUPER SEVEN CASH & CARRY SON BHD,SUPER SEVEN CASH & CARRY SON BHD,True
+model,sroie_111,date,2018-03-01,2018-03-01,True
+model,sroie_111,total,408.45,408.45,True
+model + regex,sroie_111,vendor_name,SUPER SEVEN CASH & CARRY SON BHD,SUPER SEVEN CASH & CARRY SON BHD,True
+model + regex,sroie_111,date,2018-03-01,2018-03-01,True
+model + regex,sroie_111,total,408.45,408.45,True
+regex,sroie_112,vendor_name,BEMED (SP),BEMED (SP) SDN. BHD,False
+regex,sroie_112,date,2018-11-27,2018-11-27,True
+regex,sroie_112,total,308.7,308.7,True
+model,sroie_112,vendor_name,BEMED (SP),BEMED (SP) SDN. BHD,False
+model,sroie_112,date,2018-11-27,2018-11-27,True
+model,sroie_112,total,308.7,308.7,True
+model + regex,sroie_112,vendor_name,BEMED (SP),BEMED (SP) SDN. BHD,False
+model + regex,sroie_112,date,2018-11-27,2018-11-27,True
+model + regex,sroie_112,total,308.7,308.7,True
+regex,sroie_113,vendor_name,PANA JAYA ENTERPRISE,PANA JAYA ENTERPRISE,True
+regex,sroie_113,date,2018-03-21,2018-03-21,True
+regex,sroie_113,total,105.0,105.0,True
+model,sroie_113,vendor_name,PANA JAYA ENTERPRISE,PANA JAYA ENTERPRISE,True
+model,sroie_113,date,2018-03-21,2018-03-21,True
+model,sroie_113,total,105.0,105.0,True
+model + regex,sroie_113,vendor_name,PANA JAYA ENTERPRISE,PANA JAYA ENTERPRISE,True
+model + regex,sroie_113,date,2018-03-21,2018-03-21,True
+model + regex,sroie_113,total,105.0,105.0,True
+regex,sroie_114,vendor_name,SUPER SEVEN CASH & CARRY SDN BHD,SUPER SEVEN CASH & CARRY SDN BHD,True
+regex,sroie_114,date,2018-03-21,2018-03-21,True
+regex,sroie_114,total,18.3,18.3,True
+model,sroie_114,vendor_name,SUPER SEVEN CASH & CARRY SDN BHD,SUPER SEVEN CASH & CARRY SDN BHD,True
+model,sroie_114,date,2018-03-21,2018-03-21,True
+model,sroie_114,total,18.3,18.3,True
+model + regex,sroie_114,vendor_name,SUPER SEVEN CASH & CARRY SDN BHD,SUPER SEVEN CASH & CARRY SDN BHD,True
+model + regex,sroie_114,date,2018-03-21,2018-03-21,True
+model + regex,sroie_114,total,18.3,18.3,True
+regex,sroie_115,vendor_name,Segi Cash & Carry Sdn. Bhd,Segi Cash & Carry Sdn. Bhd. (317041-W),False
+regex,sroie_115,date,2018-03-12,2018-03-12,True
+regex,sroie_115,total,145.1,145.1,True
+model,sroie_115,vendor_name,Segi Cash & Carry Sdn. Bhd,Segi Cash & Carry Sdn. Bhd,True
+model,sroie_115,date,2018-03-12,2018-03-12,True
+model,sroie_115,total,145.1,145.1,True
+model + regex,sroie_115,vendor_name,Segi Cash & Carry Sdn. Bhd,Segi Cash & Carry Sdn. Bhd,True
+model + regex,sroie_115,date,2018-03-12,2018-03-12,True
+model + regex,sroie_115,total,145.1,145.1,True
+regex,sroie_116,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+regex,sroie_116,date,2018-03-06,2018-03-06,True
+regex,sroie_116,total,4.0,4.0,True
+model,sroie_116,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+model,sroie_116,date,2018-03-06,2018-03-06,True
+model,sroie_116,total,4.0,4.0,True
+model + regex,sroie_116,vendor_name,SWC ENTERPRISE SDN BHD,SWC ENTERPRISE SDN BHD,True
+model + regex,sroie_116,date,2018-03-06,2018-03-06,True
+model + regex,sroie_116,total,4.0,4.0,True
+regex,sroie_117,vendor_name,Guardian Health And Beauty Sdn Bhd,Guardian Health And Beauty Sdn Bhd,True
+regex,sroie_117,date,2018-03-09,2018-03-09,True
+regex,sroie_117,total,9.95,9.95,True
+model,sroie_117,vendor_name,Guardian Health And Beauty Sdn Bhd,Guardian Health And Beauty Sdn Bhd,True
+model,sroie_117,date,2018-03-09,2018-03-09,True
+model,sroie_117,total,9.95,9.95,True
+model + regex,sroie_117,vendor_name,Guardian Health And Beauty Sdn Bhd,Guardian Health And Beauty Sdn Bhd,True
+model + regex,sroie_117,date,2018-03-09,2018-03-09,True
+model + regex,sroie_117,total,9.95,9.95,True
+regex,sroie_118,vendor_name,TSH POWER HARDWARE TRADING,Piactiong,False
+regex,sroie_118,date,2017-09-12,2017-09-12,True
+regex,sroie_118,total,24.5,24.5,True
+model,sroie_118,vendor_name,TSH POWER HARDWARE TRADING,TSH POWER HARDWARE TRADING,True
+model,sroie_118,date,2017-09-12,2017-09-12,True
+model,sroie_118,total,24.5,24.5,True
+model + regex,sroie_118,vendor_name,TSH POWER HARDWARE TRADING,TSH POWER HARDWARE TRADING,True
+model + regex,sroie_118,date,2017-09-12,2017-09-12,True
+model + regex,sroie_118,total,24.5,24.5,True
+regex,sroie_119,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_119,date,2018-03-18,2018-03-18,True
+regex,sroie_119,total,6.6,6.6,True
+model,sroie_119,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_119,date,2018-03-18,2018-03-18,True
+model,sroie_119,total,6.6,6.6,True
+model + regex,sroie_119,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_119,date,2018-03-18,2018-03-18,True
+model + regex,sroie_119,total,6.6,6.6,True
+regex,sroie_120,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_120,date,2018-03-21,2022-12-21,False
+regex,sroie_120,total,21.5,21.5,True
+model,sroie_120,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_120,date,2018-03-21,2018-03-21,True
+model,sroie_120,total,21.5,21.5,True
+model + regex,sroie_120,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_120,date,2018-03-21,2018-03-21,True
+model + regex,sroie_120,total,21.5,21.5,True
+regex,sroie_121,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_121,date,2018-03-23,2018-03-23,True
+regex,sroie_121,total,6.2,6.2,True
+model,sroie_121,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_121,date,2018-03-23,2018-03-23,True
+model,sroie_121,total,6.2,6.2,True
+model + regex,sroie_121,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_121,date,2018-03-23,2018-03-23,True
+model + regex,sroie_121,total,6.2,6.2,True
+regex,sroie_122,vendor_name,SUPER SEVEN CASH & CARRY SON BHD,SUPER SEVEN CASH & CARRY SON BHD,True
+regex,sroie_122,date,2018-01-27,2018-01-27,True
+regex,sroie_122,total,59.0,59.0,True
+model,sroie_122,vendor_name,SUPER SEVEN CASH & CARRY SON BHD,SUPER SEVEN CASH & CARRY SON BHD,True
+model,sroie_122,date,2018-01-27,2018-01-27,True
+model,sroie_122,total,59.0,59.0,True
+model + regex,sroie_122,vendor_name,SUPER SEVEN CASH & CARRY SON BHD,SUPER SEVEN CASH & CARRY SON BHD,True
+model + regex,sroie_122,date,2018-01-27,2018-01-27,True
+model + regex,sroie_122,total,59.0,59.0,True
+regex,sroie_123,vendor_name,YONG CEN ENTERPRISE,chy,False
+regex,sroie_123,date,2018-01-06,2018-01-06,True
+regex,sroie_123,total,65.7,65.7,True
+model,sroie_123,vendor_name,YONG CEN ENTERPRISE,YONG CEN ENTERPRISE butor,False
+model,sroie_123,date,2018-01-06,2018-01-06,True
+model,sroie_123,total,65.7,65.7,True
+model + regex,sroie_123,vendor_name,YONG CEN ENTERPRISE,YONG CEN ENTERPRISE butor,False
+model + regex,sroie_123,date,2018-01-06,2018-01-06,True
+model + regex,sroie_123,total,65.7,65.7,True
+regex,sroie_124,vendor_name,Segi Cash & Carry Sdn. Bhd.(317041-W),Segi Cash & Carry Sdn. Bhd.(317041-W),True
+regex,sroie_124,date,2018-01-06,2018-01-06,True
+regex,sroie_124,total,674.0,674.0,True
+model,sroie_124,vendor_name,Segi Cash & Carry Sdn. Bhd.(317041-W),Segi Cash & Carry Sdn. Bhd.(317041-W),True
+model,sroie_124,date,2018-01-06,2018-01-06,True
+model,sroie_124,total,674.0,674.0,True
+model + regex,sroie_124,vendor_name,Segi Cash & Carry Sdn. Bhd.(317041-W),Segi Cash & Carry Sdn. Bhd.(317041-W),True
+model + regex,sroie_124,date,2018-01-06,2018-01-06,True
+model + regex,sroie_124,total,674.0,674.0,True
+regex,sroie_125,vendor_name,SUPER SEVEN CASH & CARRY SON 3HD,SUPER SEVEN CASH & CARRY SON 3HD,True
+regex,sroie_125,date,2018-02-01,2018-02-01,True
+regex,sroie_125,total,42.1,42.1,True
+model,sroie_125,vendor_name,SUPER SEVEN CASH & CARRY SON 3HD,SUPER SEVEN CASH & CARRY SON 3HD,True
+model,sroie_125,date,2018-02-01,2018-02-01,True
+model,sroie_125,total,42.1,42.1,True
+model + regex,sroie_125,vendor_name,SUPER SEVEN CASH & CARRY SON 3HD,SUPER SEVEN CASH & CARRY SON 3HD,True
+model + regex,sroie_125,date,2018-02-01,2018-02-01,True
+model + regex,sroie_125,total,42.1,42.1,True
+regex,sroie_126,vendor_name,PANA JAYA ENTERPRISE,Disposide,False
+regex,sroie_126,date,2018-01-25,2018-01-25,True
+regex,sroie_126,total,205.5,205.5,True
+model,sroie_126,vendor_name,PANA JAYA ENTERPRISE,PANA JAYA ENTERPRISE,True
+model,sroie_126,date,2018-01-25,2018-01-25,True
+model,sroie_126,total,205.5,205.5,True
+model + regex,sroie_126,vendor_name,PANA JAYA ENTERPRISE,PANA JAYA ENTERPRISE,True
+model + regex,sroie_126,date,2018-01-25,2018-01-25,True
+model + regex,sroie_126,total,205.5,205.5,True
+regex,sroie_127,vendor_name,99 SPEED MART S/B,TAMAN BERKELEY,False
+regex,sroie_127,date,2018-01-28,2018-01-28,True
+regex,sroie_127,total,98.9,98.89,False
+model,sroie_127,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_127,date,2018-01-28,2018-01-28,True
+model,sroie_127,total,98.9,98.9,True
+model + regex,sroie_127,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_127,date,2018-01-28,2018-01-28,True
+model + regex,sroie_127,total,98.9,98.9,True
+regex,sroie_128,vendor_name,GREAT ZONE HOUSEHOLD CENTRE SDN BHD,GREAT ZONE HOUSEHOLD CENTRE SDN BHD,True
+regex,sroie_128,date,2018-02-18,2018-02-18,True
+regex,sroie_128,total,367.3,367.3,True
+model,sroie_128,vendor_name,GREAT ZONE HOUSEHOLD CENTRE SDN BHD,GREAT ZONE HOUSEHOLD CENTRE SDN BHD,True
+model,sroie_128,date,2018-02-18,2018-02-18,True
+model,sroie_128,total,367.3,367.3,True
+model + regex,sroie_128,vendor_name,GREAT ZONE HOUSEHOLD CENTRE SDN BHD,GREAT ZONE HOUSEHOLD CENTRE SDN BHD,True
+model + regex,sroie_128,date,2018-02-18,2018-02-18,True
+model + regex,sroie_128,total,367.3,367.3,True
+regex,sroie_129,vendor_name,SAYANG YOU STATION SDN BHD,SAYANG YOU STATION SDN BHD,True
+regex,sroie_129,date,2018-02-28,2018-02-28,True
+regex,sroie_129,total,4.1,4.1,True
+model,sroie_129,vendor_name,SAYANG YOU STATION SDN BHD,JUWITA WEDDINGS SAYANG YOU STATION SDN BHD,False
+model,sroie_129,date,2018-02-28,2018-02-28,True
+model,sroie_129,total,4.1,4.1,True
+model + regex,sroie_129,vendor_name,SAYANG YOU STATION SDN BHD,JUWITA WEDDINGS SAYANG YOU STATION SDN BHD,False
+model + regex,sroie_129,date,2018-02-28,2018-02-28,True
+model + regex,sroie_129,total,4.1,4.1,True
+regex,sroie_130,vendor_name,IMAGE PRINTEC (M) SON BHD,IMAGE PRINTEC (M) SON BHD,True
+regex,sroie_130,date,2018-02-23,2018-02-23,True
+regex,sroie_130,total,7.2,7.65,False
+model,sroie_130,vendor_name,IMAGE PRINTEC (M) SON BHD,IMAGE PRINTEC (M) SON BHD,True
+model,sroie_130,date,2018-02-23,2018-02-23,True
+model,sroie_130,total,7.2,7.65,False
+model + regex,sroie_130,vendor_name,IMAGE PRINTEC (M) SON BHD,IMAGE PRINTEC (M) SON BHD,True
+model + regex,sroie_130,date,2018-02-23,2018-02-23,True
+model + regex,sroie_130,total,7.2,7.65,False
+regex,sroie_131,vendor_name,HUGO TRADING SDN BHD,HUGO TRADING SDN BHD Tota,False
+regex,sroie_131,date,2018-01-13,2018-01-13,True
+regex,sroie_131,total,40.8,40.8,True
+model,sroie_131,vendor_name,HUGO TRADING SDN BHD,HUGO TRADING SDN BHD,True
+model,sroie_131,date,2018-01-13,2018-01-13,True
+model,sroie_131,total,40.8,40.8,True
+model + regex,sroie_131,vendor_name,HUGO TRADING SDN BHD,HUGO TRADING SDN BHD,True
+model + regex,sroie_131,date,2018-01-13,2018-01-13,True
+model + regex,sroie_131,total,40.8,40.8,True
+regex,sroie_132,vendor_name,SATU KAMPUNG ENTERPRISE SDN BHD,SATU KAMPUNG ENTERPRISE SDN BHD,True
+regex,sroie_132,total,63.0,63.0,True
+model,sroie_132,vendor_name,SATU KAMPUNG ENTERPRISE SDN BHD,SATU KAMPUNG ENTERPRISE SDN BHD,True
+model,sroie_132,total,63.0,63.0,True
+model + regex,sroie_132,vendor_name,SATU KAMPUNG ENTERPRISE SDN BHD,SATU KAMPUNG ENTERPRISE SDN BHD,True
+model + regex,sroie_132,total,63.0,63.0,True
+regex,sroie_133,vendor_name,SATU KAMPUNG ENTERPRISE SDN BHD,SATU KAMPUNG ENTERPRISE SDN BHD,True
+regex,sroie_133,date,2014-01-13,2014-01-13,True
+regex,sroie_133,total,20.0,20.0,True
+model,sroie_133,vendor_name,SATU KAMPUNG ENTERPRISE SDN BHD,SATU KAMPUNG ENTERPRISE SDN BHD,True
+model,sroie_133,date,2014-01-13,2014-01-13,True
+model,sroie_133,total,20.0,20.0,True
+model + regex,sroie_133,vendor_name,SATU KAMPUNG ENTERPRISE SDN BHD,SATU KAMPUNG ENTERPRISE SDN BHD,True
+model + regex,sroie_133,date,2014-01-13,2014-01-13,True
+model + regex,sroie_133,total,20.0,20.0,True
+regex,sroie_134,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+regex,sroie_134,date,2018-03-19,2018-03-19,True
+regex,sroie_134,total,226.6,226.6,True
+model,sroie_134,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+model,sroie_134,date,2018-03-19,2018-03-19,True
+model,sroie_134,total,226.6,226.6,True
+model + regex,sroie_134,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+model + regex,sroie_134,date,2018-03-19,2018-03-19,True
+model + regex,sroie_134,total,226.6,226.6,True
+regex,sroie_135,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+regex,sroie_135,date,2018-03-25,2018-03-25,True
+regex,sroie_135,total,204.2,16204.2,False
+model,sroie_135,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+model,sroie_135,date,2018-03-25,2018-03-25,True
+model,sroie_135,total,204.2,204.2,True
+model + regex,sroie_135,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+model + regex,sroie_135,date,2018-03-25,2018-03-25,True
+model + regex,sroie_135,total,204.2,204.2,True
+regex,sroie_136,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+regex,sroie_136,date,2018-03-25,2018-03-25,True
+regex,sroie_136,total,119.55,60119.57,False
+model,sroie_136,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+model,sroie_136,date,2018-03-25,2018-03-25,True
+model,sroie_136,total,119.55,119.55,True
+model + regex,sroie_136,vendor_name,PRINT EXPERT SDN BHD,PRINT EXPERT SDN BHD,True
+model + regex,sroie_136,date,2018-03-25,2018-03-25,True
+model + regex,sroie_136,total,119.55,119.55,True
+regex,sroie_137,vendor_name,POPULAR BOOK CO. (M) SDN BHD,CO. (M) SDN BHD,False
+regex,sroie_137,date,2018-03-05,2018-03-05,True
+regex,sroie_137,total,30.5,48.0,False
+model,sroie_137,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model,sroie_137,date,2018-03-05,2018-03-05,True
+model,sroie_137,total,30.5,30.5,True
+model + regex,sroie_137,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model + regex,sroie_137,date,2018-03-05,2018-03-05,True
+model + regex,sroie_137,total,30.5,30.5,True
+regex,sroie_138,vendor_name,POPULAR BOOK CO. (M) SDN BHD,CO. (M) SDN BHD,False
+regex,sroie_138,date,2018-03-08,2018-03-08,True
+regex,sroie_138,total,30.7,88.0,False
+model,sroie_138,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model,sroie_138,date,2018-03-08,2018-03-08,True
+model,sroie_138,total,30.7,30.7,True
+model + regex,sroie_138,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model + regex,sroie_138,date,2018-03-08,2018-03-08,True
+model + regex,sroie_138,total,30.7,30.7,True
+regex,sroie_139,vendor_name,POPULAR BOOK CO. (M) SDN BHD,CO. (M) SDN BHD,False
+regex,sroie_139,date,2018-03-06,2018-03-06,True
+regex,sroie_139,total,12.15,12.15,True
+model,sroie_139,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model,sroie_139,date,2018-03-06,2018-03-06,True
+model,sroie_139,total,12.15,12.15,True
+model + regex,sroie_139,vendor_name,POPULAR BOOK CO. (M) SDN BHD,POPULAR BOOK CO. (M) SDN BHD,True
+model + regex,sroie_139,date,2018-03-06,2018-03-06,True
+model + regex,sroie_139,total,12.15,12.15,True
+regex,sroie_140,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD (126926-H),False
+regex,sroie_140,date,2018-03-21,2018-03-21,True
+regex,sroie_140,total,65.1,65.1,True
+model,sroie_140,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model,sroie_140,date,2018-03-21,2018-03-21,True
+model,sroie_140,total,65.1,65.1,True
+model + regex,sroie_140,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model + regex,sroie_140,date,2018-03-21,2018-03-21,True
+model + regex,sroie_140,total,65.1,65.1,True
+regex,sroie_141,vendor_name,FLORISM DE ART,PAVILION KUALA LUMPUR,False
+regex,sroie_141,date,2018-01-14,2018-01-14,True
+regex,sroie_141,total,750.0,750.0,True
+model,sroie_141,vendor_name,FLORISM DE ART,FLORISM DE ART,True
+model,sroie_141,date,2018-01-14,2018-01-14,True
+model,sroie_141,total,750.0,750.0,True
+model + regex,sroie_141,vendor_name,FLORISM DE ART,FLORISM DE ART,True
+model + regex,sroie_141,date,2018-01-14,2018-01-14,True
+model + regex,sroie_141,total,750.0,750.0,True
+regex,sroie_142,vendor_name,Dewina Host Sdn Bhd,Dewina Host Sdn Bhd (434286-P),False
+regex,sroie_142,date,2018-03-27,2018-03-27,True
+regex,sroie_142,total,63.9,70.0,False
+model,sroie_142,vendor_name,Dewina Host Sdn Bhd,Burger King,False
+model,sroie_142,date,2018-03-27,2018-03-27,True
+model,sroie_142,total,63.9,63.9,True
+model + regex,sroie_142,vendor_name,Dewina Host Sdn Bhd,Burger King,False
+model + regex,sroie_142,date,2018-03-27,2018-03-27,True
+model + regex,sroie_142,total,63.9,63.9,True
+regex,sroie_143,vendor_name,Dream Arts,Dream Arts,True
+regex,sroie_143,date,2018-03-29,2018-03-29,True
+regex,sroie_143,total,15.0,15.0,True
+model,sroie_143,vendor_name,Dream Arts,Dream Arts,True
+model,sroie_143,date,2018-03-29,2018-03-29,True
+model,sroie_143,total,15.0,15.0,True
+model + regex,sroie_143,vendor_name,Dream Arts,Dream Arts,True
+model + regex,sroie_143,date,2018-03-29,2018-03-29,True
+model + regex,sroie_143,total,15.0,15.0,True
+regex,sroie_144,vendor_name,Guardian Health And Beauty Sdn Bhd,Guardian Health And Beauty Sdn Bhd,True
+regex,sroie_144,date,2018-01-01,2018-01-01,True
+regex,sroie_144,total,22.45,22.45,True
+model,sroie_144,vendor_name,Guardian Health And Beauty Sdn Bhd,Guardian Health And Beauty Sdn Bhd,True
+model,sroie_144,date,2018-01-01,2018-01-01,True
+model,sroie_144,total,22.45,22.45,True
+model + regex,sroie_144,vendor_name,Guardian Health And Beauty Sdn Bhd,Guardian Health And Beauty Sdn Bhd,True
+model + regex,sroie_144,date,2018-01-01,2018-01-01,True
+model + regex,sroie_144,total,22.45,22.45,True
+regex,sroie_145,vendor_name,MEI LET RESTAURANT,MEI LET RESTAURANT,True
+regex,sroie_145,date,2017-02-03,2017-02-03,True
+regex,sroie_145,total,68.9,68.9,True
+model,sroie_145,vendor_name,MEI LET RESTAURANT,MEI LET RESTAURANT,True
+model,sroie_145,date,2017-02-03,2017-02-03,True
+model,sroie_145,total,68.9,68.9,True
+model + regex,sroie_145,vendor_name,MEI LET RESTAURANT,MEI LET RESTAURANT,True
+model + regex,sroie_145,date,2017-02-03,2017-02-03,True
+model + regex,sroie_145,total,68.9,68.9,True
+regex,sroie_146,vendor_name,KING'S CONFECTIONERY S/B,"LOT NO. G23, GIANT KELANA JAYA",False
+regex,sroie_146,date,2017-02-07,2017-02-07,True
+regex,sroie_146,total,9.9,0.56,False
+model,sroie_146,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B,True
+model,sroie_146,date,2017-02-07,2017-02-07,True
+model,sroie_146,total,9.9,,False
+model + regex,sroie_146,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B,True
+model + regex,sroie_146,date,2017-02-07,2017-02-07,True
+model + regex,sroie_146,total,9.9,0.56,False
+regex,sroie_147,vendor_name,KING'S CONFECTIONERY S/B,473 PETALING JAYA,False
+regex,sroie_147,date,2017-02-23,2017-02-23,True
+regex,sroie_147,total,7.2,0.41,False
+model,sroie_147,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B,True
+model,sroie_147,date,2017-02-23,2017-02-23,True
+model,sroie_147,total,7.2,,False
+model + regex,sroie_147,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B,True
+model + regex,sroie_147,date,2017-02-23,2017-02-23,True
+model + regex,sroie_147,total,7.2,0.41,False
+regex,sroie_148,vendor_name,CLIVE9 PHARMACY SON BHD,CLIVE9 PHARMACY SON BHD,True
+regex,sroie_148,date,2017-03-31,2017-03-31,True
+regex,sroie_148,total,12.15,69.0,False
+model,sroie_148,vendor_name,CLIVE9 PHARMACY SON BHD,CLIVE9 PHARMACY SON BHD,True
+model,sroie_148,date,2017-03-31,2017-03-31,True
+model,sroie_148,total,12.15,12.15,True
+model + regex,sroie_148,vendor_name,CLIVE9 PHARMACY SON BHD,CLIVE9 PHARMACY SON BHD,True
+model + regex,sroie_148,date,2017-03-31,2017-03-31,True
+model + regex,sroie_148,total,12.15,12.15,True
+regex,sroie_149,vendor_name,TANJONGMAS BOOKCENTRE (PJ) SDN BHD,TANJONGMAS BOOKCENTRE (PJ) SDN BHD,True
+regex,sroie_149,date,2017-03-17,2017-03-17,True
+regex,sroie_149,total,62.0,62.0,True
+model,sroie_149,vendor_name,TANJONGMAS BOOKCENTRE (PJ) SDN BHD,TANJONGMAS BOOKCENTRE (PJ) SDN BHD,True
+model,sroie_149,date,2017-03-17,2017-03-17,True
+model,sroie_149,total,62.0,62.0,True
+model + regex,sroie_149,vendor_name,TANJONGMAS BOOKCENTRE (PJ) SDN BHD,TANJONGMAS BOOKCENTRE (PJ) SDN BHD,True
+model + regex,sroie_149,date,2017-03-17,2017-03-17,True
+model + regex,sroie_149,total,62.0,62.0,True
+regex,sroie_150,vendor_name,SEMBOYAN TEGAS SDN BHD,SEMBOYAN TEGAS SDN BHD LB,False
+regex,sroie_150,date,2018-03-06,2018-03-06,True
+regex,sroie_150,total,27.0,27.0,True
+model,sroie_150,vendor_name,SEMBOYAN TEGAS SDN BHD,SEMBOYAN TEGAS SDN BHD,True
+model,sroie_150,date,2018-03-06,2018-03-06,True
+model,sroie_150,total,27.0,27.0,True
+model + regex,sroie_150,vendor_name,SEMBOYAN TEGAS SDN BHD,SEMBOYAN TEGAS SDN BHD,True
+model + regex,sroie_150,date,2018-03-06,2018-03-06,True
+model + regex,sroie_150,total,27.0,27.0,True
+regex,sroie_151,vendor_name,BEMED (SP) SDN. BHD,BEMED (SP) SDN. BHD,True
+regex,sroie_151,date,2017-01-02,2017-01-02,True
+regex,sroie_151,total,165.0,165.0,True
+model,sroie_151,vendor_name,BEMED (SP) SDN. BHD,BEMED (SP) SDN. BHD,True
+model,sroie_151,date,2017-01-02,2017-01-02,True
+model,sroie_151,total,165.0,165.0,True
+model + regex,sroie_151,vendor_name,BEMED (SP) SDN. BHD,BEMED (SP) SDN. BHD,True
+model + regex,sroie_151,date,2017-01-02,2017-01-02,True
+model + regex,sroie_151,total,165.0,165.0,True
+regex,sroie_152,vendor_name,YONG CEN ENTERPRISE,' YONG CEN ENTERPRISE,True
+regex,sroie_152,date,2017-02-11,2017-02-11,True
+regex,sroie_152,total,19.1,19.1,True
+model,sroie_152,vendor_name,YONG CEN ENTERPRISE,' YONG CEN ENTERPRISE,True
+model,sroie_152,date,2017-02-11,2017-02-11,True
+model,sroie_152,total,19.1,19.1,True
+model + regex,sroie_152,vendor_name,YONG CEN ENTERPRISE,' YONG CEN ENTERPRISE,True
+model + regex,sroie_152,date,2017-02-11,2017-02-11,True
+model + regex,sroie_152,total,19.1,19.1,True
+regex,sroie_153,vendor_name,FIVE STAR CASH & CARRY,Partyl kann,False
+regex,sroie_153,date,2017-01-05,2017-01-05,True
+regex,sroie_153,total,90.0,90.0,True
+model,sroie_153,vendor_name,FIVE STAR CASH & CARRY,FIVE STAR CASH & CARRY,True
+model,sroie_153,date,2017-01-05,2017-01-05,True
+model,sroie_153,total,90.0,90.0,True
+model + regex,sroie_153,vendor_name,FIVE STAR CASH & CARRY,FIVE STAR CASH & CARRY,True
+model + regex,sroie_153,date,2017-01-05,2017-01-05,True
+model + regex,sroie_153,total,90.0,90.0,True
+regex,sroie_154,vendor_name,The Cut Steakhouse &Burgers,The Cut Steakhouse &Burgers,True
+regex,sroie_154,date,2017-01-01,2017-01-01,True
+regex,sroie_154,total,167.55,167.56,True
+model,sroie_154,vendor_name,The Cut Steakhouse &Burgers,The Cut Steakhouse &Burgers,True
+model,sroie_154,date,2017-01-01,2017-01-01,True
+model,sroie_154,total,167.55,167.55,True
+model + regex,sroie_154,vendor_name,The Cut Steakhouse &Burgers,The Cut Steakhouse &Burgers,True
+model + regex,sroie_154,date,2017-01-01,2017-01-01,True
+model + regex,sroie_154,total,167.55,167.55,True
+regex,sroie_155,vendor_name,MEI LET RESTAURANT,MEI LET RESTAURANT,True
+regex,sroie_155,date,2017-01-12,2017-01-12,True
+regex,sroie_155,total,59.35,59.35,True
+model,sroie_155,vendor_name,MEI LET RESTAURANT,MEI LET RESTAURANT,True
+model,sroie_155,date,2017-01-12,2017-01-12,True
+model,sroie_155,total,59.35,59.35,True
+model + regex,sroie_155,vendor_name,MEI LET RESTAURANT,MEI LET RESTAURANT,True
+model + regex,sroie_155,date,2017-01-12,2017-01-12,True
+model + regex,sroie_155,total,59.35,59.35,True
+regex,sroie_156,vendor_name,S&Y STATIONERY,S&Y STATIONERY,True
+regex,sroie_156,date,2017-01-09,2017-01-09,True
+regex,sroie_156,total,1.4,1.4,True
+model,sroie_156,vendor_name,S&Y STATIONERY,S&Y STATIONERY,True
+model,sroie_156,date,2017-01-09,2017-01-09,True
+model,sroie_156,total,1.4,1.4,True
+model + regex,sroie_156,vendor_name,S&Y STATIONERY,S&Y STATIONERY,True
+model + regex,sroie_156,date,2017-01-09,2017-01-09,True
+model + regex,sroie_156,total,1.4,1.4,True
+regex,sroie_157,vendor_name,BEMED (SP) SDN. BHD,BEMED (SP) SDN. BHD,True
+regex,sroie_157,date,2017-01-20,2017-01-20,True
+regex,sroie_157,total,203.0,203.0,True
+model,sroie_157,vendor_name,BEMED (SP) SDN. BHD,BEMED (SP) SDN. BHD,True
+model,sroie_157,date,2017-01-20,2017-01-20,True
+model,sroie_157,total,203.0,203.0,True
+model + regex,sroie_157,vendor_name,BEMED (SP) SDN. BHD,BEMED (SP) SDN. BHD,True
+model + regex,sroie_157,date,2017-01-20,2017-01-20,True
+model + regex,sroie_157,total,203.0,203.0,True
+regex,sroie_158,vendor_name,BIRU PETROLEUM,Co.No:001684044-P,False
+regex,sroie_158,date,2016-11-17,2016-11-17,True
+regex,sroie_158,total,6.4,6.4,True
+model,sroie_158,vendor_name,BIRU PETROLEUM,BIRU PETROLEUM,True
+model,sroie_158,date,2016-11-17,2016-11-17,True
+model,sroie_158,total,6.4,6.4,True
+model + regex,sroie_158,vendor_name,BIRU PETROLEUM,BIRU PETROLEUM,True
+model + regex,sroie_158,date,2016-11-17,2016-11-17,True
+model + regex,sroie_158,total,6.4,6.4,True
+regex,sroie_159,vendor_name,Segi Cash & Carry Sdn.Bhd,Segi Cash & Carry Sdn.Bhd,True
+regex,sroie_159,date,2017-02-06,2017-02-06,True
+regex,sroie_159,total,27.0,27.0,True
+model,sroie_159,vendor_name,Segi Cash & Carry Sdn.Bhd,Segi Cash & Carry Sdn.Bhd,True
+model,sroie_159,date,2017-02-06,2017-02-06,True
+model,sroie_159,total,27.0,27.0,True
+model + regex,sroie_159,vendor_name,Segi Cash & Carry Sdn.Bhd,Segi Cash & Carry Sdn.Bhd,True
+model + regex,sroie_159,date,2017-02-06,2017-02-06,True
+model + regex,sroie_159,total,27.0,27.0,True
+regex,sroie_160,vendor_name,C W KHOO HARDWARE SDN BHD,C W KHOO HARDWARE SDN BHD,True
+regex,sroie_160,date,2018-04-26,2018-04-26,True
+regex,sroie_160,total,84.8,84.8,True
+model,sroie_160,vendor_name,C W KHOO HARDWARE SDN BHD,C W KHOO HARDWARE SDN BHD,True
+model,sroie_160,date,2018-04-26,2018-04-26,True
+model,sroie_160,total,84.8,84.8,True
+model + regex,sroie_160,vendor_name,C W KHOO HARDWARE SDN BHD,C W KHOO HARDWARE SDN BHD,True
+model + regex,sroie_160,date,2018-04-26,2018-04-26,True
+model + regex,sroie_160,total,84.8,84.8,True
+regex,sroie_161,vendor_name,CHA FOR TEA,CHA FOR TEA,True
+regex,sroie_161,date,2018-04-19,2018-04-19,True
+regex,sroie_161,total,46.25,46.25,True
+model,sroie_161,vendor_name,CHA FOR TEA,,False
+model,sroie_161,date,2018-04-19,2018-04-19,True
+model,sroie_161,total,46.25,46.25,True
+model + regex,sroie_161,vendor_name,CHA FOR TEA,CHA FOR TEA,True
+model + regex,sroie_161,date,2018-04-19,2018-04-19,True
+model + regex,sroie_161,total,46.25,46.25,True
+regex,sroie_162,vendor_name,PLATINUM RACKING SDN BHD,PLATINUM RACKING SDN BHD,True
+regex,sroie_162,date,2018-04-22,2018-04-22,True
+regex,sroie_162,total,23.0,23.0,True
+model,sroie_162,vendor_name,PLATINUM RACKING SDN BHD,PLATINUM RACKING SDN BHD,True
+model,sroie_162,date,2018-04-22,2018-04-22,True
+model,sroie_162,total,23.0,23.0,True
+model + regex,sroie_162,vendor_name,PLATINUM RACKING SDN BHD,PLATINUM RACKING SDN BHD,True
+model + regex,sroie_162,date,2018-04-22,2018-04-22,True
+model + regex,sroie_162,total,23.0,23.0,True
+regex,sroie_163,vendor_name,C W KHOO HARDWARE SDN BHD,C W KHOO HARDWARE SDN BHD,True
+regex,sroie_163,date,2018-03-31,2018-03-31,True
+regex,sroie_163,total,14.65,14.65,True
+model,sroie_163,vendor_name,C W KHOO HARDWARE SDN BHD,C W KHOO HARDWARE SDN BHD,True
+model,sroie_163,date,2018-03-31,2018-03-31,True
+model,sroie_163,total,14.65,14.65,True
+model + regex,sroie_163,vendor_name,C W KHOO HARDWARE SDN BHD,C W KHOO HARDWARE SDN BHD,True
+model + regex,sroie_163,date,2018-03-31,2018-03-31,True
+model + regex,sroie_163,total,14.65,14.65,True
+regex,sroie_164,vendor_name,TANJONGMAS BOOKCENTRE (PJ) SON BHD,TANJONGMAS BOOKCENTRE (PJ) SON BHD,True
+regex,sroie_164,date,2017-04-02,2017-04-02,True
+regex,sroie_164,total,4.3,4.3,True
+model,sroie_164,vendor_name,TANJONGMAS BOOKCENTRE (PJ) SON BHD,TANJONGMAS BOOKCENTRE (PJ) SON BHD,True
+model,sroie_164,date,2017-04-02,2017-04-02,True
+model,sroie_164,total,4.3,4.3,True
+model + regex,sroie_164,vendor_name,TANJONGMAS BOOKCENTRE (PJ) SON BHD,TANJONGMAS BOOKCENTRE (PJ) SON BHD,True
+model + regex,sroie_164,date,2017-04-02,2017-04-02,True
+model + regex,sroie_164,total,4.3,4.3,True
+regex,sroie_165,vendor_name,BEMED (SP) SON. BHD,BEMED (SP) SON. BHD,True
+regex,sroie_165,date,2017-04-01,2017-04-01,True
+regex,sroie_165,total,165.0,165.0,True
+model,sroie_165,vendor_name,BEMED (SP) SON. BHD,BEMED (SP) SON. BHD,True
+model,sroie_165,date,2017-04-01,2017-04-01,True
+model,sroie_165,total,165.0,165.0,True
+model + regex,sroie_165,vendor_name,BEMED (SP) SON. BHD,BEMED (SP) SON. BHD,True
+model + regex,sroie_165,date,2017-04-01,2017-04-01,True
+model + regex,sroie_165,total,165.0,165.0,True
+regex,sroie_166,vendor_name,AMANO MALAYSIA SDN BHD,AMANO MALAYSIA SDN BHD (682288-V),False
+regex,sroie_166,date,2017-04-30,2017-04-30,True
+regex,sroie_166,total,3.0,3.0,True
+model,sroie_166,vendor_name,AMANO MALAYSIA SDN BHD,AMANO MALAYSIA SDN BHD,True
+model,sroie_166,date,2017-04-30,2017-04-30,True
+model,sroie_166,total,3.0,3.0,True
+model + regex,sroie_166,vendor_name,AMANO MALAYSIA SDN BHD,AMANO MALAYSIA SDN BHD,True
+model + regex,sroie_166,date,2017-04-30,2017-04-30,True
+model + regex,sroie_166,total,3.0,3.0,True
+regex,sroie_167,vendor_name,AMANO MALAYSIA SON BHD,AMANO MALAYSIA SON BHD (682288-V),False
+regex,sroie_167,date,2017-04-30,2017-04-30,True
+regex,sroie_167,total,1.0,1.0,True
+model,sroie_167,vendor_name,AMANO MALAYSIA SON BHD,AMANO MALAYSIA SON BHD,True
+model,sroie_167,date,2017-04-30,2017-04-30,True
+model,sroie_167,total,1.0,1.0,True
+model + regex,sroie_167,vendor_name,AMANO MALAYSIA SON BHD,AMANO MALAYSIA SON BHD,True
+model + regex,sroie_167,date,2017-04-30,2017-04-30,True
+model + regex,sroie_167,total,1.0,1.0,True
+regex,sroie_168,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+regex,sroie_168,total,47.15,47.15,True
+model,sroie_168,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model,sroie_168,total,47.15,47.15,True
+model + regex,sroie_168,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model + regex,sroie_168,total,47.15,47.15,True
+regex,sroie_169,vendor_name,Segi Cash & Carry Sdn. Bhd,Segi Cash & Carry Sdn. Bhd,True
+regex,sroie_169,date,2017-05-11,2017-05-11,True
+regex,sroie_169,total,83.5,23.55,False
+model,sroie_169,vendor_name,Segi Cash & Carry Sdn. Bhd,Segi Cash & Carry Sdn. Bhd,True
+model,sroie_169,date,2017-05-11,2017-05-11,True
+model,sroie_169,total,83.5,23.55,False
+model + regex,sroie_169,vendor_name,Segi Cash & Carry Sdn. Bhd,Segi Cash & Carry Sdn. Bhd,True
+model + regex,sroie_169,date,2017-05-11,2017-05-11,True
+model + regex,sroie_169,total,83.5,23.55,False
+regex,sroie_170,vendor_name,KING'S CONFECTIONERY S/B,47301 PETALING JAYA,False
+regex,sroie_170,date,2017-05-21,2017-05-21,True
+regex,sroie_170,total,27.5,1.55,False
+model,sroie_170,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B,True
+model,sroie_170,date,2017-05-21,2017-05-21,True
+model,sroie_170,total,27.5,27.5,True
+model + regex,sroie_170,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B,True
+model + regex,sroie_170,date,2017-05-21,2017-05-21,True
+model + regex,sroie_170,total,27.5,27.5,True
+regex,sroie_171,vendor_name,YONG CEN ENTERPRISE,YONG CEN ENTERPRISE,True
+regex,sroie_171,date,2017-05-21,2017-05-21,True
+regex,sroie_171,total,108.0,108.0,True
+model,sroie_171,vendor_name,YONG CEN ENTERPRISE,YONG CEN ENTERPRISE,True
+model,sroie_171,date,2017-05-21,2017-05-21,True
+model,sroie_171,total,108.0,108.0,True
+model + regex,sroie_171,vendor_name,YONG CEN ENTERPRISE,YONG CEN ENTERPRISE,True
+model + regex,sroie_171,date,2017-05-21,2017-05-21,True
+model + regex,sroie_171,total,108.0,108.0,True
+regex,sroie_172,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B 273500-U (JJ),False
+regex,sroie_172,date,2017-10-10,2017-10-10,True
+regex,sroie_172,total,70.0,3.96,False
+model,sroie_172,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B,True
+model,sroie_172,date,2017-10-10,2017-10-10,True
+model,sroie_172,total,70.0,,False
+model + regex,sroie_172,vendor_name,KING'S CONFECTIONERY S/B,KING'S CONFECTIONERY S/B,True
+model + regex,sroie_172,date,2017-10-10,2017-10-10,True
+model + regex,sroie_172,total,70.0,3.96,False
+regex,sroie_173,vendor_name,RESTORAN WAN SHF,RESTORAN WAN SHF,True
+regex,sroie_173,date,2017-09-29,2017-09-29,True
+regex,sroie_173,total,164.4,164.4,True
+model,sroie_173,vendor_name,RESTORAN WAN SHF,RESTORAN WAN SHF,True
+model,sroie_173,date,2017-09-29,2017-09-29,True
+model,sroie_173,total,164.4,164.4,True
+model + regex,sroie_173,vendor_name,RESTORAN WAN SHF,RESTORAN WAN SHF,True
+model + regex,sroie_173,date,2017-09-29,2017-09-29,True
+model + regex,sroie_173,total,164.4,164.4,True
+regex,sroie_174,vendor_name,Aneka intertrade Marketing Sdn Bho,Aneka intertrade Marketing Sdn Bho (524463-X),False
+regex,sroie_174,date,2017-06-19,2017-06-19,True
+regex,sroie_174,total,23.8,23.8,True
+model,sroie_174,vendor_name,Aneka intertrade Marketing Sdn Bho,Aneka intertrade Marketing Sdn Bho,True
+model,sroie_174,date,2017-06-19,2017-06-19,True
+model,sroie_174,total,23.8,23.8,True
+model + regex,sroie_174,vendor_name,Aneka intertrade Marketing Sdn Bho,Aneka intertrade Marketing Sdn Bho,True
+model + regex,sroie_174,date,2017-06-19,2017-06-19,True
+model + regex,sroie_174,total,23.8,23.8,True
+regex,sroie_175,vendor_name,Buy Sell Trade Sdn. Bhd,Buy Sell Trade Sdn. Bhd,True
+regex,sroie_175,date,2017-02-04,2017-02-04,True
+regex,sroie_175,total,26.9,26.9,True
+model,sroie_175,vendor_name,Buy Sell Trade Sdn. Bhd,Buy Sell Trade Sdn. Bhd,True
+model,sroie_175,date,2017-02-04,2017-02-04,True
+model,sroie_175,total,26.9,26.9,True
+model + regex,sroie_175,vendor_name,Buy Sell Trade Sdn. Bhd,Buy Sell Trade Sdn. Bhd,True
+model + regex,sroie_175,date,2017-02-04,2017-02-04,True
+model + regex,sroie_175,total,26.9,26.9,True
+regex,sroie_176,vendor_name,99 SPEED MART S/B,TAMAN BERKELEY,False
+regex,sroie_176,date,2017-02-07,2017-02-07,True
+regex,sroie_176,total,37.45,37.44,False
+model,sroie_176,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_176,date,2017-02-07,2017-02-07,True
+model,sroie_176,total,37.45,37.45,True
+model + regex,sroie_176,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_176,date,2017-02-07,2017-02-07,True
+model + regex,sroie_176,total,37.45,37.45,True
+regex,sroie_177,vendor_name,B & BEST RESTAURANT,B & BEST RESTAURANT,True
+regex,sroie_177,date,2017-04-19,2017-04-19,True
+regex,sroie_177,total,14.85,14.85,True
+model,sroie_177,vendor_name,B & BEST RESTAURANT,B & BEST RESTAURANT,True
+model,sroie_177,date,2017-04-19,2017-04-19,True
+model,sroie_177,total,14.85,14.85,True
+model + regex,sroie_177,vendor_name,B & BEST RESTAURANT,B & BEST RESTAURANT,True
+model + regex,sroie_177,date,2017-04-19,2017-04-19,True
+model + regex,sroie_177,total,14.85,14.85,True
+regex,sroie_178,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_178,date,2018-04-05,2018-04-05,True
+regex,sroie_178,total,6.9,6.9,True
+model,sroie_178,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_178,date,2018-04-05,2018-04-05,True
+model,sroie_178,total,6.9,6.9,True
+model + regex,sroie_178,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_178,date,2018-04-05,2018-04-05,True
+model + regex,sroie_178,total,6.9,6.9,True
+regex,sroie_179,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_179,date,2018-04-04,2018-04-04,True
+regex,sroie_179,total,7.6,7.6,True
+model,sroie_179,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_179,date,2018-04-04,2018-04-04,True
+model,sroie_179,total,7.6,7.6,True
+model + regex,sroie_179,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_179,date,2018-04-04,2018-04-04,True
+model + regex,sroie_179,total,7.6,7.6,True
+regex,sroie_180,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_180,date,2018-04-06,2018-04-06,True
+regex,sroie_180,total,7.6,7.6,True
+model,sroie_180,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_180,date,2018-04-06,2018-04-06,True
+model,sroie_180,total,7.6,7.6,True
+model + regex,sroie_180,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_180,date,2018-04-06,2018-04-06,True
+model + regex,sroie_180,total,7.6,7.6,True
+regex,sroie_181,vendor_name,BHPetrol Permas Jaya 2,BHPetrol Permas Jaya 2,True
+regex,sroie_181,date,2018-04-03,2018-04-03,True
+regex,sroie_181,total,50.0,50.0,True
+model,sroie_181,vendor_name,BHPetrol Permas Jaya 2,BHPetrol Permas Jaya 2,True
+model,sroie_181,date,2018-04-03,2018-04-03,True
+model,sroie_181,total,50.0,50.0,True
+model + regex,sroie_181,vendor_name,BHPetrol Permas Jaya 2,BHPetrol Permas Jaya 2,True
+model + regex,sroie_181,date,2018-04-03,2018-04-03,True
+model + regex,sroie_181,total,50.0,50.0,True
+regex,sroie_182,vendor_name,(Freedom Optimum Sdn Bhd),(Freedom Optimum Sdn Bhd),True
+regex,sroie_182,date,2018-04-06,2018-04-06,True
+regex,sroie_182,total,98.0,98.0,True
+model,sroie_182,vendor_name,(Freedom Optimum Sdn Bhd),(Freedom Optimum Sdn Bhd),True
+model,sroie_182,date,2018-04-06,2018-04-06,True
+model,sroie_182,total,98.0,98.0,True
+model + regex,sroie_182,vendor_name,(Freedom Optimum Sdn Bhd),(Freedom Optimum Sdn Bhd),True
+model + regex,sroie_182,date,2018-04-06,2018-04-06,True
+model + regex,sroie_182,total,98.0,98.0,True
+regex,sroie_183,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_183,date,2018-04-14,2018-04-14,True
+regex,sroie_183,total,8.9,8.9,True
+model,sroie_183,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_183,date,2018-04-14,2018-04-14,True
+model,sroie_183,total,8.9,8.9,True
+model + regex,sroie_183,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_183,date,2018-04-14,2018-04-14,True
+model + regex,sroie_183,total,8.9,8.9,True
+regex,sroie_184,vendor_name,AEON CO. (M) EHD (126926-H),AEON CO. (M) EHD (126926-H),True
+regex,sroie_184,date,2018-04-14,2018-04-14,True
+regex,sroie_184,total,50.9,50.92,False
+model,sroie_184,vendor_name,AEON CO. (M) EHD (126926-H),AEON CO. (M) EHD,False
+model,sroie_184,date,2018-04-14,2018-04-14,True
+model,sroie_184,total,50.9,50.9,True
+model + regex,sroie_184,vendor_name,AEON CO. (M) EHD (126926-H),AEON CO. (M) EHD,False
+model + regex,sroie_184,date,2018-04-14,2018-04-14,True
+model + regex,sroie_184,total,50.9,50.9,True
+regex,sroie_185,vendor_name,Triple Six Point Enterprise 666,Triple Six Point Enterprise 666,True
+regex,sroie_185,date,2018-04-23,2018-04-23,True
+regex,sroie_185,total,157.9,157.9,True
+model,sroie_185,vendor_name,Triple Six Point Enterprise 666,Triple Six Point Enterprise 666,True
+model,sroie_185,date,2018-04-23,2018-04-23,True
+model,sroie_185,total,157.9,157.9,True
+model + regex,sroie_185,vendor_name,Triple Six Point Enterprise 666,Triple Six Point Enterprise 666,True
+model + regex,sroie_185,date,2018-04-23,2018-04-23,True
+model + regex,sroie_185,total,157.9,157.9,True
+regex,sroie_186,vendor_name,RESTORAN HWA MUI SUTERA SDN BHD,RESTORAN HWA MUI SUTERA SDN BHD,True
+regex,sroie_186,date,2018-04-29,2018-04-29,True
+regex,sroie_186,total,91.5,91.5,True
+model,sroie_186,vendor_name,RESTORAN HWA MUI SUTERA SDN BHD,RESTORAN HWA MUI SUTERA SDN BHD,True
+model,sroie_186,date,2018-04-29,2018-04-29,True
+model,sroie_186,total,91.5,91.5,True
+model + regex,sroie_186,vendor_name,RESTORAN HWA MUI SUTERA SDN BHD,RESTORAN HWA MUI SUTERA SDN BHD,True
+model + regex,sroie_186,date,2018-04-29,2018-04-29,True
+model + regex,sroie_186,total,91.5,91.5,True
+regex,sroie_187,vendor_name,SECRET RECIPE RESTAURANT,SECRET RECIPE RESTAURANT,True
+regex,sroie_187,date,2018-04-22,2018-04-22,True
+regex,sroie_187,total,41.81,41.81,True
+model,sroie_187,vendor_name,SECRET RECIPE RESTAURANT,SECRET RECIPE RESTAURANT,True
+model,sroie_187,date,2018-04-22,2018-04-22,True
+model,sroie_187,total,41.81,41.81,True
+model + regex,sroie_187,vendor_name,SECRET RECIPE RESTAURANT,SECRET RECIPE RESTAURANT,True
+model + regex,sroie_187,date,2018-04-22,2018-04-22,True
+model + regex,sroie_187,total,41.81,41.81,True
+regex,sroie_188,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD (126926-H),False
+regex,sroie_188,date,2018-04-12,2018-04-12,True
+regex,sroie_188,total,24.1,24.11,True
+model,sroie_188,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model,sroie_188,date,2018-04-12,2018-04-12,True
+model,sroie_188,total,24.1,24.1,True
+model + regex,sroie_188,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model + regex,sroie_188,date,2018-04-12,2018-04-12,True
+model + regex,sroie_188,total,24.1,24.1,True
+regex,sroie_189,vendor_name,Foodelico Sdn. Bhd,Foodelico Sdn. Bhd. (1268140-H),False
+regex,sroie_189,date,2018-04-29,2018-04-29,True
+regex,sroie_189,total,13.0,13.0,True
+model,sroie_189,vendor_name,Foodelico Sdn. Bhd,Foodelico Sdn. Bhd,True
+model,sroie_189,date,2018-04-29,2018-04-29,True
+model,sroie_189,total,13.0,13.0,True
+model + regex,sroie_189,vendor_name,Foodelico Sdn. Bhd,Foodelico Sdn. Bhd,True
+model + regex,sroie_189,date,2018-04-29,2018-04-29,True
+model + regex,sroie_189,total,13.0,13.0,True
+regex,sroie_190,vendor_name,HIGH FIVE ENTERPRISE,Company No : 1351865-X,False
+regex,sroie_190,date,2018-04-05,2018-04-05,True
+regex,sroie_190,total,95.48,95.48,True
+model,sroie_190,vendor_name,HIGH FIVE ENTERPRISE,HIGH FIVE ENTERPRISE,True
+model,sroie_190,date,2018-04-05,2018-04-05,True
+model,sroie_190,total,95.48,95.48,True
+model + regex,sroie_190,vendor_name,HIGH FIVE ENTERPRISE,HIGH FIVE ENTERPRISE,True
+model + regex,sroie_190,date,2018-04-05,2018-04-05,True
+model + regex,sroie_190,total,95.48,95.48,True
+regex,sroie_191,vendor_name,WESTERN EASTERN STATIONERY SDN. BHD,STATIONERY SDN. BHD,False
+regex,sroie_191,date,2018-04-26,2018-04-26,True
+regex,sroie_191,total,42.88,42.88,True
+model,sroie_191,vendor_name,WESTERN EASTERN STATIONERY SDN. BHD,WESTERN EASTERN STATIONERY SDN. BHD,True
+model,sroie_191,date,2018-04-26,2018-04-26,True
+model,sroie_191,total,42.88,,False
+model + regex,sroie_191,vendor_name,WESTERN EASTERN STATIONERY SDN. BHD,WESTERN EASTERN STATIONERY SDN. BHD,True
+model + regex,sroie_191,date,2018-04-26,2018-04-26,True
+model + regex,sroie_191,total,42.88,42.88,True
+regex,sroie_192,vendor_name,Maxincome Resources Sdn Bhd,Maxincome Resources Sdn Bhd (383322-D),False
+regex,sroie_192,date,2018-04-10,2018-04-10,True
+regex,sroie_192,total,5.8,5.0,False
+model,sroie_192,vendor_name,Maxincome Resources Sdn Bhd,,False
+model,sroie_192,date,2018-04-10,2018-04-10,True
+model,sroie_192,total,5.8,5.0,False
+model + regex,sroie_192,vendor_name,Maxincome Resources Sdn Bhd,Maxincome Resources Sdn Bhd (383322-D),False
+model + regex,sroie_192,date,2018-04-10,2018-04-10,True
+model + regex,sroie_192,total,5.8,5.0,False
+regex,sroie_193,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+regex,sroie_193,date,2018-04-27,2018-04-27,True
+regex,sroie_193,total,109.05,6.17,False
+model,sroie_193,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model,sroie_193,date,2018-04-27,2018-04-27,True
+model,sroie_193,total,109.05,109.05,True
+model + regex,sroie_193,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model + regex,sroie_193,date,2018-04-27,2018-04-27,True
+model + regex,sroie_193,total,109.05,109.05,True
+regex,sroie_194,vendor_name,NSK TRADE CITY-SELAYANG,NSK TRADE CITY-SELAYANG (626470-P),False
+regex,sroie_194,date,2017-10-27,2017-10-27,True
+regex,sroie_194,total,9.0,9.0,True
+model,sroie_194,vendor_name,NSK TRADE CITY-SELAYANG,NSK TRADE CITY-SELAYANG,True
+model,sroie_194,date,2017-10-27,2017-10-27,True
+model,sroie_194,total,9.0,,False
+model + regex,sroie_194,vendor_name,NSK TRADE CITY-SELAYANG,NSK TRADE CITY-SELAYANG,True
+model + regex,sroie_194,date,2017-10-27,2017-10-27,True
+model + regex,sroie_194,total,9.0,9.0,True
+regex,sroie_195,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_195,date,2017-07-23,2017-07-23,True
+regex,sroie_195,total,58.0,58.0,True
+model,sroie_195,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_195,date,2017-07-23,2017-07-23,True
+model,sroie_195,total,58.0,58.0,True
+model + regex,sroie_195,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_195,date,2017-07-23,2017-07-23,True
+model + regex,sroie_195,total,58.0,58.0,True
+regex,sroie_196,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_196,date,2017-08-31,2017-08-31,True
+regex,sroie_196,total,1.52,12.6,False
+model,sroie_196,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_196,date,2017-08-31,2017-08-31,True
+model,sroie_196,total,1.52,1.52,True
+model + regex,sroie_196,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_196,date,2017-08-31,2017-08-31,True
+model + regex,sroie_196,total,1.52,1.52,True
+regex,sroie_197,vendor_name,GARDENLA BAKERIES (KL) SON BHD,GARDENLA BAKERIES (KL) SON BHD (139386 X),False
+regex,sroie_197,date,2017-08-29,2017-08-29,True
+regex,sroie_197,total,37.9,37.9,True
+model,sroie_197,vendor_name,GARDENLA BAKERIES (KL) SON BHD,GARDENLA BAKERIES (KL) SON BHD,True
+model,sroie_197,date,2017-08-29,2017-08-29,True
+model,sroie_197,total,37.9,37.9,True
+model + regex,sroie_197,vendor_name,GARDENLA BAKERIES (KL) SON BHD,GARDENLA BAKERIES (KL) SON BHD,True
+model + regex,sroie_197,date,2017-08-29,2017-08-29,True
+model + regex,sroie_197,total,37.9,37.9,True
+regex,sroie_198,vendor_name,PINGHWAI TRADING SDN BHD,PINGHWAI TRADING SDN BHD,True
+regex,sroie_198,date,2017-08-22,2017-08-22,True
+regex,sroie_198,total,393.0,393.0,True
+model,sroie_198,vendor_name,PINGHWAI TRADING SDN BHD,PINGHWAI TRADING SDN BHD,True
+model,sroie_198,date,2017-08-22,2017-08-22,True
+model,sroie_198,total,393.0,393.0,True
+model + regex,sroie_198,vendor_name,PINGHWAI TRADING SDN BHD,PINGHWAI TRADING SDN BHD,True
+model + regex,sroie_198,date,2017-08-22,2017-08-22,True
+model + regex,sroie_198,total,393.0,393.0,True
+regex,sroie_199,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_199,date,2017-08-20,2017-08-20,True
+regex,sroie_199,total,55.14,55.14,True
+model,sroie_199,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_199,date,2017-08-20,2017-08-20,True
+model,sroie_199,total,55.14,55.14,True
+model + regex,sroie_199,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_199,date,2017-08-20,2017-08-20,True
+model + regex,sroie_199,total,55.14,55.14,True
+regex,sroie_200,vendor_name,"GARDENIA BAKERIES (KE, SON BHD","GARDENIA BAKERIES (KE, SON BHD (139386 X)",False
+regex,sroie_200,date,2017-08-18,2017-08-18,True
+regex,sroie_200,total,6.42,16.34,False
+model,sroie_200,vendor_name,"GARDENIA BAKERIES (KE, SON BHD","GARDENIA BAKERIES (KE, SON BHD",True
+model,sroie_200,date,2017-08-18,2017-08-18,True
+model,sroie_200,total,6.42,6.42,True
+model + regex,sroie_200,vendor_name,"GARDENIA BAKERIES (KE, SON BHD","GARDENIA BAKERIES (KE, SON BHD",True
+model + regex,sroie_200,date,2017-08-18,2017-08-18,True
+model + regex,sroie_200,total,6.42,6.42,True
+regex,sroie_201,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD ( 139386 X),False
+regex,sroie_201,date,2017-08-16,2017-08-16,True
+regex,sroie_201,total,59.31,59.31,True
+model,sroie_201,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_201,date,2017-08-16,2017-08-16,True
+model,sroie_201,total,59.31,59.31,True
+model + regex,sroie_201,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_201,date,2017-08-16,2017-08-16,True
+model + regex,sroie_201,total,59.31,59.31,True
+regex,sroie_202,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_202,date,2017-08-15,2017-08-15,True
+regex,sroie_202,total,32.13,32.13,True
+model,sroie_202,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_202,date,2017-08-15,2017-08-15,True
+model,sroie_202,total,32.13,32.13,True
+model + regex,sroie_202,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_202,date,2017-08-15,2017-08-15,True
+model + regex,sroie_202,total,32.13,32.13,True
+regex,sroie_203,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_203,date,2017-08-03,2017-08-03,True
+regex,sroie_203,total,5.09,5.09,True
+model,sroie_203,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_203,date,2017-08-03,2017-08-03,True
+model,sroie_203,total,5.09,5.09,True
+model + regex,sroie_203,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_203,date,2017-08-03,2017-08-03,True
+model + regex,sroie_203,total,5.09,5.09,True
+regex,sroie_204,vendor_name,GARDENIA BAKERIESKL)SDN BHD (139386,GARDENIA BAKERIESKL)SDN BHD (139386 X),False
+regex,sroie_204,date,2017-08-07,2017-08-07,True
+regex,sroie_204,total,60.26,60.26,True
+model,sroie_204,vendor_name,GARDENIA BAKERIESKL)SDN BHD (139386,GARDENIA BAKERIESKL)SDN BHD,False
+model,sroie_204,date,2017-08-07,2017-08-07,True
+model,sroie_204,total,60.26,60.26,True
+model + regex,sroie_204,vendor_name,GARDENIA BAKERIESKL)SDN BHD (139386,GARDENIA BAKERIESKL)SDN BHD,False
+model + regex,sroie_204,date,2017-08-07,2017-08-07,True
+model + regex,sroie_204,total,60.26,60.26,True
+regex,sroie_205,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_205,date,2017-08-04,2017-08-04,True
+regex,sroie_205,total,32.46,32.46,True
+model,sroie_205,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_205,date,2017-08-04,2017-08-04,True
+model,sroie_205,total,32.46,32.46,True
+model + regex,sroie_205,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_205,date,2017-08-04,2017-08-04,True
+model + regex,sroie_205,total,32.46,32.46,True
+regex,sroie_206,vendor_name,GARDENIA BAKERDÈS (KL) SON BHD,GARDENIA BAKERDÈS (KL) SON BHD (139386 X),False
+regex,sroie_206,date,2017-08-01,2017-08-01,True
+regex,sroie_206,total,23.35,23.35,True
+model,sroie_206,vendor_name,GARDENIA BAKERDÈS (KL) SON BHD,GARDENIA BAKERDÈS (KL) SON BHD,True
+model,sroie_206,date,2017-08-01,2017-08-01,True
+model,sroie_206,total,23.35,23.35,True
+model + regex,sroie_206,vendor_name,GARDENIA BAKERDÈS (KL) SON BHD,GARDENIA BAKERDÈS (KL) SON BHD,True
+model + regex,sroie_206,date,2017-08-01,2017-08-01,True
+model + regex,sroie_206,total,23.35,23.35,True
+regex,sroie_207,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_207,date,2017-09-23,2017-09-23,True
+regex,sroie_207,total,14.47,14.47,True
+model,sroie_207,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_207,date,2017-09-23,2017-09-23,True
+model,sroie_207,total,14.47,14.47,True
+model + regex,sroie_207,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_207,date,2017-09-23,2017-09-23,True
+model + regex,sroie_207,total,14.47,14.47,True
+regex,sroie_208,vendor_name,GARDENIA BAKERIES (KL.) SDN BHD,GARDENIA BAKERIES (KL.) SDN BHD (139386 X),False
+regex,sroie_208,date,2017-09-22,2017-09-22,True
+regex,sroie_208,total,79.26,79.26,True
+model,sroie_208,vendor_name,GARDENIA BAKERIES (KL.) SDN BHD,GARDENIA BAKERIES (KL.) SDN BHD,True
+model,sroie_208,date,2017-09-22,2017-09-22,True
+model,sroie_208,total,79.26,79.26,True
+model + regex,sroie_208,vendor_name,GARDENIA BAKERIES (KL.) SDN BHD,GARDENIA BAKERIES (KL.) SDN BHD,True
+model + regex,sroie_208,date,2017-09-22,2017-09-22,True
+model + regex,sroie_208,total,79.26,79.26,True
+regex,sroie_209,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD (139386 X),False
+regex,sroie_209,date,2017-09-21,2017-09-21,True
+regex,sroie_209,total,43.36,43.36,True
+model,sroie_209,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD,True
+model,sroie_209,date,2017-09-21,2017-09-21,True
+model,sroie_209,total,43.36,43.36,True
+model + regex,sroie_209,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD,True
+model + regex,sroie_209,date,2017-09-21,2017-09-21,True
+model + regex,sroie_209,total,43.36,43.36,True
+regex,sroie_210,vendor_name,GARDENIA BAKERIES (K! ) SON BHD,GARDENIA BAKERIES (K! ) SON BHD (139386 X),False
+regex,sroie_210,date,2017-09-20,2017-09-20,True
+regex,sroie_210,total,23.02,24.55,False
+model,sroie_210,vendor_name,GARDENIA BAKERIES (K! ) SON BHD,GARDENIA BAKERIES (K! ) SON BHD,True
+model,sroie_210,date,2017-09-20,2017-09-20,True
+model,sroie_210,total,23.02,23.02,True
+model + regex,sroie_210,vendor_name,GARDENIA BAKERIES (K! ) SON BHD,GARDENIA BAKERIES (K! ) SON BHD,True
+model + regex,sroie_210,date,2017-09-20,2017-09-20,True
+model + regex,sroie_210,total,23.02,23.02,True
+regex,sroie_211,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_211,date,2017-09-14,2017-09-14,True
+regex,sroie_211,total,25.84,25.84,True
+model,sroie_211,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_211,date,2017-09-14,2017-09-14,True
+model,sroie_211,total,25.84,25.84,True
+model + regex,sroie_211,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_211,date,2017-09-14,2017-09-14,True
+model + regex,sroie_211,total,25.84,25.84,True
+regex,sroie_212,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_212,date,2017-09-02,2017-09-02,True
+regex,sroie_212,total,48.57,48.57,True
+model,sroie_212,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_212,date,2017-09-02,2017-09-02,True
+model,sroie_212,total,48.57,48.57,True
+model + regex,sroie_212,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_212,date,2017-09-02,2017-09-02,True
+model + regex,sroie_212,total,48.57,48.57,True
+regex,sroie_213,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD (139386 X),False
+regex,sroie_213,date,2017-09-27,2017-09-27,True
+regex,sroie_213,total,28.98,28.98,True
+model,sroie_213,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD,True
+model,sroie_213,date,2017-09-27,2017-09-27,True
+model,sroie_213,total,28.98,28.98,True
+model + regex,sroie_213,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD,True
+model + regex,sroie_213,date,2017-09-27,2017-09-27,True
+model + regex,sroie_213,total,28.98,28.98,True
+regex,sroie_214,vendor_name,GARDENIA BAKERIES (KL) SON BHD,GARDENIA BAKERIES (KL) SON BHD (139386 X),False
+regex,sroie_214,date,2017-09-26,2017-09-26,True
+regex,sroie_214,total,53.96,53.96,True
+model,sroie_214,vendor_name,GARDENIA BAKERIES (KL) SON BHD,GARDENIA BAKERIES (KL) SON BHD,True
+model,sroie_214,date,2017-09-26,2017-09-26,True
+model,sroie_214,total,53.96,53.96,True
+model + regex,sroie_214,vendor_name,GARDENIA BAKERIES (KL) SON BHD,GARDENIA BAKERIES (KL) SON BHD,True
+model + regex,sroie_214,date,2017-09-26,2017-09-26,True
+model + regex,sroie_214,total,53.96,53.96,True
+regex,sroie_215,vendor_name,GARDENIA BAKERIES (KL) SON BHD,GARDENIA BAKERIES (KL) SON BHD (139386 X),False
+regex,sroie_215,date,2017-09-24,2017-09-24,True
+regex,sroie_215,total,38.55,42.37,False
+model,sroie_215,vendor_name,GARDENIA BAKERIES (KL) SON BHD,GARDENIA BAKERIES (KL) SON BHD,True
+model,sroie_215,date,2017-09-24,2017-09-24,True
+model,sroie_215,total,38.55,38.55,True
+model + regex,sroie_215,vendor_name,GARDENIA BAKERIES (KL) SON BHD,GARDENIA BAKERIES (KL) SON BHD,True
+model + regex,sroie_215,date,2017-09-24,2017-09-24,True
+model + regex,sroie_215,total,38.55,38.55,True
+regex,sroie_216,vendor_name,GARDENIA BAKERIES (RELSDN BHD,GARDENIA BAKERIES (RELSDN BHD (139386 X),False
+regex,sroie_216,date,2017-09-12,2017-09-12,True
+regex,sroie_216,total,84.78,84.78,True
+model,sroie_216,vendor_name,GARDENIA BAKERIES (RELSDN BHD,GARDENIA BAKERIES (RELSDN BHD,True
+model,sroie_216,date,2017-09-12,2017-09-12,True
+model,sroie_216,total,84.78,84.78,True
+model + regex,sroie_216,vendor_name,GARDENIA BAKERIES (RELSDN BHD,GARDENIA BAKERIES (RELSDN BHD,True
+model + regex,sroie_216,date,2017-09-12,2017-09-12,True
+model + regex,sroie_216,total,84.78,84.78,True
+regex,sroie_217,vendor_name,GARDENIA BAKERIES (KLISDN BHD,GARDENIA BAKERIES (KLISDN BHD (139386 X),False
+regex,sroie_217,date,2017-09-06,2017-09-06,True
+regex,sroie_217,total,62.82,62.82,True
+model,sroie_217,vendor_name,GARDENIA BAKERIES (KLISDN BHD,GARDENIA BAKERIES (KLISDN BHD,True
+model,sroie_217,date,2017-09-06,2017-09-06,True
+model,sroie_217,total,62.82,62.82,True
+model + regex,sroie_217,vendor_name,GARDENIA BAKERIES (KLISDN BHD,GARDENIA BAKERIES (KLISDN BHD,True
+model + regex,sroie_217,date,2017-09-06,2017-09-06,True
+model + regex,sroie_217,total,62.82,62.82,True
+regex,sroie_218,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_218,date,2017-10-02,2017-10-02,True
+regex,sroie_218,total,35.58,35.58,True
+model,sroie_218,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_218,date,2017-10-02,2017-10-02,True
+model,sroie_218,total,35.58,35.58,True
+model + regex,sroie_218,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_218,date,2017-10-02,2017-10-02,True
+model + regex,sroie_218,total,35.58,35.58,True
+regex,sroie_219,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_219,date,2017-09-01,2017-09-01,True
+regex,sroie_219,total,5.0,5.0,True
+model,sroie_219,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_219,date,2017-09-01,2017-09-01,True
+model,sroie_219,total,5.0,5.0,True
+model + regex,sroie_219,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_219,date,2017-09-01,2017-09-01,True
+model + regex,sroie_219,total,5.0,5.0,True
+regex,sroie_220,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_220,date,2017-10-28,2017-10-28,True
+regex,sroie_220,total,32.26,32.26,True
+model,sroie_220,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_220,date,2017-10-28,2017-10-28,True
+model,sroie_220,total,32.26,32.26,True
+model + regex,sroie_220,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_220,date,2017-10-28,2017-10-28,True
+model + regex,sroie_220,total,32.26,32.26,True
+regex,sroie_221,vendor_name,GARDENIA BAKERIES (KL)SDN BHD,GARDENIA BAKERIES (KL)SDN BHD (139386 X),False
+regex,sroie_221,date,2017-10-16,2017-10-16,True
+regex,sroie_221,total,42.25,42.25,True
+model,sroie_221,vendor_name,GARDENIA BAKERIES (KL)SDN BHD,GARDENIA BAKERIES (KL)SDN BHD,True
+model,sroie_221,date,2017-10-16,2017-10-16,True
+model,sroie_221,total,42.25,42.25,True
+model + regex,sroie_221,vendor_name,GARDENIA BAKERIES (KL)SDN BHD,GARDENIA BAKERIES (KL)SDN BHD,True
+model + regex,sroie_221,date,2017-10-16,2017-10-16,True
+model + regex,sroie_221,total,42.25,42.25,True
+regex,sroie_222,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_222,date,2017-10-13,2017-10-13,True
+regex,sroie_222,total,39.77,39.77,True
+model,sroie_222,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_222,date,2017-10-13,2017-10-13,True
+model,sroie_222,total,39.77,39.77,True
+model + regex,sroie_222,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_222,date,2017-10-13,2017-10-13,True
+model + regex,sroie_222,total,39.77,39.77,True
+regex,sroie_223,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_223,date,2017-10-11,2017-10-11,True
+regex,sroie_223,total,27.1,27.1,True
+model,sroie_223,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_223,date,2017-10-11,2017-10-11,True
+model,sroie_223,total,27.1,27.1,True
+model + regex,sroie_223,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_223,date,2017-10-11,2017-10-11,True
+model + regex,sroie_223,total,27.1,27.1,True
+regex,sroie_224,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD (139386 X),False
+regex,sroie_224,date,2017-10-07,2017-10-07,True
+regex,sroie_224,total,32.12,32.12,True
+model,sroie_224,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model,sroie_224,date,2017-10-07,2017-10-07,True
+model,sroie_224,total,32.12,32.12,True
+model + regex,sroie_224,vendor_name,GARDENIA BAKERIES (KL) SDN BHD,GARDENIA BAKERIES (KL) SDN BHD,True
+model + regex,sroie_224,date,2017-10-07,2017-10-07,True
+model + regex,sroie_224,total,32.12,32.12,True
+regex,sroie_225,vendor_name,GARDENIA BAKERIES (KL.) SDN BHD,GARDENIA BAKERIES (KL.) SDN BHD (139386 X),False
+regex,sroie_225,date,2017-10-06,2017-10-06,True
+regex,sroie_225,total,33.84,33.84,True
+model,sroie_225,vendor_name,GARDENIA BAKERIES (KL.) SDN BHD,GARDENIA BAKERIES (KL.) SDN BHD,True
+model,sroie_225,date,2017-10-06,2017-10-06,True
+model,sroie_225,total,33.84,33.84,True
+model + regex,sroie_225,vendor_name,GARDENIA BAKERIES (KL.) SDN BHD,GARDENIA BAKERIES (KL.) SDN BHD,True
+model + regex,sroie_225,date,2017-10-06,2017-10-06,True
+model + regex,sroie_225,total,33.84,33.84,True
+regex,sroie_226,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD (139386 X),False
+regex,sroie_226,date,2017-10-27,2017-10-27,True
+regex,sroie_226,total,35.88,35.88,True
+model,sroie_226,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD,True
+model,sroie_226,date,2017-10-27,2017-10-27,True
+model,sroie_226,total,35.88,35.88,True
+model + regex,sroie_226,vendor_name,GARDENIA BAKERIES (KI.) SDN BHD,GARDENIA BAKERIES (KI.) SDN BHD,True
+model + regex,sroie_226,date,2017-10-27,2017-10-27,True
+model + regex,sroie_226,total,35.88,35.88,True
+regex,sroie_227,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD. (974306-T),False
+regex,sroie_227,date,2016-01-31,2016-01-31,True
+regex,sroie_227,total,5.4,5.4,True
+model,sroie_227,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD,True
+model,sroie_227,date,2016-01-31,2016-01-31,True
+model,sroie_227,total,5.4,5.4,True
+model + regex,sroie_227,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD,True
+model + regex,sroie_227,date,2016-01-31,2016-01-31,True
+model + regex,sroie_227,total,5.4,5.4,True
+regex,sroie_228,vendor_name,99 SPEED MART S/B,"JALAN KAPAR, MUKIM KAPAR",False
+regex,sroie_228,date,2016-01-31,2016-01-31,True
+regex,sroie_228,total,262.2,262.2,True
+model,sroie_228,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_228,date,2016-01-31,2016-01-31,True
+model,sroie_228,total,262.2,262.2,True
+model + regex,sroie_228,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_228,date,2016-01-31,2016-01-31,True
+model + regex,sroie_228,total,262.2,262.2,True
+regex,sroie_229,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_229,date,2016-04-18,2016-04-18,True
+regex,sroie_229,total,96.9,96.9,True
+model,sroie_229,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_229,date,2016-04-18,2016-04-18,True
+model,sroie_229,total,96.9,96.9,True
+model + regex,sroie_229,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_229,date,2016-04-18,2016-04-18,True
+model + regex,sroie_229,total,96.9,96.9,True
+regex,sroie_230,vendor_name,KEDAI UEAT & RUNCIT HONG NING SDN. BHD,NING SDN. BHD,False
+regex,sroie_230,date,2016-12-21,2016-12-21,True
+regex,sroie_230,total,8.0,92.3,False
+model,sroie_230,vendor_name,KEDAI UEAT & RUNCIT HONG NING SDN. BHD,KEDAI UEAT & RUNCIT HONG NING SDN. BHD,True
+model,sroie_230,date,2016-12-21,2016-12-21,True
+model,sroie_230,total,8.0,,False
+model + regex,sroie_230,vendor_name,KEDAI UEAT & RUNCIT HONG NING SDN. BHD,KEDAI UEAT & RUNCIT HONG NING SDN. BHD,True
+model + regex,sroie_230,date,2016-12-21,2016-12-21,True
+model + regex,sroie_230,total,8.0,92.3,False
+regex,sroie_231,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,NING SDN. BHD,False
+regex,sroie_231,date,2016-12-24,2016-12-24,True
+regex,sroie_231,total,23.55,220.8,False
+model,sroie_231,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,True
+model,sroie_231,date,2016-12-24,2016-12-24,True
+model,sroie_231,total,23.55,23.55,True
+model + regex,sroie_231,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,True
+model + regex,sroie_231,date,2016-12-24,2016-12-24,True
+model + regex,sroie_231,total,23.55,23.55,True
+regex,sroie_232,vendor_name,Golden Arches Restaurants Sdn Bhd,Golden Arches Restaurants Sdn Bhd,True
+regex,sroie_232,date,2016-12-03,2016-12-03,True
+regex,sroie_232,total,14.7,0.83,False
+model,sroie_232,vendor_name,Golden Arches Restaurants Sdn Bhd,Golden Arches Restaurants Sdn Bhd,True
+model,sroie_232,date,2016-12-03,2016-12-03,True
+model,sroie_232,total,14.7,14.7,True
+model + regex,sroie_232,vendor_name,Golden Arches Restaurants Sdn Bhd,Golden Arches Restaurants Sdn Bhd,True
+model + regex,sroie_232,date,2016-12-03,2016-12-03,True
+model + regex,sroie_232,total,14.7,14.7,True
+regex,sroie_233,vendor_name,GUDANG HASIL RESTAURANT SDN BHD,GUDANG HASIL RESTAURANT SDN BHD,True
+regex,sroie_233,date,2016-12-02,2016-12-02,True
+regex,sroie_233,total,15.8,15.8,True
+model,sroie_233,vendor_name,GUDANG HASIL RESTAURANT SDN BHD,GUDANG HASIL RESTAURANT SDN BHD,True
+model,sroie_233,date,2016-12-02,2016-12-02,True
+model,sroie_233,total,15.8,15.8,True
+model + regex,sroie_233,vendor_name,GUDANG HASIL RESTAURANT SDN BHD,GUDANG HASIL RESTAURANT SDN BHD,True
+model + regex,sroie_233,date,2016-12-02,2016-12-02,True
+model + regex,sroie_233,total,15.8,15.8,True
+regex,sroie_234,vendor_name,99 SPEED MART S/B,TAMAN BERKELEY,False
+regex,sroie_234,date,2016-12-06,2016-12-06,True
+regex,sroie_234,total,85.45,85.44,False
+model,sroie_234,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_234,date,2016-12-06,2016-12-06,True
+model,sroie_234,total,85.45,85.45,True
+model + regex,sroie_234,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_234,date,2016-12-06,2016-12-06,True
+model + regex,sroie_234,total,85.45,85.45,True
+regex,sroie_235,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,NING SDN. BHD,False
+regex,sroie_235,date,2016-02-02,2016-02-02,True
+regex,sroie_235,total,676.0,676.0,True
+model,sroie_235,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,True
+model,sroie_235,date,2016-02-02,2016-02-02,True
+model,sroie_235,total,676.0,676.0,True
+model + regex,sroie_235,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,True
+model + regex,sroie_235,date,2016-02-02,2016-02-02,True
+model + regex,sroie_235,total,676.0,676.0,True
+regex,sroie_236,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+regex,sroie_236,date,2016-02-01,2016-02-01,True
+regex,sroie_236,total,26.4,26.4,True
+model,sroie_236,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+model,sroie_236,date,2016-02-01,2016-02-01,True
+model,sroie_236,total,26.4,26.4,True
+model + regex,sroie_236,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+model + regex,sroie_236,date,2016-02-01,2016-02-01,True
+model + regex,sroie_236,total,26.4,26.4,True
+regex,sroie_237,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_237,date,2016-02-21,2016-02-21,True
+regex,sroie_237,total,30.9,30.9,True
+model,sroie_237,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_237,date,2016-02-21,2016-02-21,True
+model,sroie_237,total,30.9,30.9,True
+model + regex,sroie_237,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_237,date,2016-02-21,2016-02-21,True
+model + regex,sroie_237,total,30.9,30.9,True
+regex,sroie_238,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+regex,sroie_238,date,2016-01-10,2016-01-10,True
+regex,sroie_238,total,8.1,8.1,True
+model,sroie_238,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+model,sroie_238,date,2016-01-10,2016-01-10,True
+model,sroie_238,total,8.1,8.1,True
+model + regex,sroie_238,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+model + regex,sroie_238,date,2016-01-10,2016-01-10,True
+model + regex,sroie_238,total,8.1,8.1,True
+regex,sroie_239,vendor_name,MR. D.I.Y. (KUCHAI) SON BHD,MR. D.I.Y. (KUCHAI) SON BHD,True
+regex,sroie_239,date,2016-01-11,2016-01-11,True
+regex,sroie_239,total,7.0,7.0,True
+model,sroie_239,vendor_name,MR. D.I.Y. (KUCHAI) SON BHD,MR. D.I.Y. (KUCHAI) SON BHD,True
+model,sroie_239,date,2016-01-11,2016-01-11,True
+model,sroie_239,total,7.0,7.0,True
+model + regex,sroie_239,vendor_name,MR. D.I.Y. (KUCHAI) SON BHD,MR. D.I.Y. (KUCHAI) SON BHD,True
+model + regex,sroie_239,date,2016-01-11,2016-01-11,True
+model + regex,sroie_239,total,7.0,7.0,True
+regex,sroie_240,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+regex,sroie_240,date,2016-01-11,2016-01-11,True
+regex,sroie_240,total,32.8,32.8,True
+model,sroie_240,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+model,sroie_240,date,2016-01-11,2016-01-11,True
+model,sroie_240,total,32.8,32.8,True
+model + regex,sroie_240,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+model + regex,sroie_240,date,2016-01-11,2016-01-11,True
+model + regex,sroie_240,total,32.8,32.8,True
+regex,sroie_241,vendor_name,99 SPEED MART S/B,"JALAN KAPAR, MUKIN KAPAR",False
+regex,sroie_241,date,2016-01-13,2016-01-13,True
+regex,sroie_241,total,71.6,71.6,True
+model,sroie_241,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_241,date,2016-01-13,2016-01-13,True
+model,sroie_241,total,71.6,71.6,True
+model + regex,sroie_241,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_241,date,2016-01-13,2016-01-13,True
+model + regex,sroie_241,total,71.6,71.6,True
+regex,sroie_242,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,NING SDN. BHD,False
+regex,sroie_242,date,2016-01-02,2016-01-02,True
+regex,sroie_242,total,29.1,911.23,False
+model,sroie_242,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,True
+model,sroie_242,date,2016-01-02,2016-01-02,True
+model,sroie_242,total,29.1,29.1,True
+model + regex,sroie_242,vendor_name,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,KEDAI UBAT & RUNCIT HONG NING SDN. BHD,True
+model + regex,sroie_242,date,2016-01-02,2016-01-02,True
+model + regex,sroie_242,total,29.1,29.1,True
+regex,sroie_243,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+regex,sroie_243,date,2016-01-05,2016-01-05,True
+regex,sroie_243,total,34.4,34.4,True
+model,sroie_243,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+model,sroie_243,date,2016-01-05,2016-01-05,True
+model,sroie_243,total,34.4,34.4,True
+model + regex,sroie_243,vendor_name,MR. D.I.Y. (KUCHAI) SDN BHD,MR. D.I.Y. (KUCHAI) SDN BHD,True
+model + regex,sroie_243,date,2016-01-05,2016-01-05,True
+model + regex,sroie_243,total,34.4,34.4,True
+regex,sroie_244,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+regex,sroie_244,date,2016-01-10,2042-03-22,False
+regex,sroie_244,total,59.2,59.2,True
+model,sroie_244,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+model,sroie_244,date,2016-01-10,2016-01-10,True
+model,sroie_244,total,59.2,59.2,True
+model + regex,sroie_244,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+model + regex,sroie_244,date,2016-01-10,2016-01-10,True
+model + regex,sroie_244,total,59.2,59.2,True
+regex,sroie_245,vendor_name,Yam Fresh,Yam Fresh,True
+regex,sroie_245,date,2016-07-31,2016-07-31,True
+regex,sroie_245,total,7.95,7.95,True
+model,sroie_245,vendor_name,Yam Fresh,Yam Fresh,True
+model,sroie_245,date,2016-07-31,2016-07-31,True
+model,sroie_245,total,7.95,7.95,True
+model + regex,sroie_245,vendor_name,Yam Fresh,Yam Fresh,True
+model + regex,sroie_245,date,2016-07-31,2016-07-31,True
+model + regex,sroie_245,total,7.95,7.95,True
+regex,sroie_246,vendor_name,SECURITY & OA TRADING,BIZ LINK,False
+regex,sroie_246,date,2016-06-07,2016-06-07,True
+regex,sroie_246,total,399.0,399.0,True
+model,sroie_246,vendor_name,SECURITY & OA TRADING,SECURITY & OA TRADING,True
+model,sroie_246,date,2016-06-07,2016-06-07,True
+model,sroie_246,total,399.0,309.0,False
+model + regex,sroie_246,vendor_name,SECURITY & OA TRADING,SECURITY & OA TRADING,True
+model + regex,sroie_246,date,2016-06-07,2016-06-07,True
+model + regex,sroie_246,total,399.0,309.0,False
+regex,sroie_247,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD. (974306-T),False
+regex,sroie_247,date,2016-07-19,2016-07-19,True
+regex,sroie_247,total,14.5,14.5,True
+model,sroie_247,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD,True
+model,sroie_247,date,2016-07-19,2016-07-19,True
+model,sroie_247,total,14.5,14.5,True
+model + regex,sroie_247,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD,True
+model + regex,sroie_247,date,2016-07-19,2016-07-19,True
+model + regex,sroie_247,total,14.5,14.5,True
+regex,sroie_248,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD. (974306-T),False
+regex,sroie_248,date,2016-06-03,2016-06-03,True
+regex,sroie_248,total,32.7,32.7,True
+model,sroie_248,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD,True
+model,sroie_248,date,2016-06-03,2016-06-03,True
+model,sroie_248,total,32.7,32.7,True
+model + regex,sroie_248,vendor_name,YIN MA (M) SDN.BHD,YIN MA (M) SDN.BHD,True
+model + regex,sroie_248,date,2016-06-03,2016-06-03,True
+model + regex,sroie_248,total,32.7,32.7,True
+regex,sroie_249,vendor_name,99 SPEED MART 5/B,"JALAN KAPAR, MUKIM KAPAR",False
+regex,sroie_249,date,2016-06-08,2016-06-08,True
+regex,sroie_249,total,2.1,2.11,True
+model,sroie_249,vendor_name,99 SPEED MART 5/B,99 SPEED MART 5/B,True
+model,sroie_249,date,2016-06-08,2016-06-08,True
+model,sroie_249,total,2.1,2.1,True
+model + regex,sroie_249,vendor_name,99 SPEED MART 5/B,99 SPEED MART 5/B,True
+model + regex,sroie_249,date,2016-06-08,2016-06-08,True
+model + regex,sroie_249,total,2.1,2.1,True
+regex,sroie_250,vendor_name,MONSIEUR ( M ) SDN. BHD,MONSIEUR ( M ) SDN. BHD. ( 121889-W ),False
+regex,sroie_250,total,23.2,23.2,True
+model,sroie_250,vendor_name,MONSIEUR ( M ) SDN. BHD,HOME'S HARMONY SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD,False
+model,sroie_250,total,23.2,23.2,True
+model + regex,sroie_250,vendor_name,MONSIEUR ( M ) SDN. BHD,HOME'S HARMONY SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD,False
+model + regex,sroie_250,total,23.2,23.2,True
+regex,sroie_251,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_251,date,2016-05-06,2016-05-06,True
+regex,sroie_251,total,26.7,26.7,True
+model,sroie_251,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_251,date,2016-05-06,2016-05-06,True
+model,sroie_251,total,26.7,26.7,True
+model + regex,sroie_251,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_251,date,2016-05-06,2016-05-06,True
+model + regex,sroie_251,total,26.7,26.7,True
+regex,sroie_252,vendor_name,Pacific Asian Food Delights S/B,Win Soon Cafe,False
+regex,sroie_252,date,2016-05-08,2016-05-08,True
+regex,sroie_252,total,78.5,78.5,True
+model,sroie_252,vendor_name,Pacific Asian Food Delights S/B,Soon Cafe Pacific Asian Food Delights S/B,False
+model,sroie_252,date,2016-05-08,2016-05-08,True
+model,sroie_252,total,78.5,78.5,True
+model + regex,sroie_252,vendor_name,Pacific Asian Food Delights S/B,Soon Cafe Pacific Asian Food Delights S/B,False
+model + regex,sroie_252,date,2016-05-08,2016-05-08,True
+model + regex,sroie_252,total,78.5,78.5,True
+regex,sroie_253,vendor_name,MONSIEUR ( M ) SDN. BHD,MONSIEUR ( M ) SDN. BHD. ( 121889-W ),False
+regex,sroie_253,total,8.8,8.8,True
+model,sroie_253,vendor_name,MONSIEUR ( M ) SDN. BHD,HOME'S HARMONY @ 1 SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD,False
+model,sroie_253,total,8.8,8.8,True
+model + regex,sroie_253,vendor_name,MONSIEUR ( M ) SDN. BHD,HOME'S HARMONY @ 1 SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD,False
+model + regex,sroie_253,total,8.8,8.8,True
+regex,sroie_254,vendor_name,99 SPEED MART S/B,"JALAN KAPAR, MUKIM KAPAR",False
+regex,sroie_254,date,2016-09-20,2016-09-20,True
+regex,sroie_254,total,14.2,14.2,True
+model,sroie_254,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_254,date,2016-09-20,2016-09-20,True
+model,sroie_254,total,14.2,,False
+model + regex,sroie_254,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_254,date,2016-09-20,2016-09-20,True
+model + regex,sroie_254,total,14.2,14.2,True
+regex,sroie_255,vendor_name,RESTORAN HOETIM,Dms &DOCS,False
+regex,sroie_255,date,2018-05-28,2018-05-28,True
+regex,sroie_255,total,83.0,83.0,True
+model,sroie_255,vendor_name,RESTORAN HOETIM,RESTORAN HOETIM,True
+model,sroie_255,date,2018-05-28,2018-05-28,True
+model,sroie_255,total,83.0,83.0,True
+model + regex,sroie_255,vendor_name,RESTORAN HOETIM,RESTORAN HOETIM,True
+model + regex,sroie_255,date,2018-05-28,2018-05-28,True
+model + regex,sroie_255,total,83.0,83.0,True
+regex,sroie_256,vendor_name,Kechara Vegetarian Restaurant S/B,Kechara Vegetarian Restaurant S/B,True
+regex,sroie_256,date,2018-05-15,2018-05-15,True
+regex,sroie_256,total,64.5,64.5,True
+model,sroie_256,vendor_name,Kechara Vegetarian Restaurant S/B,Kechara Vegetarian Restaurant S/B,True
+model,sroie_256,date,2018-05-15,2018-05-15,True
+model,sroie_256,total,64.5,64.5,True
+model + regex,sroie_256,vendor_name,Kechara Vegetarian Restaurant S/B,Kechara Vegetarian Restaurant S/B,True
+model + regex,sroie_256,date,2018-05-15,2018-05-15,True
+model + regex,sroie_256,total,64.5,64.5,True
+regex,sroie_257,vendor_name,99 SPEED MART S/B,"JALAN KAPAR, MUKIM KAPAR",False
+regex,sroie_257,date,2016-10-19,2016-10-19,True
+regex,sroie_257,total,14.2,14.2,True
+model,sroie_257,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_257,date,2016-10-19,2016-10-19,True
+model,sroie_257,total,14.2,14.2,True
+model + regex,sroie_257,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_257,date,2016-10-19,2016-10-19,True
+model + regex,sroie_257,total,14.2,14.2,True
+regex,sroie_258,vendor_name,Pu Tien (M) SDN BHD,Pu Tien (M) SDN BHD,True
+regex,sroie_258,date,2017-10-12,2017-10-12,True
+regex,sroie_258,total,36.96,36.96,True
+model,sroie_258,vendor_name,Pu Tien (M) SDN BHD,Pu Tien (M) SDN BHD,True
+model,sroie_258,date,2017-10-12,2017-10-12,True
+model,sroie_258,total,36.96,31.7,False
+model + regex,sroie_258,vendor_name,Pu Tien (M) SDN BHD,Pu Tien (M) SDN BHD,True
+model + regex,sroie_258,date,2017-10-12,2017-10-12,True
+model + regex,sroie_258,total,36.96,31.7,False
+regex,sroie_259,vendor_name,YHM Mid Valley,YHM Mid Valley,True
+regex,sroie_259,date,2017-12-15,2017-12-15,True
+regex,sroie_259,total,21.6,21.6,True
+model,sroie_259,vendor_name,YHM Mid Valley,YHM Mid Valley,True
+model,sroie_259,date,2017-12-15,2017-12-15,True
+model,sroie_259,total,21.6,21.6,True
+model + regex,sroie_259,vendor_name,YHM Mid Valley,YHM Mid Valley,True
+model + regex,sroie_259,date,2017-12-15,2017-12-15,True
+model + regex,sroie_259,total,21.6,21.6,True
+regex,sroie_260,vendor_name,THE COFFEE BEAN staff & TEA LEAF (M) SON,& TEA LEAF (M) SON. BHD,False
+regex,sroie_260,date,2017-12-15,2017-12-15,True
+regex,sroie_260,total,39.7,39.7,True
+model,sroie_260,vendor_name,THE COFFEE BEAN staff & TEA LEAF (M) SON,THE COFFEE BEAN & TEA LEAF (M) SON. BHD,False
+model,sroie_260,date,2017-12-15,2017-12-15,True
+model,sroie_260,total,39.7,39.7,True
+model + regex,sroie_260,vendor_name,THE COFFEE BEAN staff & TEA LEAF (M) SON,THE COFFEE BEAN & TEA LEAF (M) SON. BHD,False
+model + regex,sroie_260,date,2017-12-15,2017-12-15,True
+model + regex,sroie_260,total,39.7,39.7,True
+regex,sroie_261,vendor_name,Guardian Health And Beauty Son Bhd,Guardian Health And Beauty Son Bhd,True
+regex,sroie_261,date,2017-08-16,2017-08-16,True
+regex,sroie_261,total,108.21,108.21,True
+model,sroie_261,vendor_name,Guardian Health And Beauty Son Bhd,Guardian Health And Beauty Son Bhd,True
+model,sroie_261,date,2017-08-16,,False
+model,sroie_261,total,108.21,108.21,True
+model + regex,sroie_261,vendor_name,Guardian Health And Beauty Son Bhd,Guardian Health And Beauty Son Bhd,True
+model + regex,sroie_261,date,2017-08-16,2017-08-16,True
+model + regex,sroie_261,total,108.21,108.21,True
+regex,sroie_262,vendor_name,SKL DAMANSARA ENTERPRISE,SKL DAMANSARA ENTERPRISE,True
+regex,sroie_262,date,2017-07-28,2017-07-28,True
+regex,sroie_262,total,28.8,30.0,False
+model,sroie_262,vendor_name,SKL DAMANSARA ENTERPRISE,SKL DAMANSARA ENTERPRISE,True
+model,sroie_262,date,2017-07-28,2017-07-28,True
+model,sroie_262,total,28.8,28.8,True
+model + regex,sroie_262,vendor_name,SKL DAMANSARA ENTERPRISE,SKL DAMANSARA ENTERPRISE,True
+model + regex,sroie_262,date,2017-07-28,2017-07-28,True
+model + regex,sroie_262,total,28.8,28.8,True
+regex,sroie_263,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD (126926-H),False
+regex,sroie_263,date,2017-07-09,2017-07-09,True
+regex,sroie_263,total,23.8,23.8,True
+model,sroie_263,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model,sroie_263,date,2017-07-09,2017-07-09,True
+model,sroie_263,total,23.8,23.8,True
+model + regex,sroie_263,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model + regex,sroie_263,date,2017-07-09,2017-07-09,True
+model + regex,sroie_263,total,23.8,23.8,True
+regex,sroie_264,vendor_name,99 SPEED MART S/B,TAMAN BERKELEY,False
+regex,sroie_264,date,2017-08-14,2017-08-14,True
+regex,sroie_264,total,3.3,3.3,True
+model,sroie_264,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model,sroie_264,date,2017-08-14,2017-08-14,True
+model,sroie_264,total,3.3,3.3,True
+model + regex,sroie_264,vendor_name,99 SPEED MART S/B,99 SPEED MART S/B,True
+model + regex,sroie_264,date,2017-08-14,2017-08-14,True
+model + regex,sroie_264,total,3.3,3.3,True
+regex,sroie_265,vendor_name,Becon Enterprise Sdn Bhd,Becon Enterprise Sdn Bhd (82256-V),False
+regex,sroie_265,date,2017-11-13,2017-11-13,True
+regex,sroie_265,total,270.1,270.1,True
+model,sroie_265,vendor_name,Becon Enterprise Sdn Bhd,BECON STATIONER Becon Enterprise Sdn Bhd,False
+model,sroie_265,date,2017-11-13,2017-11-13,True
+model,sroie_265,total,270.1,270.1,True
+model + regex,sroie_265,vendor_name,Becon Enterprise Sdn Bhd,BECON STATIONER Becon Enterprise Sdn Bhd,False
+model + regex,sroie_265,date,2017-11-13,2017-11-13,True
+model + regex,sroie_265,total,270.1,270.1,True
+regex,sroie_266,vendor_name,Royaltea,"No. 23, Jalan Sutera Tanjung 8/3",False
+regex,sroie_266,date,2018-05-09,2018-05-09,True
+regex,sroie_266,total,10.9,10.9,True
+model,sroie_266,vendor_name,Royaltea,** Royaltea **,True
+model,sroie_266,date,2018-05-09,2018-05-09,True
+model,sroie_266,total,10.9,10.9,True
+model + regex,sroie_266,vendor_name,Royaltea,** Royaltea **,True
+model + regex,sroie_266,date,2018-05-09,2018-05-09,True
+model + regex,sroie_266,total,10.9,10.9,True
+regex,sroie_267,vendor_name,THE TOAST F&B SDN BHD,THE TOAST F&B SDN BHD (965752-T),False
+regex,sroie_267,date,2018-05-19,2018-05-19,True
+regex,sroie_267,total,71.1,100.0,False
+model,sroie_267,vendor_name,THE TOAST F&B SDN BHD,THE TOAST F&B SDN BHD,True
+model,sroie_267,date,2018-05-19,2018-05-19,True
+model,sroie_267,total,71.1,71.1,True
+model + regex,sroie_267,vendor_name,THE TOAST F&B SDN BHD,THE TOAST F&B SDN BHD,True
+model + regex,sroie_267,date,2018-05-19,2018-05-19,True
+model + regex,sroie_267,total,71.1,71.1,True
+regex,sroie_268,vendor_name,BHPetrol Permas Jaya 2,BHPetrol Permas Jaya 2,True
+regex,sroie_268,date,2018-05-08,2018-05-08,True
+regex,sroie_268,total,50.0,50.0,True
+model,sroie_268,vendor_name,BHPetrol Permas Jaya 2,BHPetrol Permas Jaya 2,True
+model,sroie_268,date,2018-05-08,2018-05-08,True
+model,sroie_268,total,50.0,50.0,True
+model + regex,sroie_268,vendor_name,BHPetrol Permas Jaya 2,BHPetrol Permas Jaya 2,True
+model + regex,sroie_268,date,2018-05-08,2018-05-08,True
+model + regex,sroie_268,total,50.0,50.0,True
+regex,sroie_269,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD (126926-H),False
+regex,sroie_269,date,2018-05-11,2018-05-11,True
+regex,sroie_269,total,458.55,458.55,True
+model,sroie_269,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model,sroie_269,date,2018-05-11,2018-05-11,True
+model,sroie_269,total,458.55,458.55,True
+model + regex,sroie_269,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model + regex,sroie_269,date,2018-05-11,2018-05-11,True
+model + regex,sroie_269,total,458.55,458.55,True
+regex,sroie_270,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_270,date,2018-05-10,2018-05-10,True
+regex,sroie_270,total,12.2,12.2,True
+model,sroie_270,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_270,date,2018-05-10,2018-05-10,True
+model,sroie_270,total,12.2,12.2,True
+model + regex,sroie_270,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_270,date,2018-05-10,2018-05-10,True
+model + regex,sroie_270,total,12.2,12.2,True
+regex,sroie_271,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_271,date,2018-05-21,2018-05-21,True
+regex,sroie_271,total,8.2,8.2,True
+model,sroie_271,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_271,date,2018-05-21,2018-05-21,True
+model,sroie_271,total,8.2,8.2,True
+model + regex,sroie_271,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_271,date,2018-05-21,2018-05-21,True
+model + regex,sroie_271,total,8.2,8.2,True
+regex,sroie_272,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_272,date,2018-05-23,2018-05-23,True
+regex,sroie_272,total,9.2,9.2,True
+model,sroie_272,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_272,date,2018-05-23,2018-05-23,True
+model,sroie_272,total,9.2,9.2,True
+model + regex,sroie_272,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_272,date,2018-05-23,2018-05-23,True
+model + regex,sroie_272,total,9.2,9.2,True
+regex,sroie_273,vendor_name,GOLDEN KEY MAKER,"31804 020 496 MEN Damen DA Floor, Jaya, Valley Mid City, Ground Sunway",False
+regex,sroie_273,date,2018-04-11,2018-04-11,True
+regex,sroie_273,total,10.0,10.0,True
+model,sroie_273,vendor_name,GOLDEN KEY MAKER,GOLDEN KEY MAKER,True
+model,sroie_273,date,2018-04-11,2018-04-11,True
+model,sroie_273,total,10.0,10.0,True
+model + regex,sroie_273,vendor_name,GOLDEN KEY MAKER,GOLDEN KEY MAKER,True
+model + regex,sroie_273,date,2018-04-11,2018-04-11,True
+model + regex,sroie_273,total,10.0,10.0,True
+regex,sroie_274,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_274,date,2018-04-14,2018-04-14,True
+regex,sroie_274,total,5.0,5.0,True
+model,sroie_274,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_274,date,2018-04-14,2018-04-14,True
+model,sroie_274,total,5.0,5.0,True
+model + regex,sroie_274,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_274,date,2018-04-14,2018-04-14,True
+model + regex,sroie_274,total,5.0,5.0,True
+regex,sroie_275,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_275,date,2018-04-21,2018-04-21,True
+regex,sroie_275,total,48.9,48.9,True
+model,sroie_275,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_275,date,2018-04-21,2018-04-21,True
+model,sroie_275,total,48.9,48.9,True
+model + regex,sroie_275,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_275,date,2018-04-21,2018-04-21,True
+model + regex,sroie_275,total,48.9,48.9,True
+regex,sroie_276,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+regex,sroie_276,date,2018-04-22,2018-04-22,True
+regex,sroie_276,total,27.2,27.2,True
+model,sroie_276,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model,sroie_276,date,2018-04-22,2018-04-22,True
+model,sroie_276,total,27.2,27.2,True
+model + regex,sroie_276,vendor_name,MR. D.I.Y. (M) SON BHD,MR. D.I.Y. (M) SON BHD,True
+model + regex,sroie_276,date,2018-04-22,2018-04-22,True
+model + regex,sroie_276,total,27.2,27.2,True
+regex,sroie_277,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+regex,sroie_277,date,2018-04-27,2018-04-27,True
+regex,sroie_277,total,1.9,1.9,True
+model,sroie_277,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+model,sroie_277,date,2018-04-27,2018-04-27,True
+model,sroie_277,total,1.9,1.9,True
+model + regex,sroie_277,vendor_name,MR. D.I.Y. (M) SDN BHD,MR. D.I.Y. (M) SDN BHD,True
+model + regex,sroie_277,date,2018-04-27,2018-04-27,True
+model + regex,sroie_277,total,1.9,1.9,True
+regex,sroie_278,vendor_name,UNIPHARM PHARMACY,UNIPHARM PHARMACY,True
+regex,sroie_278,date,2018-04-05,2018-04-05,True
+regex,sroie_278,total,24.9,24.9,True
+model,sroie_278,vendor_name,UNIPHARM PHARMACY,UNIPHARM PHARMACY,True
+model,sroie_278,date,2018-04-05,2018-04-05,True
+model,sroie_278,total,24.9,24.9,True
+model + regex,sroie_278,vendor_name,UNIPHARM PHARMACY,UNIPHARM PHARMACY,True
+model + regex,sroie_278,date,2018-04-05,2018-04-05,True
+model + regex,sroie_278,total,24.9,24.9,True
+regex,sroie_279,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_279,date,2018-05-06,2018-05-06,True
+regex,sroie_279,total,7.3,7.3,True
+model,sroie_279,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_279,date,2018-05-06,2018-05-06,True
+model,sroie_279,total,7.3,7.3,True
+model + regex,sroie_279,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_279,date,2018-05-06,2018-05-06,True
+model + regex,sroie_279,total,7.3,7.3,True
+regex,sroie_280,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_280,date,2018-05-12,2018-05-12,True
+regex,sroie_280,total,6.6,6.6,True
+model,sroie_280,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_280,date,2018-05-12,2018-05-12,True
+model,sroie_280,total,6.6,6.6,True
+model + regex,sroie_280,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_280,date,2018-05-12,2018-05-12,True
+model + regex,sroie_280,total,6.6,6.6,True
+regex,sroie_281,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_281,date,2018-05-02,2018-05-02,True
+regex,sroie_281,total,8.2,8.2,True
+model,sroie_281,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_281,date,2018-05-02,2018-05-02,True
+model,sroie_281,total,8.2,8.2,True
+model + regex,sroie_281,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_281,date,2018-05-02,2018-05-02,True
+model + regex,sroie_281,total,8.2,8.2,True
+regex,sroie_282,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_282,date,2018-05-11,2018-05-11,True
+regex,sroie_282,total,7.8,7.8,True
+model,sroie_282,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_282,date,2018-05-11,2018-05-11,True
+model,sroie_282,total,7.8,7.8,True
+model + regex,sroie_282,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_282,date,2018-05-11,2018-05-11,True
+model + regex,sroie_282,total,7.8,7.8,True
+regex,sroie_283,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_283,date,2018-05-03,2018-05-03,True
+regex,sroie_283,total,8.2,8.2,True
+model,sroie_283,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_283,date,2018-05-03,2018-05-03,True
+model,sroie_283,total,8.2,8.2,True
+model + regex,sroie_283,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_283,date,2018-05-03,2018-05-03,True
+model + regex,sroie_283,total,8.2,8.2,True
+regex,sroie_284,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_284,date,2018-05-04,2018-05-04,True
+regex,sroie_284,total,6.6,6.6,True
+model,sroie_284,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_284,date,2018-05-04,2018-05-04,True
+model,sroie_284,total,6.6,6.6,True
+model + regex,sroie_284,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_284,date,2018-05-04,2018-05-04,True
+model + regex,sroie_284,total,6.6,6.6,True
+regex,sroie_285,vendor_name,De Jelita Stesen Minyak,Company No: 228415-U,False
+regex,sroie_285,date,2018-05-02,2018-05-02,True
+regex,sroie_285,total,60.0,60.0,True
+model,sroie_285,vendor_name,De Jelita Stesen Minyak,De Jelita Stesen Minyak,True
+model,sroie_285,date,2018-05-02,2018-05-02,True
+model,sroie_285,total,60.0,60.0,True
+model + regex,sroie_285,vendor_name,De Jelita Stesen Minyak,De Jelita Stesen Minyak,True
+model + regex,sroie_285,date,2018-05-02,2018-05-02,True
+model + regex,sroie_285,total,60.0,60.0,True
+regex,sroie_286,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+regex,sroie_286,date,2018-05-26,2018-05-26,True
+regex,sroie_286,total,32.25,1.83,False
+model,sroie_286,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model,sroie_286,date,2018-05-26,2018-05-26,True
+model,sroie_286,total,32.25,32.25,True
+model + regex,sroie_286,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model + regex,sroie_286,date,2018-05-26,2018-05-26,True
+model + regex,sroie_286,total,32.25,32.25,True
+regex,sroie_287,vendor_name,Global Food Empire Sdn Bhd,Global Food Empire Sdn Bhd,True
+regex,sroie_287,date,2018-05-01,2018-05-01,True
+regex,sroie_287,total,38.35,38.35,True
+model,sroie_287,vendor_name,Global Food Empire Sdn Bhd,Global Food Empire Sdn Bhd,True
+model,sroie_287,date,2018-05-01,2018-05-01,True
+model,sroie_287,total,38.35,38.35,True
+model + regex,sroie_287,vendor_name,Global Food Empire Sdn Bhd,Global Food Empire Sdn Bhd,True
+model + regex,sroie_287,date,2018-05-01,2018-05-01,True
+model + regex,sroie_287,total,38.35,38.35,True
+regex,sroie_288,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_288,date,2017-04-05,2017-04-05,True
+regex,sroie_288,total,3.0,3.3,False
+model,sroie_288,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_288,date,2017-04-05,2017-04-05,True
+model,sroie_288,total,3.0,3.0,True
+model + regex,sroie_288,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_288,date,2017-04-05,2017-04-05,True
+model + regex,sroie_288,total,3.0,3.0,True
+regex,sroie_289,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_289,date,2017-03-27,2017-03-27,True
+regex,sroie_289,total,8.7,8.7,True
+model,sroie_289,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_289,date,2017-03-27,2017-03-27,True
+model,sroie_289,total,8.7,8.7,True
+model + regex,sroie_289,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_289,date,2017-03-27,2017-03-27,True
+model + regex,sroie_289,total,8.7,8.7,True
+regex,sroie_290,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_290,date,2017-10-28,2017-10-28,True
+regex,sroie_290,total,21.0,21.9,False
+model,sroie_290,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_290,date,2017-10-28,2017-10-28,True
+model,sroie_290,total,21.0,21.0,True
+model + regex,sroie_290,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_290,date,2017-10-28,2017-10-28,True
+model + regex,sroie_290,total,21.0,21.0,True
+regex,sroie_291,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_291,date,2017-11-17,2017-11-17,True
+regex,sroie_291,total,2.0,2.0,True
+model,sroie_291,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_291,date,2017-11-17,2017-11-17,True
+model,sroie_291,total,2.0,1.0,False
+model + regex,sroie_291,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_291,date,2017-11-17,2017-11-17,True
+model + regex,sroie_291,total,2.0,1.0,False
+regex,sroie_292,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_292,date,2017-09-12,2017-09-12,True
+regex,sroie_292,total,8.7,8.7,True
+model,sroie_292,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_292,date,2017-09-12,2017-09-12,True
+model,sroie_292,total,8.7,8.7,True
+model + regex,sroie_292,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_292,date,2017-09-12,2017-09-12,True
+model + regex,sroie_292,total,8.7,8.7,True
+regex,sroie_293,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_293,date,2017-10-14,2017-10-14,True
+regex,sroie_293,total,8.7,8.7,True
+model,sroie_293,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_293,date,2017-10-14,2017-10-14,True
+model,sroie_293,total,8.7,8.7,True
+model + regex,sroie_293,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_293,date,2017-10-14,2017-10-14,True
+model + regex,sroie_293,total,8.7,8.7,True
+regex,sroie_294,vendor_name,SANYÜ STATIONERY SHOP,SANYÜ STATIONERY SHOP,True
+regex,sroie_294,date,2017-09-24,2017-09-24,True
+regex,sroie_294,total,8.7,8.7,True
+model,sroie_294,vendor_name,SANYÜ STATIONERY SHOP,SANYÜ STATIONERY SHOP,True
+model,sroie_294,date,2017-09-24,2017-09-24,True
+model,sroie_294,total,8.7,8.7,True
+model + regex,sroie_294,vendor_name,SANYÜ STATIONERY SHOP,SANYÜ STATIONERY SHOP,True
+model + regex,sroie_294,date,2017-09-24,2017-09-24,True
+model + regex,sroie_294,total,8.7,8.7,True
+regex,sroie_295,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_295,date,2017-10-24,2017-10-24,True
+regex,sroie_295,total,3.0,3.0,True
+model,sroie_295,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_295,date,2017-10-24,2017-10-24,True
+model,sroie_295,total,3.0,3.0,True
+model + regex,sroie_295,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_295,date,2017-10-24,2017-10-24,True
+model + regex,sroie_295,total,3.0,3.0,True
+regex,sroie_296,vendor_name,SANYO STATIONERY SHOP,SANYO STATIONERY SHOP,True
+regex,sroie_296,date,2017-10-06,2017-10-06,True
+regex,sroie_296,total,8.7,8.7,True
+model,sroie_296,vendor_name,SANYO STATIONERY SHOP,SANYO STATIONERY SHOP,True
+model,sroie_296,date,2017-10-06,2017-10-06,True
+model,sroie_296,total,8.7,8.7,True
+model + regex,sroie_296,vendor_name,SANYO STATIONERY SHOP,SANYO STATIONERY SHOP,True
+model + regex,sroie_296,date,2017-10-06,2017-10-06,True
+model + regex,sroie_296,total,8.7,8.7,True
+regex,sroie_297,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_297,date,2017-12-16,2017-12-16,True
+regex,sroie_297,total,8.7,8.7,True
+model,sroie_297,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_297,date,2017-12-16,2017-12-16,True
+model,sroie_297,total,8.7,8.7,True
+model + regex,sroie_297,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_297,date,2017-12-16,2017-12-16,True
+model + regex,sroie_297,total,8.7,8.7,True
+regex,sroie_298,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_298,date,2017-12-21,2017-12-21,True
+regex,sroie_298,total,3.0,3.9,False
+model,sroie_298,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_298,date,2017-12-21,2017-12-21,True
+model,sroie_298,total,3.0,3.0,True
+model + regex,sroie_298,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_298,date,2017-12-21,2017-12-21,True
+model + regex,sroie_298,total,3.0,3.0,True
+regex,sroie_299,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_299,date,2017-11-29,2017-11-29,True
+regex,sroie_299,total,2.0,2.3,False
+model,sroie_299,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_299,date,2017-11-29,2017-11-29,True
+model,sroie_299,total,2.0,2.3,False
+model + regex,sroie_299,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_299,date,2017-11-29,2017-11-29,True
+model + regex,sroie_299,total,2.0,2.3,False
+regex,sroie_300,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+regex,sroie_300,date,2017-11-23,2017-11-23,True
+regex,sroie_300,total,10.9,10.9,True
+model,sroie_300,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model,sroie_300,date,2017-11-23,2017-11-23,True
+model,sroie_300,total,10.9,10.9,True
+model + regex,sroie_300,vendor_name,SANYU STATIONERY SHOP,SANYU STATIONERY SHOP,True
+model + regex,sroie_300,date,2017-11-23,2017-11-23,True
+model + regex,sroie_300,total,10.9,10.9,True
+regex,sroie_301,vendor_name,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SON BHD,ALAM) SON BHD,False
+regex,sroie_301,date,2017-09-22,2017-09-22,True
+regex,sroie_301,total,28.0,28.0,True
+model,sroie_301,vendor_name,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SON BHD,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SON BHD,True
+model,sroie_301,date,2017-09-22,2017-09-22,True
+model,sroie_301,total,28.0,28.0,True
+model + regex,sroie_301,vendor_name,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SON BHD,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SON BHD,True
+model + regex,sroie_301,date,2017-09-22,2017-09-22,True
+model + regex,sroie_301,total,28.0,28.0,True
+regex,sroie_302,vendor_name,Super Ninety Nine Sdn.Bhd,Super Ninety Nine Sdn.Bhd,True
+regex,sroie_302,date,2018-05-31,2018-05-31,True
+regex,sroie_302,total,3.0,2.99,True
+model,sroie_302,vendor_name,Super Ninety Nine Sdn.Bhd,Super Ninety Nine Sdn.Bhd,True
+model,sroie_302,date,2018-05-31,2018-05-31,True
+model,sroie_302,total,3.0,3.0,True
+model + regex,sroie_302,vendor_name,Super Ninety Nine Sdn.Bhd,Super Ninety Nine Sdn.Bhd,True
+model + regex,sroie_302,date,2018-05-31,2018-05-31,True
+model + regex,sroie_302,total,3.0,3.0,True
+regex,sroie_303,vendor_name,SYARIKAT KAM LAI SEONG SDN BHD,SYARIKAT KAM LAI SEONG SDN BHD (Co,False
+regex,sroie_303,date,2018-03-08,2018-03-08,True
+regex,sroie_303,total,190.0,190.0,True
+model,sroie_303,vendor_name,SYARIKAT KAM LAI SEONG SDN BHD,SYARIKAT KAM LAI SEONG SDN BHD,True
+model,sroie_303,date,2018-03-08,2018-03-08,True
+model,sroie_303,total,190.0,190.0,True
+model + regex,sroie_303,vendor_name,SYARIKAT KAM LAI SEONG SDN BHD,SYARIKAT KAM LAI SEONG SDN BHD,True
+model + regex,sroie_303,date,2018-03-08,2018-03-08,True
+model + regex,sroie_303,total,190.0,190.0,True
+regex,sroie_304,vendor_name,PELITA SAMUDRA PERTAMA (M) SON BHD,PELITA SAMUDRA PERTAMA (M) SON BHD,True
+regex,sroie_304,date,2018-06-03,2018-06-03,True
+regex,sroie_304,total,61.7,61.7,True
+model,sroie_304,vendor_name,PELITA SAMUDRA PERTAMA (M) SON BHD,PELITA SAMUDRA PERTAMA (M) SON BHD,True
+model,sroie_304,date,2018-06-03,2018-06-03,True
+model,sroie_304,total,61.7,61.7,True
+model + regex,sroie_304,vendor_name,PELITA SAMUDRA PERTAMA (M) SON BHD,PELITA SAMUDRA PERTAMA (M) SON BHD,True
+model + regex,sroie_304,date,2018-06-03,2018-06-03,True
+model + regex,sroie_304,total,61.7,61.7,True
+regex,sroie_305,vendor_name,SOUP & PORRIDGE,SOUP & PORRIDGE,True
+regex,sroie_305,date,2018-06-05,2018-06-05,True
+regex,sroie_305,total,20.7,20.7,True
+model,sroie_305,vendor_name,SOUP & PORRIDGE,SOUP & PORRIDGE,True
+model,sroie_305,date,2018-06-05,2018-06-05,True
+model,sroie_305,total,20.7,20.7,True
+model + regex,sroie_305,vendor_name,SOUP & PORRIDGE,SOUP & PORRIDGE,True
+model + regex,sroie_305,date,2018-06-05,2018-06-05,True
+model + regex,sroie_305,total,20.7,20.7,True
+regex,sroie_306,vendor_name,THONG RECIPE,THONG RECIPE,True
+regex,sroie_306,date,2018-06-27,2018-06-27,True
+regex,sroie_306,total,58.7,58.7,True
+model,sroie_306,vendor_name,THONG RECIPE,THONG RECIPE,True
+model,sroie_306,date,2018-06-27,2018-06-27,True
+model,sroie_306,total,58.7,58.7,True
+model + regex,sroie_306,vendor_name,THONG RECIPE,THONG RECIPE,True
+model + regex,sroie_306,date,2018-06-27,2018-06-27,True
+model + regex,sroie_306,total,58.7,58.7,True
+regex,sroie_307,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_307,date,2018-06-01,2018-06-01,True
+regex,sroie_307,total,8.75,8.76,True
+model,sroie_307,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_307,date,2018-06-01,2018-06-01,True
+model,sroie_307,total,8.75,8.76,True
+model + regex,sroie_307,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_307,date,2018-06-01,2018-06-01,True
+model + regex,sroie_307,total,8.75,8.76,True
+regex,sroie_308,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_308,date,2018-06-02,2018-06-02,True
+regex,sroie_308,total,10.35,10.36,True
+model,sroie_308,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_308,date,2018-06-02,2018-06-02,True
+model,sroie_308,total,10.35,10.35,True
+model + regex,sroie_308,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_308,date,2018-06-02,2018-06-02,True
+model + regex,sroie_308,total,10.35,10.35,True
+regex,sroie_309,vendor_name,MOONLIGHT CAKE HOUSE SON BHD,MOONLIGHT CAKE HOUSE SON BHD 80ZTZ5-U,False
+regex,sroie_309,date,2018-06-02,2018-06-02,True
+regex,sroie_309,total,16.2,16.2,True
+model,sroie_309,vendor_name,MOONLIGHT CAKE HOUSE SON BHD,MOONLIGHT CAKE HOUSE SON BHD,True
+model,sroie_309,date,2018-06-02,2018-06-02,True
+model,sroie_309,total,16.2,16.2,True
+model + regex,sroie_309,vendor_name,MOONLIGHT CAKE HOUSE SON BHD,MOONLIGHT CAKE HOUSE SON BHD,True
+model + regex,sroie_309,date,2018-06-02,2018-06-02,True
+model + regex,sroie_309,total,16.2,16.2,True
+regex,sroie_310,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD (126926-H),False
+regex,sroie_310,date,2018-06-03,2018-06-03,True
+regex,sroie_310,total,147.45,147.45,True
+model,sroie_310,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model,sroie_310,date,2018-06-03,2018-06-03,True
+model,sroie_310,total,147.45,147.45,True
+model + regex,sroie_310,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model + regex,sroie_310,date,2018-06-03,2018-06-03,True
+model + regex,sroie_310,total,147.45,147.45,True
+regex,sroie_311,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_311,date,2018-06-06,2018-06-06,True
+regex,sroie_311,total,7.25,7.25,True
+model,sroie_311,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_311,date,2018-06-06,2018-06-06,True
+model,sroie_311,total,7.25,7.25,True
+model + regex,sroie_311,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_311,date,2018-06-06,2018-06-06,True
+model + regex,sroie_311,total,7.25,7.25,True
+regex,sroie_312,vendor_name,MOONLIGHT CAKE HOUSE SDN BHD,MOONLIGHT CAKE HOUSE SDN BHD 862725-U,False
+regex,sroie_312,date,2018-06-07,2018-06-07,True
+regex,sroie_312,total,15.0,15.0,True
+model,sroie_312,vendor_name,MOONLIGHT CAKE HOUSE SDN BHD,MOONLIGHT CAKE HOUSE SDN BHD,True
+model,sroie_312,date,2018-06-07,2018-06-07,True
+model,sroie_312,total,15.0,15.0,True
+model + regex,sroie_312,vendor_name,MOONLIGHT CAKE HOUSE SDN BHD,MOONLIGHT CAKE HOUSE SDN BHD,True
+model + regex,sroie_312,date,2018-06-07,2018-06-07,True
+model + regex,sroie_312,total,15.0,15.0,True
+regex,sroie_313,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_313,date,2018-06-07,2018-06-07,True
+regex,sroie_313,total,8.2,19.0,False
+model,sroie_313,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_313,date,2018-06-07,2018-06-07,True
+model,sroie_313,total,8.2,8.2,True
+model + regex,sroie_313,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_313,date,2018-06-07,2018-06-07,True
+model + regex,sroie_313,total,8.2,8.2,True
+regex,sroie_314,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_314,date,2018-06-08,2018-06-08,True
+regex,sroie_314,total,6.7,6.7,True
+model,sroie_314,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_314,date,2018-06-08,2018-06-08,True
+model,sroie_314,total,6.7,6.7,True
+model + regex,sroie_314,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_314,date,2018-06-08,2018-06-08,True
+model + regex,sroie_314,total,6.7,6.7,True
+regex,sroie_315,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_315,date,2018-06-05,2018-06-05,True
+regex,sroie_315,total,7.5,7.52,False
+model,sroie_315,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_315,date,2018-06-05,2018-06-05,True
+model,sroie_315,total,7.5,7.5,True
+model + regex,sroie_315,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_315,date,2018-06-05,2018-06-05,True
+model + regex,sroie_315,total,7.5,7.5,True
+regex,sroie_316,vendor_name,MOONLIGHT CAKE HOUSE SDN BHD,MOONLIGHT CAKE HOUSE SDN BHD 862725-U,False
+regex,sroie_316,date,2018-06-11,2018-06-11,True
+regex,sroie_316,total,28.2,28.2,True
+model,sroie_316,vendor_name,MOONLIGHT CAKE HOUSE SDN BHD,MOONLIGHT CAKE HOUSE SDN BHD,True
+model,sroie_316,date,2018-06-11,2018-06-11,True
+model,sroie_316,total,28.2,28.2,True
+model + regex,sroie_316,vendor_name,MOONLIGHT CAKE HOUSE SDN BHD,MOONLIGHT CAKE HOUSE SDN BHD,True
+model + regex,sroie_316,date,2018-06-11,2018-06-11,True
+model + regex,sroie_316,total,28.2,28.2,True
+regex,sroie_317,vendor_name,CHEF HENRY RIBS HOUSE,CHEF HENRY RIBS HOUSE,True
+regex,sroie_317,date,2018-06-05,2018-06-05,True
+regex,sroie_317,total,103.85,103.85,True
+model,sroie_317,vendor_name,CHEF HENRY RIBS HOUSE,7 . CHEF HENRY RIBS HOUSE,False
+model,sroie_317,date,2018-06-05,2018-06-05,True
+model,sroie_317,total,103.85,103.85,True
+model + regex,sroie_317,vendor_name,CHEF HENRY RIBS HOUSE,7 . CHEF HENRY RIBS HOUSE,False
+model + regex,sroie_317,date,2018-06-05,2018-06-05,True
+model + regex,sroie_317,total,103.85,103.85,True
+regex,sroie_318,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD (126926-H),False
+regex,sroie_318,date,2018-06-17,2018-06-17,True
+regex,sroie_318,total,8.95,8.96,False
+model,sroie_318,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model,sroie_318,date,2018-06-17,2018-06-17,True
+model,sroie_318,total,8.95,8.95,True
+model + regex,sroie_318,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model + regex,sroie_318,date,2018-06-17,2018-06-17,True
+model + regex,sroie_318,total,8.95,8.95,True
+regex,sroie_319,vendor_name,EXQUISITE GARDEN SON BHD,EXQUISITE GARDEN SON BHD,True
+regex,sroie_319,total,28.0,28.02,False
+model,sroie_319,vendor_name,EXQUISITE GARDEN SON BHD,EXQUISITE GARDEN SON BHD,True
+model,sroie_319,total,28.0,28.0,True
+model + regex,sroie_319,vendor_name,EXQUISITE GARDEN SON BHD,EXQUISITE GARDEN SON BHD,True
+model + regex,sroie_319,total,28.0,28.0,True
+regex,sroie_320,vendor_name,IKANO HANDEL SON BHD,IKANO HANDEL SON BHD,True
+regex,sroie_320,date,2018-06-09,2018-06-09,True
+regex,sroie_320,total,46.2,46.2,True
+model,sroie_320,vendor_name,IKANO HANDEL SON BHD,IKANO HANDEL SON BHD,True
+model,sroie_320,date,2018-06-09,2018-06-09,True
+model,sroie_320,total,46.2,16.2,False
+model + regex,sroie_320,vendor_name,IKANO HANDEL SON BHD,IKANO HANDEL SON BHD,True
+model + regex,sroie_320,date,2018-06-09,2018-06-09,True
+model + regex,sroie_320,total,46.2,16.2,False
+regex,sroie_321,vendor_name,118 MJ MOOKATA HOUSE,118 MJ MOOKATA HOUSE,True
+regex,sroie_321,date,2018-06-11,2018-06-11,True
+regex,sroie_321,total,102.4,102.4,True
+model,sroie_321,vendor_name,118 MJ MOOKATA HOUSE,118 MJ MOOKATA HOUSE,True
+model,sroie_321,date,2018-06-11,2018-06-11,True
+model,sroie_321,total,102.4,102.4,True
+model + regex,sroie_321,vendor_name,118 MJ MOOKATA HOUSE,118 MJ MOOKATA HOUSE,True
+model + regex,sroie_321,date,2018-06-11,2018-06-11,True
+model + regex,sroie_321,total,102.4,102.4,True
+regex,sroie_322,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_322,date,2018-06-13,2018-06-13,True
+regex,sroie_322,total,8.85,8.85,True
+model,sroie_322,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_322,date,2018-06-13,2018-06-13,True
+model,sroie_322,total,8.85,8.85,True
+model + regex,sroie_322,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_322,date,2018-06-13,2018-06-13,True
+model + regex,sroie_322,total,8.85,8.85,True
+regex,sroie_323,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_323,date,2018-06-14,2018-06-14,True
+regex,sroie_323,total,10.15,10.17,False
+model,sroie_323,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_323,date,2018-06-14,2018-06-14,True
+model,sroie_323,total,10.15,10.17,False
+model + regex,sroie_323,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_323,date,2018-06-14,2018-06-14,True
+model + regex,sroie_323,total,10.15,10.17,False
+regex,sroie_324,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD (126926-H),False
+regex,sroie_324,date,2018-06-03,2018-06-03,True
+regex,sroie_324,total,79.45,79.45,True
+model,sroie_324,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model,sroie_324,date,2018-06-03,2018-06-03,True
+model,sroie_324,total,79.45,79.45,True
+model + regex,sroie_324,vendor_name,AEON CO. (M) BHD,AEON CO. (M) BHD,True
+model + regex,sroie_324,date,2018-06-03,2018-06-03,True
+model + regex,sroie_324,total,79.45,79.45,True
+regex,sroie_325,vendor_name,BOOK TALK (MUTIARA RINI) SDN BHD,BOOK TALK (MUTIARA RINI) SDN BHD,True
+regex,sroie_325,date,2018-06-21,2018-06-21,True
+regex,sroie_325,total,9.3,9.3,True
+model,sroie_325,vendor_name,BOOK TALK (MUTIARA RINI) SDN BHD,BOOK TALK (MUTIARA RINI) SDN BHD,True
+model,sroie_325,date,2018-06-21,2018-06-21,True
+model,sroie_325,total,9.3,9.3,True
+model + regex,sroie_325,vendor_name,BOOK TALK (MUTIARA RINI) SDN BHD,BOOK TALK (MUTIARA RINI) SDN BHD,True
+model + regex,sroie_325,date,2018-06-21,2018-06-21,True
+model + regex,sroie_325,total,9.3,9.3,True
+regex,sroie_326,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_326,date,2018-06-19,2018-06-19,True
+regex,sroie_326,total,8.45,8.46,False
+model,sroie_326,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_326,date,2018-06-19,2018-06-19,True
+model,sroie_326,total,8.45,8.45,True
+model + regex,sroie_326,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_326,date,2018-06-19,2018-06-19,True
+model + regex,sroie_326,total,8.45,8.45,True
+regex,sroie_327,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+regex,sroie_327,date,2018-06-24,2018-06-24,True
+regex,sroie_327,total,7.35,7.35,True
+model,sroie_327,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model,sroie_327,date,2018-06-24,2018-06-24,True
+model,sroie_327,total,7.35,7.35,True
+model + regex,sroie_327,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model + regex,sroie_327,date,2018-06-24,2018-06-24,True
+model + regex,sroie_327,total,7.35,7.35,True
+regex,sroie_328,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+regex,sroie_328,date,2018-06-21,2018-06-21,True
+regex,sroie_328,total,7.7,7.72,False
+model,sroie_328,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model,sroie_328,date,2018-06-21,2018-06-21,True
+model,sroie_328,total,7.7,7.7,True
+model + regex,sroie_328,vendor_name,UNIHAKKA INTERNATIONAL SDN BHD,UNIHAKKA INTERNATIONAL SDN BHD,True
+model + regex,sroie_328,date,2018-06-21,2018-06-21,True
+model + regex,sroie_328,total,7.7,7.7,True
+regex,sroie_329,vendor_name,KOREAN DINE SDN BHD(1077469-V),KOREAN DINE SDN BHD(1077469-V),True
+regex,sroie_329,date,2018-06-19,2018-06-19,True
+regex,sroie_329,total,152.9,152.9,True
+model,sroie_329,vendor_name,KOREAN DINE SDN BHD(1077469-V),NAM SAN SEOUL KOREAN BBQ KOREAN DINE SDN BHD(1077469-V),False
+model,sroie_329,date,2018-06-19,2018-06-19,True
+model,sroie_329,total,152.9,152.9,True
+model + regex,sroie_329,vendor_name,KOREAN DINE SDN BHD(1077469-V),NAM SAN SEOUL KOREAN BBQ KOREAN DINE SDN BHD(1077469-V),False
+model + regex,sroie_329,date,2018-06-19,2018-06-19,True
+model + regex,sroie_329,total,152.9,152.9,True
+regex,sroie_330,vendor_name,Royaltea,KSL City,False
+regex,sroie_330,date,2018-06-02,2018-06-02,True
+regex,sroie_330,total,13.1,13.1,True
+model,sroie_330,vendor_name,Royaltea,** Royaltea **,True
+model,sroie_330,date,2018-06-02,2018-06-02,True
+model,sroie_330,total,13.1,13.1,True
+model + regex,sroie_330,vendor_name,Royaltea,** Royaltea **,True
+model + regex,sroie_330,date,2018-06-02,2018-06-02,True
+model + regex,sroie_330,total,13.1,13.1,True
+regex,sroie_331,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_331,date,2018-04-09,2018-04-09,True
+regex,sroie_331,total,17.6,17.6,True
+model,sroie_331,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_331,date,2018-04-09,2018-04-09,True
+model,sroie_331,total,17.6,17.6,True
+model + regex,sroie_331,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_331,date,2018-04-09,2018-04-09,True
+model + regex,sroie_331,total,17.6,17.6,True
+regex,sroie_332,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_332,date,2018-04-02,2018-04-02,True
+regex,sroie_332,total,6.0,6.0,True
+model,sroie_332,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_332,date,2018-04-02,2018-04-02,True
+model,sroie_332,total,6.0,6.0,True
+model + regex,sroie_332,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_332,date,2018-04-02,2018-04-02,True
+model + regex,sroie_332,total,6.0,6.0,True
+regex,sroie_333,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_333,date,2018-05-05,2018-05-05,True
+regex,sroie_333,total,7.6,7.6,True
+model,sroie_333,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_333,date,2018-05-05,2018-05-05,True
+model,sroie_333,total,7.6,7.6,True
+model + regex,sroie_333,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_333,date,2018-05-05,2018-05-05,True
+model + regex,sroie_333,total,7.6,7.6,True
+regex,sroie_334,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_334,date,2018-05-10,2018-05-10,True
+regex,sroie_334,total,7.2,7.2,True
+model,sroie_334,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_334,date,2018-05-10,2018-05-10,True
+model,sroie_334,total,7.2,7.2,True
+model + regex,sroie_334,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_334,date,2018-05-10,2018-05-10,True
+model + regex,sroie_334,total,7.2,7.2,True
+regex,sroie_335,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_335,date,2018-05-11,2018-05-11,True
+regex,sroie_335,total,1.9,1.9,True
+model,sroie_335,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_335,date,2018-05-11,2018-05-11,True
+model,sroie_335,total,1.9,1.9,True
+model + regex,sroie_335,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_335,date,2018-05-11,2018-05-11,True
+model + regex,sroie_335,total,1.9,1.9,True
+regex,sroie_336,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+regex,sroie_336,date,2018-05-30,2018-05-30,True
+regex,sroie_336,total,19.0,1.08,False
+model,sroie_336,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model,sroie_336,date,2018-05-30,2018-05-30,True
+model,sroie_336,total,19.0,19.0,True
+model + regex,sroie_336,vendor_name,Gerbang Alaf Restaurants Sdn Bhd,Gerbang Alaf Restaurants Sdn Bhd,True
+model + regex,sroie_336,date,2018-05-30,2018-05-30,True
+model + regex,sroie_336,total,19.0,19.0,True
+regex,sroie_337,vendor_name,Veg Fish Farm Thai Restaurant S/B,FISH FARM THAI RESTAURANT,False
+regex,sroie_337,date,2018-05-01,2018-05-01,True
+regex,sroie_337,total,412.9,412.9,True
+model,sroie_337,vendor_name,Veg Fish Farm Thai Restaurant S/B,FISH FARM THAI RESTAURANT Veg Fish Farm Thai Restaurant S/B,False
+model,sroie_337,date,2018-05-01,2018-05-01,True
+model,sroie_337,total,412.9,412.9,True
+model + regex,sroie_337,vendor_name,Veg Fish Farm Thai Restaurant S/B,FISH FARM THAI RESTAURANT Veg Fish Farm Thai Restaurant S/B,False
+model + regex,sroie_337,date,2018-05-01,2018-05-01,True
+model + regex,sroie_337,total,412.9,412.9,True
+regex,sroie_338,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_338,date,2018-06-21,2018-06-21,True
+regex,sroie_338,total,4.6,4.6,True
+model,sroie_338,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_338,date,2018-06-21,2018-06-21,True
+model,sroie_338,total,4.6,4.6,True
+model + regex,sroie_338,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_338,date,2018-06-21,2018-06-21,True
+model + regex,sroie_338,total,4.6,4.6,True
+regex,sroie_339,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_339,date,2018-06-29,2018-06-29,True
+regex,sroie_339,total,7.2,7.2,True
+model,sroie_339,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_339,date,2018-06-29,2018-06-29,True
+model,sroie_339,total,7.2,7.2,True
+model + regex,sroie_339,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_339,date,2018-06-29,2018-06-29,True
+model + regex,sroie_339,total,7.2,7.2,True
+regex,sroie_340,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_340,date,2018-06-27,2018-06-27,True
+regex,sroie_340,total,2.3,2.3,True
+model,sroie_340,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_340,date,2018-06-27,2018-06-27,True
+model,sroie_340,total,2.3,2.3,True
+model + regex,sroie_340,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_340,date,2018-06-27,2018-06-27,True
+model + regex,sroie_340,total,2.3,2.3,True
+regex,sroie_341,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+regex,sroie_341,date,2018-06-01,2018-06-01,True
+regex,sroie_341,total,4.8,4.8,True
+model,sroie_341,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model,sroie_341,date,2018-06-01,2018-06-01,True
+model,sroie_341,total,4.8,4.8,True
+model + regex,sroie_341,vendor_name,RESTORAN WAN SHENG,RESTORAN WAN SHENG,True
+model + regex,sroie_341,date,2018-06-01,2018-06-01,True
+model + regex,sroie_341,total,4.8,4.8,True
+regex,sroie_342,vendor_name,PappaRich BMC,PappaRich BMC,True
+regex,sroie_342,total,46.9,46.89,True
+model,sroie_342,vendor_name,PappaRich BMC,PappaRich BMC,True
+model,sroie_342,total,46.9,46.89,True
+model + regex,sroie_342,vendor_name,PappaRich BMC,PappaRich BMC,True
+model + regex,sroie_342,total,46.9,46.89,True
+regex,sroie_343,vendor_name,BOON SENG PAPER SDN BHD,BOON SENG PAPER SDN BHD (1248717-W),False
+regex,sroie_343,date,2018-03-19,2018-03-19,True
+regex,sroie_343,total,31.8,31.8,True
+model,sroie_343,vendor_name,BOON SENG PAPER SDN BHD,BOON SENG PAPER SDN BHD,True
+model,sroie_343,date,2018-03-19,2018-03-19,True
+model,sroie_343,total,31.8,31.8,True
+model + regex,sroie_343,vendor_name,BOON SENG PAPER SDN BHD,BOON SENG PAPER SDN BHD,True
+model + regex,sroie_343,date,2018-03-19,2018-03-19,True
+model + regex,sroie_343,total,31.8,31.8,True
+regex,sroie_344,vendor_name,PASARAYA BORONG PINTAR SDN BHD,SDN BHD,False
+regex,sroie_344,date,2018-03-14,2018-03-14,True
+regex,sroie_344,total,0.9,0.9,True
+model,sroie_344,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model,sroie_344,date,2018-03-14,2018-03-14,True
+model,sroie_344,total,0.9,0.9,True
+model + regex,sroie_344,vendor_name,PASARAYA BORONG PINTAR SDN BHD,PASARAYA BORONG PINTAR SDN BHD,True
+model + regex,sroie_344,date,2018-03-14,2018-03-14,True
+model + regex,sroie_344,total,0.9,0.9,True
+regex,sroie_345,vendor_name,LIAN HING STATIONERY SDN BHD,LIAN HING STATIONERY SDN BHD,True
+regex,sroie_345,date,2018-03-27,2018-03-27,True
+regex,sroie_345,total,79.5,79.5,True
+model,sroie_345,vendor_name,LIAN HING STATIONERY SDN BHD,LIAN HING STATIONERY SDN BHD,True
+model,sroie_345,date,2018-03-27,2018-03-27,True
+model,sroie_345,total,79.5,79.5,True
+model + regex,sroie_345,vendor_name,LIAN HING STATIONERY SDN BHD,LIAN HING STATIONERY SDN BHD,True
+model + regex,sroie_345,date,2018-03-27,2018-03-27,True
+model + regex,sroie_345,total,79.5,79.5,True
+regex,sroie_346,vendor_name,HON HWA HARDWARE TRADING,Company Reg. No. : 001055194X,False
+regex,sroie_346,date,2017-09-21,2017-09-21,True
+regex,sroie_346,total,10.4,10.4,True
+model,sroie_346,vendor_name,HON HWA HARDWARE TRADING,HON HWA HARDWARE TRADING,True
+model,sroie_346,date,2017-09-21,2017-09-21,True
+model,sroie_346,total,10.4,10.4,True
+model + regex,sroie_346,vendor_name,HON HWA HARDWARE TRADING,HON HWA HARDWARE TRADING,True
+model + regex,sroie_346,date,2017-09-21,2017-09-21,True
+model + regex,sroie_346,total,10.4,10.4,True
