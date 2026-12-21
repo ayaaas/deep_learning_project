@@ -196,6 +196,23 @@ Long documents are split into overlapping chunks of 512 tokens so that the botto
 
 **Combination** (`extraction/extractor.py`). For each field, the model gives the answer, and the rules fill in what the model did not find. The currency always comes from the rules, since the model does not predict it. This rule was chosen on the validation documents (`evaluation/compare_combination_rules.py`), not on the test sets: among four ways of combining the two, the earlier rule, which trusted the rules whenever a value sat next to an explicit label, scored 97.3% on average, against 98.5% for this one, because the rules took due dates for invoice dates.
 
+### From the first model to the current one
+
+The first model was fine-tuned on SROIE alone. It clearly beat the rules on the SROIE test receipts (vendor name 60.2% → 91.4%), but on our French invoices it did worse than the rules, and on its own it was not usable there. SROIE only contains English receipts from Malaysia, with another layout and no invoice numbers, so the model had never seen a document like ours: a change of domain between the training data and the documents it is used on.
+
+To fix this without fitting anything to our test documents, we wrote a generator of labelled French invoices and receipts (`extraction/training/generate_training_data.py`), added the INVOICE_NUMBER label, and fine-tuned LayoutLM again from its pre-trained weights, on SROIE and 900 generated documents together. To check that the model learned the task and not our wordings, we also generated a held-out test set whose label wordings, layout and vendor names appear neither in the training data nor in the rules. The rules were frozen before this test set was run and not changed afterwards.
+
+The model alone, before and after:
+
+| | First model (SROIE only) | Current model (SROIE + generated documents) |
+| --- | --- | --- |
+| Our documents, perfect text: vendor / date / total | 73.3% / 73.3% / 60.0% | 100% / 93.3% / 93.3% |
+| Our documents, real OCR (20 images): vendor / date / total | 80% / 65% / 40% | 100% / 100% / 100% |
+| Our documents: invoice number (text / real OCR) | not predicted | 86.7% / 90% |
+| SROIE test: vendor / date / total | 91.4% / 97.3% / 90.5% | 93.4% / 99.7% / 93.9% |
+
+The new model is better than the first one everywhere, SROIE included, and better than the rules on every test set the rules were not written for (see [Results](#results)). Retraining also changed which method should be trusted. The first combination kept the rules' value whenever it sat next to an explicit label, which suited the first model; with the new model it let the rules' mistakes override better answers, so the combination rule was chosen again on the validation documents (see **Combination** above).
+
 ### Results
 
 The extraction is tested on three sets of documents. None of them was used for training or to choose the combination rule:
@@ -327,7 +344,7 @@ The automated tests replace EasyOCR with a fake OCR that returns the OCR of `sam
 
 We designed the interfaces between the modules first: the function names, the input and output formats, the field names, the API endpoints and the database table. Each module was then developed independently on its own branch (`feat/preprocessing`, `feat/ocr-ui`, `feat/extraction`, `feat/api`) against those agreed formats, and merged into `main` through pull requests. The processing pipeline in `api/pipeline.py` connects the modules into a single flow.
 
-For field extraction, a regular-expression baseline was built first, so the full pipeline worked end to end early. A transformer model was then fine-tuned for named entity recognition on the SROIE receipts. On our French invoices it did worse than the rules, so we generated labelled French invoices and receipts to train it on, and a separate held-out set, with other wordings and layouts, to test it fairly. The two approaches and their combination were compared field by field on every test set.
+For field extraction, a regular-expression baseline was built first, so the full pipeline worked end to end early. A transformer model was then fine-tuned for named entity recognition on the SROIE receipts. On our French invoices it did worse than the rules, so we generated labelled French invoices and receipts to train it on, and a separate held-out set, with other wordings and layouts, to test it fairly. The two approaches and their combination were compared field by field on every test set (see [From the first model to the current one](#from-the-first-model-to-the-current-one)).
 
 ## Contributors
 
