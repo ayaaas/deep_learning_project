@@ -1,116 +1,91 @@
-# DocuMind AI --- Intelligent Document Scanner
+<p align="center">
+  <img src="assets/logo_full.png" alt="DocuMind AI" width="220">
+</p>
 
-DocuMind AI est une application de traitement intelligent de documents.
-Elle permet de charger une image de document, de préparer l'image, d'en
-extraire le texte avec OCR, puis d'identifier certaines informations
-importantes et de consulter les résultats dans une interface Streamlit.
+<h1 align="center">DocuMind AI : Interface</h1>
 
-## Fonctionnalités de l'interface
+<p align="center">
+  Plateforme de traitement intelligent de documents : déposez une facture ou un reçu,
+  suivez chaque étape de l'analyse, vérifiez les informations extraites et exportez-les.
+</p>
 
-L'interface utilisateur (`ui/`) permet de :
+---
 
--   téléverser une image de document ;
--   lancer son traitement depuis l'interface ;
--   afficher l'image originale et l'image prétraitée ;
--   consulter le texte reconnu par l'OCR ;
--   visualiser les zones de texte détectées et leur niveau de confiance,
-    lorsque l'image `ocr_visualized` est renvoyée par l'API ;
--   consulter les informations extraites ;
--   parcourir les documents déjà enregistrés ;
--   exporter les données disponibles au format CSV.
+## Aperçu
 
-> La visualisation des détections représente la confiance estimée par
-> l'OCR. Une confiance élevée ne garantit pas que le texte reconnu est
-> correct.
+### Dashboard
+Vue d'ensemble de l'activité : indicateurs clés, documents récents, guide rapide et graphique d'activité.
 
-## Architecture générale
+![Dashboard](docs/screenshots/01-dashboard.png)
 
-Le traitement suit le flux suivant :
+### New Scan : un workflow en 3 étapes
 
-1.  **Interface Streamlit (`ui/`)** : l'utilisateur charge un document
-    et consulte les résultats.
-2.  **API FastAPI (`api/`)** : reçoit le document et orchestre le
-    traitement.
-3.  **Prétraitement (`preprocessing/`)** : détecte et redresse le
-    document, puis améliore l'image.
-4.  **OCR (`ocr/`)** : reconnaît le texte, réorganise les lignes et
-    évalue la qualité.
-5.  **Extraction (`extraction/`)** : extrait les champs d'information
-    prévus par le projet.
-6.  **Stockage** : l'API gère l'enregistrement et la consultation des
-    documents selon la configuration du projet.
+**1. Upload** : dépôt du document (PNG, JPG, JPEG). L'analyse démarre automatiquement.
 
-## Prérequis
+![Upload](docs/screenshots/02-upload.png)
 
--   Python installé ;
--   Git ;
--   les dépendances Python du projet ;
--   le dépôt du projet récupéré localement.
+**2. Analysis** : le document est scanné pendant que chaque étape du traitement s'active puis se coche.
 
-Les commandes ci-dessous sont données pour Windows PowerShell et doivent
-être exécutées depuis la racine du dépôt.
+![Analysis](docs/screenshots/03-analysis.png)
 
-## Installation
+**3. Results** : document et texte extrait côte à côte, champs modifiables, export CSV / TXT.
 
-### 1. Ouvrir le projet
+![Results](docs/screenshots/04-results.png)
 
-``` powershell
-cd C:\chemin\vers\deep_learning_project
-```
+**Processing Steps** : la sortie de chaque étape réalisée par le système (prétraitement, détection du texte, texte reconnu, qualité, informations extraites).
 
-### 2. Créer et activer l'environnement virtuel
+![Processing Steps](docs/screenshots/05-processing-steps1.png)
+![Processing Steps](docs/screenshots/05-processing-steps2.png)
+![Processing Steps](docs/screenshots/05-processing-steps3.png)
+![Processing Steps](docs/screenshots/05-processing-steps4.png)
 
-Si l'environnement `.venv` n'existe pas encore :
+### Documents et Export
 
-``` powershell
-python -m venv .venv
-```
+| Historique des documents | Export global |
+|:---:|:---:|
+| ![Documents](docs/screenshots/06-documents.png) | ![Export](docs/screenshots/07-export.png) |
 
-Activer l'environnement :
+> Captures réalisées avec des données de démonstration.
 
-``` powershell
-.\.venv\Scripts\Activate.ps1
-```
+---
 
-### 3. Installer les dépendances
+## Fonctionnalités
 
-Si le projet contient un fichier `requirements.txt` à la racine :
-
-``` powershell
-pip install -r requirements.txt
-```
-
-Si les dépendances sont gérées autrement dans votre version du dépôt,
-utilisez le fichier de configuration prévu par le projet.
+| Page | Contenu |
+|---|---|
+| **Dashboard** | Total de documents, activité du jour, confiance moyenne, état du service, documents récents, activité sur 14 jours |
+| **New Scan** | Upload, analyse animée, résultats avec vues Original / Enhanced / Detected text, correction des champs, export CSV et TXT, étapes détaillées |
+| **Documents** | Historique des documents traités, avec rafraîchissement |
+| **Export Data** | Export CSV de l'ensemble des documents |
 
 ## Lancer l'application
 
 L'interface Streamlit communique avec l'API FastAPI. **Les deux services
 doivent fonctionner en même temps**, dans deux terminaux distincts.
 
-### Terminal 1 --- Démarrer l'API
+### Terminal 1 : Démarrer l'API
 
 Depuis la racine du projet, avec l'environnement virtuel activé :
 
-``` powershell
+```powershell
 uvicorn api.main:app --port 8000 --reload
 ```
 
 L'API doit être accessible sur :
 
--   API : `http://localhost:8000`
--   Documentation interactive : `http://localhost:8000/docs`
--   Vérification de santé : `http://localhost:8000/health`
+- API : `http://localhost:8000`
+- Documentation interactive : `http://localhost:8000/docs`
+- Vérification de santé : `http://localhost:8000/health`
 
 Attendez que le serveur indique qu'il est démarré avant de lancer
 l'interface.
 
-### Terminal 2 --- Démarrer l'interface Streamlit
+### Terminal 2 : Démarrer l'interface Streamlit
 
 Ouvrez un deuxième terminal, placez-vous à nouveau dans la racine du
 projet et activez le même environnement virtuel :
 
-``` powershell
+```powershell
 cd C:\chemin\vers\deep_learning_project
 .\.venv\Scripts\Activate.ps1
 python -m streamlit run ui/app.py
@@ -118,7 +93,7 @@ python -m streamlit run ui/app.py
 
 Streamlit affiche une adresse locale, généralement :
 
-``` text
+```text
 http://localhost:8501
 ```
 
@@ -126,84 +101,17 @@ Ouvrez cette adresse dans votre navigateur.
 
 ## Utilisation de l'interface
 
-1.  Vérifier que l'API est démarrée.
-2.  Ouvrir l'interface Streamlit.
-3.  Accéder à la section de nouveau document.
-4.  Choisir une image de document depuis l'ordinateur.
-5.  Cliquer sur le bouton d'analyse.
-6.  Attendre la réponse de l'API.
-7.  Consulter les images, le texte OCR, les informations extraites et
-    les indicateurs de qualité affichés.
-8.  Utiliser les sections de consultation et d'export pour retrouver les
-    documents et télécharger les données disponibles.
+1. Vérifier que l'API est démarrée (le service doit apparaître **Online** dans la sidebar).
+2. Ouvrir l'interface Streamlit.
+3. Accéder à la section **New Scan**.
+4. Choisir une image de document depuis l'ordinateur.
+5. L'analyse démarre automatiquement après le dépôt du fichier
+   (avec `AUTO_START_ANALYSIS = False`, cliquer sur **Analyze Document**).
+6. Attendre la réponse de l'API.
+7. Consulter les images, le texte OCR, les informations extraites et
+   les indicateurs de qualité affichés.
+8. Utiliser les sections de consultation et d'export pour retrouver les
+   documents et télécharger les données disponibles.
 
-## Dépannage
 
-### L'interface indique que l'API est indisponible
 
--   Vérifier que le terminal de l'API est toujours ouvert.
--   Vérifier que l'API démarre sans erreur.
--   Ouvrir `http://localhost:8000/health` dans le navigateur.
--   Vérifier l'URL de l'API configurée dans `ui/api_client.py` : elle
-    doit correspondre à l'adresse et au port du serveur FastAPI.
-
-### Le lancement de Streamlit échoue
-
-Vérifier que l'environnement virtuel est activé et que Streamlit est
-installé :
-
-``` powershell
-python -m pip show streamlit
-```
-
-Si le paquet manque et que les dépendances du projet ne l'installent pas
-:
-
-``` powershell
-python -m pip install streamlit
-```
-
-### Le traitement d'un document échoue
-
-Consulter les messages d'erreur dans le terminal où FastAPI est lancé.
-Vérifier également le format de l'image et la disponibilité des
-dépendances OCR et de prétraitement.
-
-## Structure indicative du dépôt
-
-``` text
-deep_learning_project/
-├── api/
-│   ├── main.py
-│   └── pipeline.py
-├── extraction/
-├── ocr/
-│   ├── engine.py
-│   ├── layout.py
-│   ├── quality.py
-│   ├── visualization.py
-│   └── pipeline.py
-├── preprocessing/
-├── ui/
-│   ├── app.py
-│   └── api_client.py
-├── samples/
-├── .venv/
-└── README.md
-```
-
-La structure exacte peut varier selon les contributions intégrées dans
-le dépôt. Le dossier `.venv/` est un environnement local et ne doit
-normalement pas être versionné.
-
-## Équipe et contributions
-
-Projet académique réalisé en équipe. Les modules sont organisés par
-responsabilité : prétraitement, OCR, extraction des informations, API et
-interface utilisateur.
-
-------------------------------------------------------------------------
-
-**Note :** ce README décrit le lancement local de l'interface et de
-l'API. Les résultats visibles dépendent de la configuration du backend,
-des modules intégrés et des données de test disponibles dans le dépôt.
