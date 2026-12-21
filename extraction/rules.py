@@ -57,6 +57,20 @@ def build_rows(ocr: dict) -> list[str]:
     return [" ".join(b["text"].strip() for b in sorted(row, key=x_left)) for row in rows]  # → each row: its boxes left to right
 
 
+OCR_DIGIT_FIXES = [                                                # → letters OCR often reads instead of digits
+    (re.compile(r"(?<=\d)[Oo](?![A-Za-z])|(?<![A-Za-z])[Oo](?=\d)"), "0"),   # → "FA8O697", "2O26", "1O,5O": O touching a digit (not inside a word) is 0
+    (re.compile(r"(?<=\d)[I|](?![A-Za-z])|(?<![A-Za-z])[Il|](?=\d)"), "1"),   # → "4I2,00", "I5/01": I touching a digit is 1
+    (re.compile(r"(?<![A-Za-z])(RM)[Il|](?=\d)", re.IGNORECASE), r"\g<1>1"),  # → "RMI42.76": I between RM and a digit is 1
+]
+
+
+def fix_ocr_digits(text: str) -> str:
+    """Correct the usual OCR confusions inside numbers: 'FA8O697' → 'FA80697', 'RMI42.76' → 'RM142.76'."""
+    for pattern, replacement in OCR_DIGIT_FIXES:
+        text = pattern.sub(replacement, text)
+    return text
+
+
 # =============================================================================
 # 2. Dates
 # =============================================================================
@@ -150,19 +164,19 @@ NUMBER_VALUE = r"([A-Z0-9][A-Z0-9/_.-]*\d[A-Z0-9/_.-]*)"             # → lette
 
 INVOICE_NUMBER = re.compile(
     r"\b(?:facture|invoice|bill|receipt|re[çc]u|ticket|document|doc)\s*"  # → the kind of document
-    r"(?:(?:n\s?[°ºo*'\"]?\.?|num(?:[ée]ro)?\.?|number|#)\s*[:-]?|[:#])\s*"  # → "N°", "No.", "N*" (OCR), "numéro", "#", or just ":"
+    r"(?:(?:n\s?[°ºo*'\"?]?\.?|num(?:[ée]ro)?\.?|number|#)\s*[:-]?|[:#])\s*"  # → "N°", "No.", "N*" or "N?" (OCR), "numéro", "#", or just ":"
     + NUMBER_VALUE,
     re.IGNORECASE,
 )
 INVOICE_NUMBER_REVERSED = re.compile(
-    r"\b(?:n\s?[°ºo*'\"]?\.?|num(?:[ée]ro)?\.?)\s*(?:de\s+)?(?:la\s+)?(?:facture|invoice)\s*[:-]?\s*"  # → "N° de facture :", "Numéro facture"
+    r"\b(?:n\s?[°ºo*'\"?]?\.?|num(?:[ée]ro)?\.?)\s*(?:de\s+)?(?:la\s+)?(?:facture|invoice)\s*[:-]?\s*"  # → "N° de facture :", "Numéro facture"
     + NUMBER_VALUE,
     re.IGNORECASE,
 )
 
 
 LABEL_AT_END = re.compile(                                          # → a row that ends with a number label and no value
-    r"\b(?:facture|invoice|bill|receipt|re[çc]u|ticket|document)\s*(?:n\s?[°ºo*'\"]?\.?|num(?:[ée]ro)?\.?|number|#|:)\s*[:#-]?\s*$",
+    r"\b(?:facture|invoice|bill|receipt|re[çc]u|ticket|document)\s*(?:n\s?[°ºo*'\"?]?\.?|num(?:[ée]ro)?\.?|number|#|:)\s*[:#-]?\s*$",
     re.IGNORECASE,
 )
 
@@ -362,6 +376,7 @@ def detect_doc_type(rows: list[str]) -> str:
 
 def extract_with_rules(rows: list[str]) -> dict:
     """Run every rule and return the four fields in the agreed format."""
+    rows = [fix_ocr_digits(row) for row in rows]                    # → correct OCR confusions inside numbers first
     return {
         "vendor_name": find_vendor_name(rows),
         "date": find_date(rows),
