@@ -2,13 +2,15 @@
 numpy==2.5.5
 opencv-python-headless==5.1.0.95
 easyocr==1.7.2
+pytesseract>=0.3.10
+pymupdf>=1.24
 torch==2.16.0
 torchvision==0.29.2
 pillow==13.0.0
 scikit-image==0.26.0
 python-bidi==0.6.12
 
-# Extraction : modèle LayoutLM (facultatif, sans lui les regex suffisent)
+# Extraction : modèle LayoutLM
 transformers
 
 # API et base de données
