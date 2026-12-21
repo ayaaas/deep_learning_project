@@ -1,5 +1,6 @@
-# Intelligent Document Scanner and Information Extraction System
+# Intelligent Document Scanner
 
+<<<<<<< Updated upstream
 Businesses process large volumes of scanned invoices, receipts and administrative documents, often by typing the data in by hand. This application automates that work: it takes a photo or scan of a document, finds the page and straightens it, improves the image, reads the text with OCR, and extracts the important fields with an NLP / deep learning model. The results can be reviewed and corrected in a web interface, are stored in PostgreSQL, and can be exported to CSV.
 
 ## Features
@@ -275,18 +276,20 @@ To get the trained model or retrain it, see [Extraction model](#extraction-model
 - Git
 
 ### Installation
+=======
+OCR de factures / reçus (PNG, JPG, PDF) → date, n° de facture, montant total.
+>>>>>>> Stashed changes
 
+## Installation
 ```bash
-git clone https://github.com/ayaaas/deep_learning_project.git
-cd deep_learning_project
-
-python -m venv .venv
-.venv\Scripts\activate            # Windows
-# source .venv/bin/activate       # macOS / Linux
-
 pip install -r requirements.txt
+# + Tesseract (avec le français) :
+#   Ubuntu/Debian : sudo apt install tesseract-ocr tesseract-ocr-fra
+#   macOS         : brew install tesseract tesseract-lang
+#   Windows       : https://github.com/UB-Mannheim/tesseract/wiki  (cochez "French", ajoutez au PATH)
 ```
 
+<<<<<<< Updated upstream
 Copy `.env.example` to `.env`. The default values work for a local setup:
 
 ```
@@ -354,3 +357,10 @@ For field extraction, a regular-expression baseline was built first, so the full
 | [Nadya](https://github.com/Nadya-El-abbassi) | OCR and interface | EasyOCR module, OCR evaluation, Streamlit interface (`ocr/`, `ui/`) |
 | [Fatima Zahra](https://github.com/fzlmn) | Field extraction | Regular-expression rules, fine-tuned transformer model, extraction evaluation (`extraction/`) |
 | [Doha](https://github.com/dohakhiar) | Backend and integration | FastAPI service, PostgreSQL database, processing pipeline, Docker setup (`api/`) |
+=======
+## Lancer
+```bash
+streamlit run app.py
+```
+(Streamlit Cloud : `packages.txt` installe Tesseract automatiquement.)
+>>>>>>> Stashed changes
