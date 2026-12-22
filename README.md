@@ -32,7 +32,7 @@ Businesses process large volumes of scanned invoices, receipts and administrativ
 
 ## Project demo video
 
-**[Watch the demo video on Google Drive](ADD_THE_DRIVE_LINK_HERE)**
+**[Watch the demo video on Google Drive](https://drive.google.com/file/d/1f8kX7YA_WOjEL_OxIk5iN_mNphVuEaYU/view)**
 
 The video shows the application processing a document from upload to export, and each member presenting the part of the project they built.
 
