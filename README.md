@@ -1,4 +1,32 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="ui/assets/logo_full_light.png">
+  <img src="ui/assets/logo_full.png" alt="DocuMind AI" width="200">
+</picture>
+
 # Intelligent Document Scanner and Information Extraction System
+
+**DocuMind AI turns a photo or scan of an invoice or receipt into structured data: it finds and straightens the page, reads the text with OCR, and extracts the vendor, date, invoice number and total with a fine-tuned LayoutLM model, for review in a web interface and export to CSV.**
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5.1-5C3EE8?logo=opencv&logoColor=white)
+![EasyOCR](https://img.shields.io/badge/EasyOCR-1.7-2E7D32)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.16-EE4C2C?logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Transformers-LayoutLM-FFD21E?logo=huggingface&logoColor=black)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-training-F9AB00?logo=googlecolab&logoColor=white)
+<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-0.168-009688?logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.68-FF4B4B?logo=streamlit&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-tests-0A9EDC?logo=pytest&logoColor=white)
+
+[Demo video](#project-demo-video) · [Features](#features) · [Architecture](#architecture) · [Technologies](#technologies-and-frameworks-used) · [Field extraction](#field-extraction) · [Results](#results) · [Getting started](#getting-started) · [Roles](#distribution-of-roles-and-responsibilities)
+
+</div>
+
+---
 
 Businesses process large volumes of scanned invoices, receipts and administrative documents, often by typing the data in by hand. This application automates that work: it takes a photo or scan of a document, finds the page and straightens it, improves the image, reads the text with OCR, and extracts the important fields with an NLP / deep learning model. The results can be reviewed and corrected in a web interface, are stored in PostgreSQL, and can be exported to CSV.
 
