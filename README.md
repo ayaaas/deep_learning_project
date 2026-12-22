@@ -1,7 +1,12 @@
-# Intelligent Document Scanner
+# Intelligent Document Scanner and Information Extraction System
 
-<<<<<<< Updated upstream
 Businesses process large volumes of scanned invoices, receipts and administrative documents, often by typing the data in by hand. This application automates that work: it takes a photo or scan of a document, finds the page and straightens it, improves the image, reads the text with OCR, and extracts the important fields with an NLP / deep learning model. The results can be reviewed and corrected in a web interface, are stored in PostgreSQL, and can be exported to CSV.
+
+## Project demo video
+
+**[Watch the demo video on Google Drive](ADD_THE_DRIVE_LINK_HERE)**
+
+The video shows the application processing a document from upload to export, and each member presenting the part of the project they built.
 
 ## Features
 
@@ -22,16 +27,31 @@ flowchart TD
     API <-->|SQL| DB[("PostgreSQL<br/>table documents")]
     subgraph PIPE["Processing pipeline · api/pipeline.py"]
         direction LR
-        A["1. Preprocessing<br/>scan_document()"] -->|clean image| B["2. OCR<br/>run_ocr()"]
-        B -->|text lines| C["3. Field extraction<br/>extract_fields()"]
+        subgraph S1["1. Preprocessing · scan_document()"]
+            direction TB
+            A1["Page detection<br/>edges, largest 4-corner outline"] --> A2["Perspective correction<br/>flat, top-down page"] --> A3["Enhancement<br/>deskew, denoise, contrast"]
+        end
+        subgraph S2["2. OCR · process_document()"]
+            direction TB
+            B1["Text recognition<br/>EasyOCR: text, box, confidence"] --> B2["Reading order<br/>lines grouped, left to right"] --> B3["Quality check and<br/>annotated image"]
+        end
+        subgraph S3["3. Field extraction · extract_fields()"]
+            direction TB
+            C1["Regex rules"] --> C3["Combination<br/>model first, rules fill the gaps"]
+            C2["LayoutLM model"] --> C3
+        end
+        S1 -->|clean image| S2
+        S2 -->|text lines with positions| S3
     end
 ```
 
 The interface only talks to the API, and only the API calls the processing pipeline and the database. The pipeline chains three independent modules:
 
 1. **Preprocessing** (`preprocessing/`) converts the image to grayscale, detects edges, finds the largest four-corner contour and warps it into a flat page, then cleans the result. If no page outline is found (for example on a flat scan), the whole image is used.
-2. **OCR** (`ocr/`) runs EasyOCR on the cleaned image and returns each text line with its bounding box and confidence, sorted top to bottom.
-3. **Field extraction** (`extraction/`) combines two approaches. Regular expressions recognise well-formatted values such as dates, invoice numbers and amounts. A transformer model fine-tuned for token classification (named entity recognition) recognises fields from their context. Each result is checked (the date must parse, the total must be a number) and records which method produced it.
+2. **OCR** (`ocr/`) runs EasyOCR on the cleaned image and returns each piece of text with its bounding box and confidence. The OCR pipeline then puts the pieces in reading order (grouped into lines, left to right), evaluates the reading quality, and draws the detected text on the image for the interface.
+3. **Field extraction** (`extraction/`) combines two approaches. Regular expressions recognise values next to known labels, such as dates, invoice numbers and amounts. A LayoutLM model fine-tuned for named entity recognition recognises the fields from the words and their position on the page. The model gives each field and the rules fill in what it did not find; the currency always comes from the rules. Each value is checked (the date must parse, the total must be a number) and records which method produced it.
+
+The API then saves the result in PostgreSQL and returns it to the interface: the images of each step, the OCR text and the extracted fields. The user can correct the fields, and every document can be exported to CSV.
 
 ### Processing a document
 
@@ -41,7 +61,7 @@ sequenceDiagram
     participant UI as Streamlit
     participant API as FastAPI
     participant A as scan_document
-    participant B as run_ocr
+    participant B as process_document
     participant C as extract_fields
     participant DB as PostgreSQL
     User->>UI: Upload a photo
@@ -49,7 +69,7 @@ sequenceDiagram
     API->>A: original image
     A-->>API: corners, warped, enhanced
     API->>B: enhanced image
-    B-->>API: lines, full_text
+    B-->>API: lines, full_text, quality, annotated image
     API->>C: OCR result
     C-->>API: fields
     API->>DB: save the document
@@ -60,17 +80,20 @@ sequenceDiagram
     UI->>API: GET /export/csv
 ```
 
-## Tech stack
+## Technologies and frameworks used
 
-| Layer | Tools |
+| Area | Technologies |
 | --- | --- |
 | Language | Python 3.11 |
-| Image preprocessing | OpenCV |
-| OCR | EasyOCR (English + French, Arabic in the OCR module) |
-| Field extraction | Regular expressions, Hugging Face Transformers (PyTorch), trained on Google Colab |
-| Backend | FastAPI |
-| Database | PostgreSQL (Docker) |
-| Interface | Streamlit |
+| Image preprocessing | OpenCV, NumPy |
+| OCR | EasyOCR (English and French, Arabic in the OCR module), python-bidi for right-to-left Arabic text, jiwer for OCR error rates (WER, CER) |
+| Field extraction | Regular expressions; [LayoutLM](https://huggingface.co/microsoft/layoutlm-base-uncased) fine-tuned for named entity recognition with Hugging Face Transformers and PyTorch |
+| Model training | Google Colab (T4 GPU), Jupyter notebook, Hugging Face Datasets (SROIE), seqeval (entity-level metrics), Pillow (generated training documents) |
+| Backend | FastAPI, Uvicorn, Pydantic |
+| Database | PostgreSQL 16 in Docker (Docker Compose), psycopg2 |
+| Interface | Streamlit, pandas, requests |
+| Testing and evaluation | pytest, pandas, matplotlib |
+| Collaboration | Git and GitHub: one branch per feature, merged into `main` through pull requests |
 
 ## Project structure
 
@@ -276,20 +299,18 @@ To get the trained model or retrain it, see [Extraction model](#extraction-model
 - Git
 
 ### Installation
-=======
-OCR de factures / reçus (PNG, JPG, PDF) → date, n° de facture, montant total.
->>>>>>> Stashed changes
 
-## Installation
 ```bash
+git clone https://github.com/ayaaas/deep_learning_project.git
+cd deep_learning_project
+
+python -m venv .venv
+.venv\Scripts\activate            # Windows
+# source .venv/bin/activate       # macOS / Linux
+
 pip install -r requirements.txt
-# + Tesseract (avec le français) :
-#   Ubuntu/Debian : sudo apt install tesseract-ocr tesseract-ocr-fra
-#   macOS         : brew install tesseract tesseract-lang
-#   Windows       : https://github.com/UB-Mannheim/tesseract/wiki  (cochez "French", ajoutez au PATH)
 ```
 
-<<<<<<< Updated upstream
 Copy `.env.example` to `.env`. The default values work for a local setup:
 
 ```
@@ -349,18 +370,34 @@ We designed the interfaces between the modules first: the function names, the in
 
 For field extraction, a regular-expression baseline was built first, so the full pipeline worked end to end early. A transformer model was then fine-tuned for named entity recognition on the SROIE receipts. On our French invoices it did worse than the rules, so we generated labelled French invoices and receipts to train it on, and a separate held-out set, with other wordings and layouts, to test it fairly. The two approaches and their combination were compared field by field on every test set (see [From the first model to the current one](#from-the-first-model-to-the-current-one)).
 
-## Contributors
+## Distribution of roles and responsibilities
 
-| Contributor | Part | Work |
-| --- | --- | --- |
-| [Aya](https://github.com/ayaaas) | Image preprocessing | Page detection, perspective correction and image enhancement with OpenCV (`preprocessing/`) |
-| [Nadya](https://github.com/Nadya-El-abbassi) | OCR and interface | EasyOCR module, OCR evaluation, Streamlit interface (`ocr/`, `ui/`) |
-| [Fatima Zahra](https://github.com/fzlmn) | Field extraction | Regular-expression rules, fine-tuned transformer model, extraction evaluation (`extraction/`) |
-| [Doha](https://github.com/dohakhiar) | Backend and integration | FastAPI service, PostgreSQL database, processing pipeline, Docker setup (`api/`) |
-=======
-## Lancer
-```bash
-streamlit run app.py
-```
-(Streamlit Cloud : `packages.txt` installe Tesseract automatiquement.)
->>>>>>> Stashed changes
+The project was split into four modules with fixed inputs and outputs (see [Module interfaces](#module-interfaces)), one per member, so that everyone could work in parallel and the modules were connected at the end by the processing pipeline.
+
+### [Aya Anam](https://github.com/ayaaas): image preprocessing (`preprocessing/`)
+
+- Page detection in phone photos and perspective correction, so that a tilted photo becomes a flat, top-down page (`preprocessing/scanner.py`, `scan_document()`).
+- Image enhancement: deskewing, denoising and contrast correction before OCR.
+- Evaluation of the scanner on simulated tilted phone photos with known page corners (`evaluation/generate_preprocessing_samples.py`, `evaluation/evaluate_preprocessing.py`, `samples/preprocessing_phone/`).
+
+### [Nadya El Abbassi](https://github.com/Nadya-El-abbassi): OCR and user interface (`ocr/`, `ui/`)
+
+- Multilingual OCR engine with EasyOCR, returning each line with its position and confidence (`ocr/engine.py`, `run_ocr()`), with an Arabic extension and Arabic image preprocessing.
+- OCR pipeline: text line grouping and reading order, OCR quality checks, and the annotated image of the detected text (`ocr/pipeline.py`, `ocr/layout.py`, `ocr/quality.py`, `ocr/visualization.py`).
+- OCR evaluation with word and character error rates (WER, CER) (`evaluation/evaluate_ocr.py`, `evaluation/evaluate_arabic.py`, `evaluation/compare_arabic_preprocessing.py`).
+- Streamlit interface DocuMind AI: dashboard, upload and analysis of a document, every processing step, correction of the extracted fields, document history and CSV export (`ui/app.py`, see `ui/README.md`).
+
+### [Fatima Zahra Ait Lamine](https://github.com/fzlmn): field extraction (`extraction/`)
+
+- Regular-expression baseline: grouping of OCR boxes into lines, rules for the date, invoice number, total, currency and vendor name, and correction of common OCR confusions (`extraction/rules.py`).
+- LayoutLM model fine-tuned for named entity recognition on SROIE and on generated French invoices and receipts, trained on Google Colab (`extraction/model.py`, `extraction/training/train_model.ipynb`), with the generator of labelled training and held-out documents (`extraction/training/generate_training_data.py`).
+- Combination of the model and the rules, chosen on validation documents (`extraction/extractor.py`, `extract_fields()`).
+- Evaluation of the rules, the model and their combination on SROIE, the held-out documents and our samples, from perfect text and from real OCR (`evaluation/evaluate_extraction.py`, `evaluation/evaluate_pipeline.py`, `evaluation/compare_combination_rules.py`).
+- Initial repository structure and project README.
+
+### [Doha Khiar](https://github.com/dohakhiar): backend and integration (`api/`)
+
+- FastAPI service: process a document, list and read documents, save corrections, export to CSV (`api/main.py`).
+- PostgreSQL database in Docker: table schema, data access layer and CSV export (`api/schema.sql`, `api/db.py`, `docker-compose.yml`).
+- Processing pipeline connecting preprocessing, OCR and extraction into a single flow, and returning the annotated OCR image (`api/pipeline.py`, `process()`).
+- API client used by the interface (`ui/api_client.py`), automated API tests with pytest (`tests/test_api.py`), and the dependency and configuration files (`requirements.txt`, `.env.example`).
