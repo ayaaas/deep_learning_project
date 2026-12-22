@@ -13,6 +13,7 @@ from ui.api_client import (
     api_ok,
     send_document,
     list_documents,
+    update_document,
     export_csv,
     image_bytes,
     ApiError
@@ -1109,7 +1110,8 @@ def get_documents():
         return []
 
 
-def get_document_fields(result):
+def get_field_details(result):
+    """Champs bruts de l'extraction : {nom: {"value", "confidence", "source", ...}}."""
 
     extraction = result.get("extraction", {})
 
@@ -1122,6 +1124,45 @@ def get_document_fields(result):
         return fields
 
     return {}
+
+
+def get_document_fields(result):
+    """Valeur seule de chaque champ (l'extraction renvoie aussi confiance et source)."""
+
+    details = get_field_details(result)
+
+    fields = {
+        key: field.get("value") if isinstance(field, dict) else field
+        for key, field in details.items()
+    }
+
+    total = details.get("total")
+
+    if isinstance(total, dict) and "currency" in total:
+        fields["currency"] = total.get("currency")   # la devise est rangée avec le total
+
+    return fields
+
+
+def changed_fields(original, edited):
+    """Champs modifiés par l'utilisateur, au format attendu par PUT /documents/{id}."""
+
+    changes = {}
+
+    for key, value in edited.items():
+
+        text = (value or "").strip()
+        before = "" if original.get(key) is None else str(original.get(key))
+
+        if text == before:
+            continue
+
+        if key == "total" and text:
+            text = float(text.replace(" ", "").replace(",", "."))   # 1 450,00 → 1450.0
+
+        changes[key] = text or None
+
+    return changes
 
 
 def create_current_document_csv(fields, filename):
@@ -1691,6 +1732,25 @@ def render_results_stage():
 
                 st.session_state["edited_fields"] = edited_fields
 
+                if result.get("id") is not None and st.button(
+                    "Save corrections", key=f"save_{result_id}"
+                ):
+
+                    try:
+                        changes = changed_fields(get_document_fields(result), edited_fields)
+
+                        if changes:
+                            update_document(result["id"], changes)
+                            st.success("Corrections saved.")
+                        else:
+                            st.info("No field was changed.")
+
+                    except ValueError:
+                        st.error("The total must be a number, for example 1450.00.")
+
+                    except ApiError as e:
+                        st.error(f"Unable to save the corrections: {e}")
+
             else:
 
                 st.warning("No structured information was extracted.")
@@ -1811,6 +1871,8 @@ def render_results_stage():
 
             if extracted_fields:
 
+                details = get_field_details(result)
+
                 st.dataframe(
                     pd.DataFrame({
                         "Field": [
@@ -1820,6 +1882,16 @@ def render_results_stage():
                         "Value": [
                             "" if value is None else str(value)
                             for value in extracted_fields.values()
+                        ],
+                        "Confidence": [
+                            f"{details[key].get('confidence', 0):.0%}"
+                            if isinstance(details.get(key), dict) and details[key].get("value") is not None else ""
+                            for key in extracted_fields.keys()
+                        ],
+                        "Source": [
+                            details[key].get("source") or ""
+                            if isinstance(details.get(key), dict) else ""
+                            for key in extracted_fields.keys()
                         ],
                     }),
                     use_container_width=True,
