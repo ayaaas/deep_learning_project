@@ -32,7 +32,7 @@ Businesses process large volumes of scanned invoices, receipts and administrativ
 
 ## Project demo video
 
-**[Watch the demo video on Google Drive](ADD_THE_DRIVE_LINK_HERE)**
+**[Watch the demo video on Google Drive](https://drive.google.com/file/d/1f8kX7YA_WOjEL_OxIk5iN_mNphVuEaYU/view)**
 
 The video shows the application processing a document from upload to export, and each member presenting the part of the project they built.
 
@@ -369,10 +369,10 @@ When the model is loaded, the evaluation shows three columns: regex, model, and 
 ```bash
 docker compose up -d                          # start PostgreSQL (port 55432)
 uvicorn api.main:app --reload --port 8000     # start the API
-streamlit run ui/app.py                       # start the interface (port 8501)
+python -m streamlit run ui/app.py             # start the interface (port 8501)
 ```
 
-Then open `http://localhost:8501`, upload a photo or scan of a receipt or invoice, check the extracted fields, correct them if needed, and export the results to CSV.
+Start the interface with `python -m streamlit run` from the project root, so that Python finds the `ui` package. Then open `http://localhost:8501`, upload a photo or scan of a receipt or invoice, check the extracted fields, correct them if needed, and export the results to CSV. Six ready-to-use documents, from a flat scan to a tilted photo, are in [`samples/demo/`](samples/demo/) with their correct values.
 
 ### Testing the API
 
